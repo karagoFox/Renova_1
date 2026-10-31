@@ -1,0 +1,3165 @@
+{
+  "level": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap",
+  "note": "Этаж -4 'Коллектор'. Координаты центров комнат в см (из блокаута). Scale в метрах. Intensity=20.",
+  "room_centers": {
+    "Room_01": [
+      100,
+      2100,
+      0
+    ],
+    "Room_02": [
+      1835,
+      155,
+      5
+    ],
+    "Room_03": [
+      3065,
+      185,
+      30
+    ],
+    "Room_04": [
+      4540,
+      1495,
+      55
+    ],
+    "Room_05": [
+      3565,
+      1885,
+      55
+    ],
+    "Room_06": [
+      1860,
+      1625,
+      -95
+    ],
+    "Room_07": [
+      4175,
+      3390,
+      30
+    ],
+    "Room_08": [
+      4465,
+      4950,
+      -5
+    ],
+    "Room_09": [
+      2940,
+      5145,
+      -90
+    ],
+    "Room_10": [
+      2500,
+      3400,
+      -45
+    ],
+    "Room_11": [
+      855,
+      5330,
+      -145
+    ],
+    "Room_12": [
+      195,
+      3790,
+      -45
+    ],
+    "Room_13": [
+      -35,
+      2580,
+      -45
+    ],
+    "Room_14": [
+      -95,
+      1630,
+      -45
+    ],
+    "Corridor_to_07": [
+      4275,
+      2650,
+      30
+    ]
+  },
+  "objects": [
+    {
+      "_comment": "ROOM 01"
+    },
+    {
+      "name": "К01_Цилиндр_камеры",
+      "room": "Room_01",
+      "offset": [
+        0,
+        0,
+        200
+      ],
+      "asset": "cylinder",
+      "scale": [
+        8,
+        8,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_01"
+    },
+    {
+      "name": "К01_Насос_1",
+      "room": "Room_01",
+      "offset": [
+        -300,
+        -200,
+        40
+      ],
+      "asset": "cube",
+      "scale": [
+        0.8,
+        0.6,
+        1.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_01"
+    },
+    {
+      "name": "К01_Насос_2",
+      "room": "Room_01",
+      "offset": [
+        300,
+        200,
+        40
+      ],
+      "asset": "cube",
+      "scale": [
+        0.8,
+        0.6,
+        1.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_01"
+    },
+    {
+      "name": "К01_Труба_толстая",
+      "room": "Room_01",
+      "offset": [
+        0,
+        -500,
+        150
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.8,
+        0.8,
+        6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_01"
+    },
+    {
+      "name": "К01_Труба_средняя",
+      "room": "Room_01",
+      "offset": [
+        0,
+        0,
+        250
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.4,
+        0.4,
+        10
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_01"
+    },
+    {
+      "name": "К01_Труба_тонкая",
+      "room": "Room_01",
+      "offset": [
+        -200,
+        300,
+        100
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.15,
+        0.15,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_01"
+    },
+    {
+      "name": "К01_Щит",
+      "room": "Room_01",
+      "offset": [
+        500,
+        0,
+        150
+      ],
+      "asset": "cube",
+      "scale": [
+        0.6,
+        0.15,
+        1.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_01"
+    },
+    {
+      "name": "К01_Ящик",
+      "room": "Room_01",
+      "offset": [
+        -400,
+        300,
+        20
+      ],
+      "asset": "cube",
+      "scale": [
+        0.5,
+        0.3,
+        0.3
+      ],
+      "rotation": [
+        0,
+        0,
+        15
+      ],
+      "folder": "Details/Room_01"
+    },
+    {
+      "name": "К01_Свет",
+      "room": "Room_01",
+      "offset": [
+        0,
+        0,
+        350
+      ],
+      "type": "light",
+      "intensity": 20,
+      "color": [
+        255,
+        180,
+        100
+      ],
+      "radius": 900,
+      "folder": "Lighting"
+    },
+    {
+      "_comment": "ROOM 02"
+    },
+    {
+      "name": "К02_Шахта",
+      "room": "Room_02",
+      "offset": [
+        0,
+        0,
+        100
+      ],
+      "asset": "cube",
+      "scale": [
+        2,
+        3,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_02"
+    },
+    {
+      "name": "К02_Лестница_1",
+      "room": "Room_02",
+      "offset": [
+        -100,
+        0,
+        200
+      ],
+      "asset": "cube",
+      "scale": [
+        0.8,
+        0.3,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_02"
+    },
+    {
+      "name": "К02_Лестница_2",
+      "room": "Room_02",
+      "offset": [
+        100,
+        0,
+        200
+      ],
+      "asset": "cube",
+      "scale": [
+        0.8,
+        0.3,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_02"
+    },
+    {
+      "name": "К02_Труба_толстая",
+      "room": "Room_02",
+      "offset": [
+        0,
+        -400,
+        150
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.6,
+        0.6,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_02"
+    },
+    {
+      "name": "К02_Труба_средняя",
+      "room": "Room_02",
+      "offset": [
+        0,
+        400,
+        100
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.3,
+        0.3,
+        6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_02"
+    },
+    {
+      "name": "К02_Кабель",
+      "room": "Room_02",
+      "offset": [
+        200,
+        0,
+        150
+      ],
+      "asset": "cube",
+      "scale": [
+        0.1,
+        0.1,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_02"
+    },
+    {
+      "name": "К02_Свет",
+      "room": "Room_02",
+      "offset": [
+        0,
+        0,
+        400
+      ],
+      "type": "light",
+      "intensity": 20,
+      "color": [
+        255,
+        180,
+        100
+      ],
+      "radius": 700,
+      "folder": "Lighting"
+    },
+    {
+      "_comment": "ROOM 03"
+    },
+    {
+      "name": "К03_Резервуар",
+      "room": "Room_03",
+      "offset": [
+        0,
+        0,
+        300
+      ],
+      "asset": "cylinder",
+      "scale": [
+        3.5,
+        3.5,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_03"
+    },
+    {
+      "name": "К03_Насос_1",
+      "room": "Room_03",
+      "offset": [
+        -600,
+        -300,
+        30
+      ],
+      "asset": "cube",
+      "scale": [
+        0.8,
+        0.8,
+        1.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_03"
+    },
+    {
+      "name": "К03_Насос_2",
+      "room": "Room_03",
+      "offset": [
+        600,
+        300,
+        30
+      ],
+      "asset": "cube",
+      "scale": [
+        0.8,
+        0.8,
+        1.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_03"
+    },
+    {
+      "name": "К03_Насос_3",
+      "room": "Room_03",
+      "offset": [
+        -400,
+        400,
+        30
+      ],
+      "asset": "cube",
+      "scale": [
+        0.8,
+        0.8,
+        1.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_03"
+    },
+    {
+      "name": "К03_Труба_толстая",
+      "room": "Room_03",
+      "offset": [
+        0,
+        -450,
+        200
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.7,
+        0.7,
+        5
+      ],
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "folder": "Details/Room_03"
+    },
+    {
+      "name": "К03_Труба_средняя_1",
+      "room": "Room_03",
+      "offset": [
+        -500,
+        0,
+        150
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.35,
+        0.35,
+        7
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_03"
+    },
+    {
+      "name": "К03_Труба_средняя_2",
+      "room": "Room_03",
+      "offset": [
+        500,
+        0,
+        150
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.35,
+        0.35,
+        7
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_03"
+    },
+    {
+      "name": "К03_Труба_тонкая",
+      "room": "Room_03",
+      "offset": [
+        0,
+        0,
+        50
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.15,
+        0.15,
+        8
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_03"
+    },
+    {
+      "name": "К03_Задвижка",
+      "room": "Room_03",
+      "offset": [
+        0,
+        -200,
+        80
+      ],
+      "asset": "cube",
+      "scale": [
+        0.5,
+        0.5,
+        0.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_03"
+    },
+    {
+      "name": "К03_Свет",
+      "room": "Room_03",
+      "offset": [
+        0,
+        0,
+        350
+      ],
+      "type": "light",
+      "intensity": 20,
+      "color": [
+        200,
+        220,
+        255
+      ],
+      "radius": 1100,
+      "folder": "Lighting"
+    },
+    {
+      "_comment": "ROOM 04"
+    },
+    {
+      "name": "К04_Фильтр_1",
+      "room": "Room_04",
+      "offset": [
+        0,
+        -500,
+        100
+      ],
+      "asset": "cylinder",
+      "scale": [
+        1.2,
+        1.2,
+        2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_04"
+    },
+    {
+      "name": "К04_Фильтр_2",
+      "room": "Room_04",
+      "offset": [
+        0,
+        0,
+        100
+      ],
+      "asset": "cylinder",
+      "scale": [
+        1.2,
+        1.2,
+        2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_04"
+    },
+    {
+      "name": "К04_Фильтр_3",
+      "room": "Room_04",
+      "offset": [
+        0,
+        500,
+        100
+      ],
+      "asset": "cylinder",
+      "scale": [
+        1.2,
+        1.2,
+        2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_04"
+    },
+    {
+      "name": "К04_Вентилятор",
+      "room": "Room_04",
+      "offset": [
+        0,
+        -800,
+        250
+      ],
+      "asset": "cube",
+      "scale": [
+        1.5,
+        0.5,
+        1.5
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_04"
+    },
+    {
+      "name": "К04_Труба_толстая",
+      "room": "Room_04",
+      "offset": [
+        0,
+        0,
+        300
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.5,
+        0.5,
+        10
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_04"
+    },
+    {
+      "name": "К04_Труба_средняя_1",
+      "room": "Room_04",
+      "offset": [
+        -200,
+        -300,
+        100
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.3,
+        0.3,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_04"
+    },
+    {
+      "name": "К04_Труба_средняя_2",
+      "room": "Room_04",
+      "offset": [
+        200,
+        300,
+        100
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.3,
+        0.3,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_04"
+    },
+    {
+      "name": "К04_Щит",
+      "room": "Room_04",
+      "offset": [
+        -300,
+        800,
+        150
+      ],
+      "asset": "cube",
+      "scale": [
+        0.7,
+        0.15,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_04"
+    },
+    {
+      "name": "К04_Свет",
+      "room": "Room_04",
+      "offset": [
+        0,
+        0,
+        350
+      ],
+      "type": "light",
+      "intensity": 20,
+      "color": [
+        255,
+        180,
+        100
+      ],
+      "radius": 1000,
+      "folder": "Lighting"
+    },
+    {
+      "_comment": "ROOM 05"
+    },
+    {
+      "name": "К05_Коллектор",
+      "room": "Room_05",
+      "offset": [
+        0,
+        0,
+        80
+      ],
+      "asset": "cylinder",
+      "scale": [
+        2,
+        2,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_05"
+    },
+    {
+      "name": "К05_Задвижка_1",
+      "room": "Room_05",
+      "offset": [
+        -300,
+        -300,
+        100
+      ],
+      "asset": "cube",
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_05"
+    },
+    {
+      "name": "К05_Задвижка_2",
+      "room": "Room_05",
+      "offset": [
+        300,
+        -300,
+        100
+      ],
+      "asset": "cube",
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_05"
+    },
+    {
+      "name": "К05_Задвижка_3",
+      "room": "Room_05",
+      "offset": [
+        -300,
+        300,
+        100
+      ],
+      "asset": "cube",
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_05"
+    },
+    {
+      "name": "К05_Задвижка_4",
+      "room": "Room_05",
+      "offset": [
+        300,
+        300,
+        100
+      ],
+      "asset": "cube",
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_05"
+    },
+    {
+      "name": "К05_Труба_толстая",
+      "room": "Room_05",
+      "offset": [
+        0,
+        0,
+        250
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.6,
+        0.6,
+        7
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_05"
+    },
+    {
+      "name": "К05_Труба_средняя_1",
+      "room": "Room_05",
+      "offset": [
+        0,
+        -400,
+        150
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.3,
+        0.3,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_05"
+    },
+    {
+      "name": "К05_Труба_средняя_2",
+      "room": "Room_05",
+      "offset": [
+        0,
+        400,
+        150
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.3,
+        0.3,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_05"
+    },
+    {
+      "name": "К05_Труба_тонкая_1",
+      "room": "Room_05",
+      "offset": [
+        -200,
+        0,
+        30
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.15,
+        0.15,
+        6
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_05"
+    },
+    {
+      "name": "К05_Труба_тонкая_2",
+      "room": "Room_05",
+      "offset": [
+        200,
+        0,
+        30
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.15,
+        0.15,
+        6
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_05"
+    },
+    {
+      "name": "К05_Свет",
+      "room": "Room_05",
+      "offset": [
+        0,
+        0,
+        350
+      ],
+      "type": "light",
+      "intensity": 20,
+      "color": [
+        255,
+        180,
+        100
+      ],
+      "radius": 900,
+      "folder": "Lighting"
+    },
+    {
+      "_comment": "ROOM 06"
+    },
+    {
+      "name": "К06_Вода",
+      "room": "Room_06",
+      "offset": [
+        0,
+        0,
+        10
+      ],
+      "type": "water",
+      "scale": [
+        22,
+        22
+      ],
+      "folder": "Details/Room_06"
+    },
+    {
+      "name": "К06_Мостик_СЮ",
+      "room": "Room_06",
+      "offset": [
+        0,
+        0,
+        50
+      ],
+      "asset": "cube",
+      "scale": [
+        0.5,
+        12,
+        0.05
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_06"
+    },
+    {
+      "name": "К06_Мостик_ЗВ",
+      "room": "Room_06",
+      "offset": [
+        0,
+        0,
+        50
+      ],
+      "asset": "cube",
+      "scale": [
+        12,
+        0.5,
+        0.05
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_06"
+    },
+    {
+      "name": "К06_Лестница_С",
+      "room": "Room_06",
+      "offset": [
+        0,
+        -900,
+        50
+      ],
+      "asset": "cube",
+      "scale": [
+        0.8,
+        0.3,
+        2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_06"
+    },
+    {
+      "name": "К06_Лестница_Ю",
+      "room": "Room_06",
+      "offset": [
+        0,
+        900,
+        50
+      ],
+      "asset": "cube",
+      "scale": [
+        0.8,
+        0.3,
+        2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_06"
+    },
+    {
+      "name": "К06_Лестница_З",
+      "room": "Room_06",
+      "offset": [
+        -900,
+        0,
+        50
+      ],
+      "asset": "cube",
+      "scale": [
+        0.3,
+        0.8,
+        2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_06"
+    },
+    {
+      "name": "К06_Лестница_В",
+      "room": "Room_06",
+      "offset": [
+        900,
+        0,
+        50
+      ],
+      "asset": "cube",
+      "scale": [
+        0.3,
+        0.8,
+        2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_06"
+    },
+    {
+      "name": "К06_Насос_центр",
+      "room": "Room_06",
+      "offset": [
+        0,
+        0,
+        50
+      ],
+      "asset": "cube",
+      "scale": [
+        1.2,
+        1.2,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_06"
+    },
+    {
+      "name": "К06_Труба_толстая",
+      "room": "Room_06",
+      "offset": [
+        0,
+        0,
+        400
+      ],
+      "asset": "cylinder",
+      "scale": [
+        1,
+        1,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_06"
+    },
+    {
+      "name": "К06_Труба_средняя_1",
+      "room": "Room_06",
+      "offset": [
+        -600,
+        0,
+        150
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.4,
+        0.4,
+        6
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_06"
+    },
+    {
+      "name": "К06_Труба_средняя_2",
+      "room": "Room_06",
+      "offset": [
+        600,
+        0,
+        150
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.4,
+        0.4,
+        6
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_06"
+    },
+    {
+      "name": "К06_Труба_тонкая_1",
+      "room": "Room_06",
+      "offset": [
+        0,
+        -600,
+        50
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.15,
+        0.15,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_06"
+    },
+    {
+      "name": "К06_Труба_тонкая_2",
+      "room": "Room_06",
+      "offset": [
+        0,
+        600,
+        50
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.15,
+        0.15,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_06"
+    },
+    {
+      "name": "К06_Свет",
+      "room": "Room_06",
+      "offset": [
+        0,
+        0,
+        400
+      ],
+      "type": "light",
+      "intensity": 20,
+      "color": [
+        200,
+        220,
+        255
+      ],
+      "radius": 1400,
+      "folder": "Lighting"
+    },
+    {
+      "_comment": "ROOM 07"
+    },
+    {
+      "name": "К07_Труба_толстая",
+      "room": "Room_07",
+      "offset": [
+        0,
+        -400,
+        150
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.5,
+        0.5,
+        9
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_07"
+    },
+    {
+      "name": "К07_Труба_средняя_1",
+      "room": "Room_07",
+      "offset": [
+        0,
+        0,
+        120
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.3,
+        0.3,
+        8
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_07"
+    },
+    {
+      "name": "К07_Труба_средняя_2",
+      "room": "Room_07",
+      "offset": [
+        0,
+        300,
+        120
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.3,
+        0.3,
+        8
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_07"
+    },
+    {
+      "name": "К07_Труба_тонкая_1",
+      "room": "Room_07",
+      "offset": [
+        -300,
+        -200,
+        50
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.15,
+        0.15,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_07"
+    },
+    {
+      "name": "К07_Труба_тонкая_2",
+      "room": "Room_07",
+      "offset": [
+        300,
+        200,
+        50
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.15,
+        0.15,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_07"
+    },
+    {
+      "name": "К07_Настил_1",
+      "room": "Room_07",
+      "offset": [
+        -300,
+        0,
+        15
+      ],
+      "asset": "cube",
+      "scale": [
+        1.2,
+        0.4,
+        0.05
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_07"
+    },
+    {
+      "name": "К07_Настил_2",
+      "room": "Room_07",
+      "offset": [
+        300,
+        200,
+        15
+      ],
+      "asset": "cube",
+      "scale": [
+        1.2,
+        0.4,
+        0.05
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_07"
+    },
+    {
+      "name": "К07_Настил_3",
+      "room": "Room_07",
+      "offset": [
+        0,
+        -300,
+        15
+      ],
+      "asset": "cube",
+      "scale": [
+        1.2,
+        0.4,
+        0.05
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_07"
+    },
+    {
+      "name": "К07_Кабельный_лоток_1",
+      "room": "Room_07",
+      "offset": [
+        0,
+        -400,
+        200
+      ],
+      "asset": "cube",
+      "scale": [
+        0.2,
+        0.1,
+        9
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_07"
+    },
+    {
+      "name": "К07_Кабельный_лоток_2",
+      "room": "Room_07",
+      "offset": [
+        0,
+        400,
+        200
+      ],
+      "asset": "cube",
+      "scale": [
+        0.2,
+        0.1,
+        9
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_07"
+    },
+    {
+      "name": "К07_Электрощит",
+      "room": "Room_07",
+      "offset": [
+        -500,
+        0,
+        150
+      ],
+      "asset": "cube",
+      "scale": [
+        0.6,
+        0.15,
+        1.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_07"
+    },
+    {
+      "name": "К07_Свет",
+      "room": "Room_07",
+      "offset": [
+        0,
+        0,
+        350
+      ],
+      "type": "light",
+      "intensity": 20,
+      "color": [
+        255,
+        180,
+        100
+      ],
+      "radius": 900,
+      "folder": "Lighting"
+    },
+    {
+      "_comment": "ROOM 08"
+    },
+    {
+      "name": "К08_Вода",
+      "room": "Room_08",
+      "offset": [
+        0,
+        0,
+        5
+      ],
+      "type": "water",
+      "scale": [
+        8,
+        16
+      ],
+      "folder": "Details/Room_08"
+    },
+    {
+      "name": "К08_Труба_толстая",
+      "room": "Room_08",
+      "offset": [
+        0,
+        0,
+        150
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.5,
+        0.5,
+        14
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_08"
+    },
+    {
+      "name": "К08_Труба_средняя",
+      "room": "Room_08",
+      "offset": [
+        0,
+        0,
+        250
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.3,
+        0.3,
+        14
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_08"
+    },
+    {
+      "name": "К08_Труба_тонкая_1",
+      "room": "Room_08",
+      "offset": [
+        -200,
+        -500,
+        50
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.15,
+        0.15,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_08"
+    },
+    {
+      "name": "К08_Труба_тонкая_2",
+      "room": "Room_08",
+      "offset": [
+        200,
+        500,
+        50
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.15,
+        0.15,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_08"
+    },
+    {
+      "name": "К08_Решетка_1",
+      "room": "Room_08",
+      "offset": [
+        0,
+        -600,
+        20
+      ],
+      "asset": "plane",
+      "scale": [
+        3,
+        0.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_08"
+    },
+    {
+      "name": "К08_Решетка_2",
+      "room": "Room_08",
+      "offset": [
+        0,
+        600,
+        20
+      ],
+      "asset": "plane",
+      "scale": [
+        3,
+        0.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_08"
+    },
+    {
+      "name": "К08_Насос",
+      "room": "Room_08",
+      "offset": [
+        -200,
+        0,
+        40
+      ],
+      "asset": "cube",
+      "scale": [
+        0.8,
+        0.8,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_08"
+    },
+    {
+      "name": "К08_Свет",
+      "room": "Room_08",
+      "offset": [
+        0,
+        0,
+        350
+      ],
+      "type": "light",
+      "intensity": 20,
+      "color": [
+        200,
+        220,
+        255
+      ],
+      "radius": 1100,
+      "folder": "Lighting"
+    },
+    {
+      "_comment": "ROOM 09"
+    },
+    {
+      "name": "К09_Обломок_1",
+      "room": "Room_09",
+      "offset": [
+        -300,
+        -400,
+        30
+      ],
+      "asset": "cube",
+      "scale": [
+        2,
+        1.5,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        20
+      ],
+      "folder": "Details/Room_09"
+    },
+    {
+      "name": "К09_Обломок_2",
+      "room": "Room_09",
+      "offset": [
+        400,
+        300,
+        20
+      ],
+      "asset": "cube",
+      "scale": [
+        1.5,
+        1,
+        0.8
+      ],
+      "rotation": [
+        0,
+        0,
+        -25
+      ],
+      "folder": "Details/Room_09"
+    },
+    {
+      "name": "К09_Обломок_3",
+      "room": "Room_09",
+      "offset": [
+        0,
+        0,
+        40
+      ],
+      "asset": "cube",
+      "scale": [
+        3,
+        2,
+        0.6
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "folder": "Details/Room_09"
+    },
+    {
+      "name": "К09_Обломок_4",
+      "room": "Room_09",
+      "offset": [
+        -500,
+        500,
+        25
+      ],
+      "asset": "cube",
+      "scale": [
+        1.5,
+        1.5,
+        0.5
+      ],
+      "rotation": [
+        0,
+        0,
+        -15
+      ],
+      "folder": "Details/Room_09"
+    },
+    {
+      "name": "К09_Обломок_5",
+      "room": "Room_09",
+      "offset": [
+        500,
+        -500,
+        35
+      ],
+      "asset": "cube",
+      "scale": [
+        2,
+        1,
+        0.7
+      ],
+      "rotation": [
+        0,
+        0,
+        30
+      ],
+      "folder": "Details/Room_09"
+    },
+    {
+      "name": "К09_Ящик_1",
+      "room": "Room_09",
+      "offset": [
+        -400,
+        200,
+        20
+      ],
+      "asset": "cube",
+      "scale": [
+        0.7,
+        0.5,
+        0.5
+      ],
+      "rotation": [
+        0,
+        0,
+        10
+      ],
+      "folder": "Details/Room_09"
+    },
+    {
+      "name": "К09_Ящик_2",
+      "room": "Room_09",
+      "offset": [
+        300,
+        -300,
+        20
+      ],
+      "asset": "cube",
+      "scale": [
+        0.5,
+        0.4,
+        0.4
+      ],
+      "rotation": [
+        0,
+        0,
+        -20
+      ],
+      "folder": "Details/Room_09"
+    },
+    {
+      "name": "К09_Нарост_1",
+      "room": "Room_09",
+      "offset": [
+        400,
+        -400,
+        50
+      ],
+      "asset": "sphere",
+      "scale": [
+        1,
+        1,
+        0.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_09"
+    },
+    {
+      "name": "К09_Нарост_2",
+      "room": "Room_09",
+      "offset": [
+        -300,
+        400,
+        40
+      ],
+      "asset": "sphere",
+      "scale": [
+        0.8,
+        0.8,
+        0.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_09"
+    },
+    {
+      "name": "К09_Нарост_3",
+      "room": "Room_09",
+      "offset": [
+        0,
+        -600,
+        60
+      ],
+      "asset": "sphere",
+      "scale": [
+        1.2,
+        1,
+        0.9
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_09"
+    },
+    {
+      "name": "К09_Труба_обломанная",
+      "room": "Room_09",
+      "offset": [
+        200,
+        500,
+        80
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.3,
+        0.3,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        30
+      ],
+      "folder": "Details/Room_09"
+    },
+    {
+      "name": "К09_Свет",
+      "room": "Room_09",
+      "offset": [
+        0,
+        0,
+        350
+      ],
+      "type": "light",
+      "intensity": 20,
+      "color": [
+        255,
+        150,
+        70
+      ],
+      "radius": 1200,
+      "folder": "Lighting"
+    },
+    {
+      "_comment": "ROOM 10"
+    },
+    {
+      "name": "К10_Насос_1",
+      "room": "Room_10",
+      "offset": [
+        -500,
+        -200,
+        120
+      ],
+      "asset": "cylinder",
+      "scale": [
+        1.2,
+        1.2,
+        3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_10"
+    },
+    {
+      "name": "К10_Насос_2",
+      "room": "Room_10",
+      "offset": [
+        500,
+        -200,
+        120
+      ],
+      "asset": "cylinder",
+      "scale": [
+        1.2,
+        1.2,
+        3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_10"
+    },
+    {
+      "name": "К10_Насос_3",
+      "room": "Room_10",
+      "offset": [
+        0,
+        300,
+        120
+      ],
+      "asset": "cylinder",
+      "scale": [
+        1.2,
+        1.2,
+        3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_10"
+    },
+    {
+      "name": "К10_Труба_толстая",
+      "room": "Room_10",
+      "offset": [
+        0,
+        0,
+        350
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.6,
+        0.6,
+        10
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_10"
+    },
+    {
+      "name": "К10_Труба_средняя_1",
+      "room": "Room_10",
+      "offset": [
+        -500,
+        0,
+        200
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.35,
+        0.35,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_10"
+    },
+    {
+      "name": "К10_Труба_средняя_2",
+      "room": "Room_10",
+      "offset": [
+        500,
+        0,
+        200
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.35,
+        0.35,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_10"
+    },
+    {
+      "name": "К10_Труба_средняя_3",
+      "room": "Room_10",
+      "offset": [
+        0,
+        300,
+        200
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.35,
+        0.35,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_10"
+    },
+    {
+      "name": "К10_Труба_тонкая_1",
+      "room": "Room_10",
+      "offset": [
+        -200,
+        -300,
+        50
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.15,
+        0.15,
+        6
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_10"
+    },
+    {
+      "name": "К10_Труба_тонкая_2",
+      "room": "Room_10",
+      "offset": [
+        200,
+        300,
+        50
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.15,
+        0.15,
+        6
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_10"
+    },
+    {
+      "name": "К10_Пульт",
+      "room": "Room_10",
+      "offset": [
+        -800,
+        400,
+        50
+      ],
+      "asset": "cube",
+      "scale": [
+        1,
+        0.5,
+        1.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_10"
+    },
+    {
+      "name": "К10_Щит",
+      "room": "Room_10",
+      "offset": [
+        800,
+        400,
+        150
+      ],
+      "asset": "cube",
+      "scale": [
+        0.7,
+        0.15,
+        1.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_10"
+    },
+    {
+      "name": "К10_Свет",
+      "room": "Room_10",
+      "offset": [
+        0,
+        0,
+        350
+      ],
+      "type": "light",
+      "intensity": 20,
+      "color": [
+        255,
+        180,
+        100
+      ],
+      "radius": 1300,
+      "folder": "Lighting"
+    },
+    {
+      "_comment": "ROOM 11"
+    },
+    {
+      "name": "К11_Вода",
+      "room": "Room_11",
+      "offset": [
+        0,
+        0,
+        8
+      ],
+      "type": "water",
+      "scale": [
+        18,
+        11
+      ],
+      "folder": "Details/Room_11"
+    },
+    {
+      "name": "К11_Труба_толстая",
+      "room": "Room_11",
+      "offset": [
+        0,
+        0,
+        120
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.4,
+        0.4,
+        14
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_11"
+    },
+    {
+      "name": "К11_Труба_средняя",
+      "room": "Room_11",
+      "offset": [
+        0,
+        300,
+        100
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.25,
+        0.25,
+        10
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_11"
+    },
+    {
+      "name": "К11_Труба_тонкая_1",
+      "room": "Room_11",
+      "offset": [
+        -500,
+        0,
+        50
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.15,
+        0.15,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_11"
+    },
+    {
+      "name": "К11_Труба_тонкая_2",
+      "room": "Room_11",
+      "offset": [
+        500,
+        0,
+        50
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.15,
+        0.15,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_11"
+    },
+    {
+      "name": "К11_Настил_1",
+      "room": "Room_11",
+      "offset": [
+        -400,
+        0,
+        15
+      ],
+      "asset": "cube",
+      "scale": [
+        1,
+        0.3,
+        0.05
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_11"
+    },
+    {
+      "name": "К11_Настил_2",
+      "room": "Room_11",
+      "offset": [
+        400,
+        200,
+        15
+      ],
+      "asset": "cube",
+      "scale": [
+        1,
+        0.3,
+        0.05
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_11"
+    },
+    {
+      "name": "К11_Насос",
+      "room": "Room_11",
+      "offset": [
+        0,
+        -300,
+        30
+      ],
+      "asset": "cube",
+      "scale": [
+        0.6,
+        0.6,
+        0.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_11"
+    },
+    {
+      "name": "К11_Свет",
+      "room": "Room_11",
+      "offset": [
+        0,
+        0,
+        350
+      ],
+      "type": "light",
+      "intensity": 20,
+      "color": [
+        200,
+        220,
+        255
+      ],
+      "radius": 1000,
+      "folder": "Lighting"
+    },
+    {
+      "_comment": "ROOM 12"
+    },
+    {
+      "name": "К12_Вода",
+      "room": "Room_12",
+      "offset": [
+        0,
+        0,
+        5
+      ],
+      "type": "water",
+      "scale": [
+        16,
+        18
+      ],
+      "folder": "Details/Room_12"
+    },
+    {
+      "name": "К12_Насос_1",
+      "room": "Room_12",
+      "offset": [
+        -600,
+        -500,
+        40
+      ],
+      "asset": "cube",
+      "scale": [
+        0.9,
+        0.9,
+        1.2
+      ],
+      "rotation": [
+        0,
+        0,
+        20
+      ],
+      "folder": "Details/Room_12"
+    },
+    {
+      "name": "К12_Насос_2",
+      "room": "Room_12",
+      "offset": [
+        600,
+        500,
+        40
+      ],
+      "asset": "cube",
+      "scale": [
+        0.9,
+        0.9,
+        1.2
+      ],
+      "rotation": [
+        0,
+        0,
+        -20
+      ],
+      "folder": "Details/Room_12"
+    },
+    {
+      "name": "К12_Насос_3",
+      "room": "Room_12",
+      "offset": [
+        -600,
+        500,
+        40
+      ],
+      "asset": "cube",
+      "scale": [
+        0.9,
+        0.9,
+        1.2
+      ],
+      "rotation": [
+        0,
+        0,
+        30
+      ],
+      "folder": "Details/Room_12"
+    },
+    {
+      "name": "К12_Насос_4",
+      "room": "Room_12",
+      "offset": [
+        600,
+        -500,
+        40
+      ],
+      "asset": "cube",
+      "scale": [
+        0.9,
+        0.9,
+        1.2
+      ],
+      "rotation": [
+        0,
+        0,
+        -30
+      ],
+      "folder": "Details/Room_12"
+    },
+    {
+      "name": "К12_Труба_толстая",
+      "room": "Room_12",
+      "offset": [
+        0,
+        0,
+        150
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.5,
+        0.5,
+        10
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_12"
+    },
+    {
+      "name": "К12_Труба_средняя_1",
+      "room": "Room_12",
+      "offset": [
+        -500,
+        0,
+        120
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.3,
+        0.3,
+        7
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_12"
+    },
+    {
+      "name": "К12_Труба_средняя_2",
+      "room": "Room_12",
+      "offset": [
+        500,
+        0,
+        120
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.3,
+        0.3,
+        7
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_12"
+    },
+    {
+      "name": "К12_Труба_тонкая_1",
+      "room": "Room_12",
+      "offset": [
+        0,
+        -700,
+        50
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.15,
+        0.15,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_12"
+    },
+    {
+      "name": "К12_Труба_тонкая_2",
+      "room": "Room_12",
+      "offset": [
+        0,
+        700,
+        50
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.15,
+        0.15,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_12"
+    },
+    {
+      "name": "К12_Свет",
+      "room": "Room_12",
+      "offset": [
+        0,
+        0,
+        350
+      ],
+      "type": "light",
+      "intensity": 20,
+      "color": [
+        200,
+        220,
+        255
+      ],
+      "radius": 1200,
+      "folder": "Lighting"
+    },
+    {
+      "_comment": "ROOM 13"
+    },
+    {
+      "name": "К13_Лоток_1",
+      "room": "Room_13",
+      "offset": [
+        0,
+        -150,
+        180
+      ],
+      "asset": "cube",
+      "scale": [
+        0.2,
+        0.08,
+        14
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_13"
+    },
+    {
+      "name": "К13_Лоток_2",
+      "room": "Room_13",
+      "offset": [
+        0,
+        -150,
+        140
+      ],
+      "asset": "cube",
+      "scale": [
+        0.2,
+        0.08,
+        14
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_13"
+    },
+    {
+      "name": "К13_Лоток_3",
+      "room": "Room_13",
+      "offset": [
+        0,
+        -150,
+        100
+      ],
+      "asset": "cube",
+      "scale": [
+        0.2,
+        0.08,
+        14
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_13"
+    },
+    {
+      "name": "К13_Щит_1",
+      "room": "Room_13",
+      "offset": [
+        -500,
+        150,
+        150
+      ],
+      "asset": "cube",
+      "scale": [
+        0.8,
+        0.15,
+        1.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_13"
+    },
+    {
+      "name": "К13_Щит_2",
+      "room": "Room_13",
+      "offset": [
+        0,
+        150,
+        150
+      ],
+      "asset": "cube",
+      "scale": [
+        0.8,
+        0.15,
+        1.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_13"
+    },
+    {
+      "name": "К13_Щит_3",
+      "room": "Room_13",
+      "offset": [
+        500,
+        150,
+        150
+      ],
+      "asset": "cube",
+      "scale": [
+        0.8,
+        0.15,
+        1.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_13"
+    },
+    {
+      "name": "К13_Труба_средняя",
+      "room": "Room_13",
+      "offset": [
+        0,
+        0,
+        100
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.25,
+        0.25,
+        12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Room_13"
+    },
+    {
+      "name": "К13_Ящик",
+      "room": "Room_13",
+      "offset": [
+        300,
+        -100,
+        20
+      ],
+      "asset": "cube",
+      "scale": [
+        0.5,
+        0.3,
+        0.3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_13"
+    },
+    {
+      "name": "К13_Свет",
+      "room": "Room_13",
+      "offset": [
+        0,
+        0,
+        350
+      ],
+      "type": "light",
+      "intensity": 20,
+      "color": [
+        255,
+        180,
+        100
+      ],
+      "radius": 900,
+      "folder": "Lighting"
+    },
+    {
+      "_comment": "ROOM 14"
+    },
+    {
+      "name": "К14_Ящик_1",
+      "room": "Room_14",
+      "offset": [
+        -300,
+        -400,
+        20
+      ],
+      "asset": "cube",
+      "scale": [
+        0.7,
+        0.5,
+        0.5
+      ],
+      "rotation": [
+        0,
+        0,
+        5
+      ],
+      "folder": "Details/Room_14"
+    },
+    {
+      "name": "К14_Ящик_2",
+      "room": "Room_14",
+      "offset": [
+        200,
+        300,
+        20
+      ],
+      "asset": "cube",
+      "scale": [
+        0.6,
+        0.4,
+        0.4
+      ],
+      "rotation": [
+        0,
+        0,
+        -10
+      ],
+      "folder": "Details/Room_14"
+    },
+    {
+      "name": "К14_Ящик_3",
+      "room": "Room_14",
+      "offset": [
+        -200,
+        500,
+        20
+      ],
+      "asset": "cube",
+      "scale": [
+        0.5,
+        0.3,
+        0.3
+      ],
+      "rotation": [
+        0,
+        0,
+        15
+      ],
+      "folder": "Details/Room_14"
+    },
+    {
+      "name": "К14_Насос_1",
+      "room": "Room_14",
+      "offset": [
+        300,
+        -300,
+        50
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.6,
+        0.6,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        25
+      ],
+      "folder": "Details/Room_14"
+    },
+    {
+      "name": "К14_Насос_2",
+      "room": "Room_14",
+      "offset": [
+        -300,
+        200,
+        40
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.5,
+        0.5,
+        0.8
+      ],
+      "rotation": [
+        0,
+        0,
+        -20
+      ],
+      "folder": "Details/Room_14"
+    },
+    {
+      "name": "К14_Насос_3",
+      "room": "Room_14",
+      "offset": [
+        0,
+        -500,
+        45
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.55,
+        0.55,
+        0.9
+      ],
+      "rotation": [
+        0,
+        0,
+        10
+      ],
+      "folder": "Details/Room_14"
+    },
+    {
+      "name": "К14_Труба_лежит",
+      "room": "Room_14",
+      "offset": [
+        0,
+        0,
+        15
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.3,
+        0.3,
+        4
+      ],
+      "rotation": [
+        0,
+        90,
+        15
+      ],
+      "folder": "Details/Room_14"
+    },
+    {
+      "name": "К14_Труба_стоит",
+      "room": "Room_14",
+      "offset": [
+        -400,
+        -100,
+        60
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.25,
+        0.25,
+        2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_14"
+    },
+    {
+      "name": "К14_Бочка",
+      "room": "Room_14",
+      "offset": [
+        400,
+        400,
+        30
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.5,
+        0.5,
+        0.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "folder": "Details/Room_14"
+    },
+    {
+      "name": "К14_Свет",
+      "room": "Room_14",
+      "offset": [
+        0,
+        0,
+        350
+      ],
+      "type": "light",
+      "intensity": 20,
+      "color": [
+        255,
+        180,
+        100
+      ],
+      "radius": 900,
+      "folder": "Lighting"
+    },
+    {
+      "_comment": "CORRIDOR"
+    },
+    {
+      "name": "Кор_Труба_средняя",
+      "room": "Corridor_to_07",
+      "offset": [
+        0,
+        0,
+        100
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.3,
+        0.3,
+        14
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Corridors"
+    },
+    {
+      "name": "Кор_Труба_тонкая",
+      "room": "Corridor_to_07",
+      "offset": [
+        0,
+        50,
+        50
+      ],
+      "asset": "cylinder",
+      "scale": [
+        0.15,
+        0.15,
+        12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Corridors"
+    },
+    {
+      "name": "Кор_Кабель",
+      "room": "Corridor_to_07",
+      "offset": [
+        0,
+        -50,
+        150
+      ],
+      "asset": "cube",
+      "scale": [
+        0.1,
+        0.1,
+        14
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "folder": "Details/Corridors"
+    },
+    {
+      "name": "Кор_Свет",
+      "room": "Corridor_to_07",
+      "offset": [
+        0,
+        0,
+        300
+      ],
+      "type": "light",
+      "intensity": 20,
+      "color": [
+        255,
+        180,
+        100
+      ],
+      "radius": 600,
+      "folder": "Lighting"
+    }
+  ]
+}

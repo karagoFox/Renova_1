@@ -1,0 +1,430 @@
+{
+  "level": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap",
+  "note": "Блокаут этажа -4 'Коллектор'. Масштаб: 1 unit = 1 см. Координаты в см, scale в метрах (базовый куб/цилиндр = 1×1×1 м). Высота помещений 4 м.",
+  "objects": [
+    { "_comment": "=== КОМНАТА 6: Центральный отстойник (Ø16 м) ===" },
+    {
+      "name": "Отстойник_стена",
+      "type": "mesh",
+      "asset": "cylinder",
+      "location": [0, 0, 200],
+      "scale": [16, 16, 2],
+      "rotation": [0, 0, 0],
+      "folder": "Blockout/Room_06_Sedimentation"
+    },
+    {
+      "name": "Отстойник_вода",
+      "type": "water",
+      "location": [0, 0, 10],
+      "scale": [15, 15, 1],
+      "folder": "Blockout/Room_06_Sedimentation"
+    },
+    {
+      "name": "Отстойник_насос",
+      "type": "mesh",
+      "asset": "cube",
+      "location": [0, 0, 50],
+      "scale": [0.6, 0.6, 0.8],
+      "folder": "Blockout/Room_06_Sedimentation"
+    },
+    {
+      "name": "Отстойник_потолок",
+      "type": "ceiling",
+      "location": [0, 0, 400],
+      "scale": [17, 17],
+      "folder": "Blockout/Room_06_Sedimentation"
+    },
+
+    { "_comment": "=== КОМНАТА 1: Камера отстоя (8×6 м) ===" },
+    {
+      "name": "Камера_пол",
+      "type": "floor",
+      "location": [-1400, -1800, 0],
+      "scale": [8, 6],
+      "folder": "Blockout/Room_01_Camera"
+    },
+    {
+      "name": "Камера_стена_С",
+      "type": "wall",
+      "location": [-1400, -2150, 200],
+      "scale": [8.4, 0.2, 4],
+      "folder": "Blockout/Room_01_Camera"
+    },
+    {
+      "name": "Камера_стена_Ю",
+      "type": "wall",
+      "location": [-1400, -1450, 200],
+      "scale": [8.4, 0.2, 4],
+      "folder": "Blockout/Room_01_Camera"
+    },
+    {
+      "name": "Камера_стена_З",
+      "type": "wall",
+      "location": [-1820, -1800, 200],
+      "scale": [0.2, 6.4, 4],
+      "folder": "Blockout/Room_01_Camera"
+    },
+    {
+      "name": "Камера_стена_В",
+      "type": "wall",
+      "location": [-980, -1800, 200],
+      "scale": [0.2, 6.4, 4],
+      "folder": "Blockout/Room_01_Camera"
+    },
+    {
+      "name": "Камера_потолок",
+      "type": "ceiling",
+      "location": [-1400, -1800, 400],
+      "scale": [8.4, 6.4],
+      "folder": "Blockout/Room_01_Camera"
+    },
+
+    { "_comment": "=== КОМНАТА 3: Резервуар сточных вод (10×8 м) ===" },
+    {
+      "name": "Резервуар_пол",
+      "type": "floor",
+      "location": [1600, -1400, 0],
+      "scale": [10, 8],
+      "folder": "Blockout/Room_03_Reservoir"
+    },
+    {
+      "name": "Резервуар_вода",
+      "type": "water",
+      "location": [1600, -1400, 8],
+      "scale": [9.6, 7.6, 1],
+      "folder": "Blockout/Room_03_Reservoir"
+    },
+    {
+      "name": "Резервуар_стена_С",
+      "type": "wall",
+      "location": [1600, -1820, 200],
+      "scale": [10.4, 0.2, 4],
+      "folder": "Blockout/Room_03_Reservoir"
+    },
+    {
+      "name": "Резервуар_стена_Ю",
+      "type": "wall",
+      "location": [1600, -980, 200],
+      "scale": [10.4, 0.2, 4],
+      "folder": "Blockout/Room_03_Reservoir"
+    },
+    {
+      "name": "Резервуар_стена_З",
+      "type": "wall",
+      "location": [1080, -1400, 200],
+      "scale": [0.2, 8.4, 4],
+      "folder": "Blockout/Room_03_Reservoir"
+    },
+    {
+      "name": "Резервуар_стена_В",
+      "type": "wall",
+      "location": [2120, -1400, 200],
+      "scale": [0.2, 8.4, 4],
+      "folder": "Blockout/Room_03_Reservoir"
+    },
+    {
+      "name": "Резервуар_потолок",
+      "type": "ceiling",
+      "location": [1600, -1400, 400],
+      "scale": [10.4, 8.4],
+      "folder": "Blockout/Room_03_Reservoir"
+    },
+
+    { "_comment": "=== КОМНАТА 10: Насосная станция (8×6 м) ===" },
+    {
+      "name": "Насосная_пол",
+      "type": "floor",
+      "location": [0, 1600, 0],
+      "scale": [8, 6],
+      "folder": "Blockout/Room_10_PumpStation"
+    },
+    {
+      "name": "Насосная_стена_С",
+      "type": "wall",
+      "location": [0, 1320, 200],
+      "scale": [8.4, 0.2, 4],
+      "folder": "Blockout/Room_10_PumpStation"
+    },
+    {
+      "name": "Насосная_стена_Ю",
+      "type": "wall",
+      "location": [0, 1880, 200],
+      "scale": [8.4, 0.2, 4],
+      "folder": "Blockout/Room_10_PumpStation"
+    },
+    {
+      "name": "Насосная_стена_З",
+      "type": "wall",
+      "location": [-420, 1600, 200],
+      "scale": [0.2, 6.4, 4],
+      "folder": "Blockout/Room_10_PumpStation"
+    },
+    {
+      "name": "Насосная_стена_В",
+      "type": "wall",
+      "location": [420, 1600, 200],
+      "scale": [0.2, 6.4, 4],
+      "folder": "Blockout/Room_10_PumpStation"
+    },
+    {
+      "name": "Насосная_насос_1",
+      "type": "mesh",
+      "asset": "cube",
+      "location": [-200, 1500, 40],
+      "scale": [0.5, 0.5, 0.6],
+      "rotation": [0, 0, 15],
+      "folder": "Blockout/Room_10_PumpStation"
+    },
+    {
+      "name": "Насосная_насос_2",
+      "type": "mesh",
+      "asset": "cube",
+      "location": [200, 1700, 40],
+      "scale": [0.5, 0.5, 0.6],
+      "rotation": [0, 0, -20],
+      "folder": "Blockout/Room_10_PumpStation"
+    },
+    {
+      "name": "Насосная_потолок",
+      "type": "ceiling",
+      "location": [0, 1600, 400],
+      "scale": [8.4, 6.4],
+      "folder": "Blockout/Room_10_PumpStation"
+    },
+
+    { "_comment": "=== КОМНАТА 12: Бассейн технической воды (10×8 м) ===" },
+    {
+      "name": "Бассейн_пол",
+      "type": "floor",
+      "location": [-1800, 400, 0],
+      "scale": [10, 8],
+      "folder": "Blockout/Room_12_TechPool"
+    },
+    {
+      "name": "Бассейн_вода",
+      "type": "water",
+      "location": [-1800, 400, 6],
+      "scale": [9.6, 7.6, 1],
+      "folder": "Blockout/Room_12_TechPool"
+    },
+    {
+      "name": "Бассейн_стена_С",
+      "type": "wall",
+      "location": [-1800, -20, 200],
+      "scale": [10.4, 0.2, 4],
+      "folder": "Blockout/Room_12_TechPool"
+    },
+    {
+      "name": "Бассейн_стена_Ю",
+      "type": "wall",
+      "location": [-1800, 820, 200],
+      "scale": [10.4, 0.2, 4],
+      "folder": "Blockout/Room_12_TechPool"
+    },
+    {
+      "name": "Бассейн_стена_З",
+      "type": "wall",
+      "location": [-2320, 400, 200],
+      "scale": [0.2, 8.4, 4],
+      "folder": "Blockout/Room_12_TechPool"
+    },
+    {
+      "name": "Бассейн_стена_В",
+      "type": "wall",
+      "location": [-1280, 400, 200],
+      "scale": [0.2, 8.4, 4],
+      "folder": "Blockout/Room_12_TechPool"
+    },
+    {
+      "name": "Бассейн_потолок",
+      "type": "ceiling",
+      "location": [-1800, 400, 400],
+      "scale": [10.4, 8.4],
+      "folder": "Blockout/Room_12_TechPool"
+    },
+
+    { "_comment": "=== ТРУБЫ (координаты в см, radius в метрах) ===" },
+    {
+      "name": "Труба_магистраль_СЮ",
+      "type": "pipe",
+      "start": [0, -2000, 300],
+      "end": [0, 2000, 300],
+      "radius": 0.25,
+      "folder": "Blockout/Pipes"
+    },
+    {
+      "name": "Труба_магистраль_ЗВ",
+      "type": "pipe",
+      "start": [-2500, 0, 350],
+      "end": [2500, 0, 350],
+      "radius": 0.3,
+      "folder": "Blockout/Pipes"
+    },
+    {
+      "name": "Труба_резервуар_отстойник",
+      "type": "pipe",
+      "start": [800, -800, 280],
+      "end": [400, -200, 280],
+      "radius": 0.2,
+      "folder": "Blockout/Pipes"
+    },
+    {
+      "name": "Труба_бассейн_отстойник",
+      "type": "pipe",
+      "start": [-800, 200, 260],
+      "end": [-300, 100, 260],
+      "radius": 0.2,
+      "folder": "Blockout/Pipes"
+    },
+    {
+      "name": "Труба_насосная_восток",
+      "type": "pipe",
+      "start": [500, 1600, 290],
+      "end": [1800, 1400, 290],
+      "radius": 0.18,
+      "folder": "Blockout/Pipes"
+    },
+
+    { "_comment": "=== КОРИДОРЫ ===" },
+    {
+      "name": "Коридор_С_пол",
+      "type": "floor",
+      "location": [0, -1200, 0],
+      "scale": [4, 6],
+      "folder": "Blockout/Corridors"
+    },
+    {
+      "name": "Коридор_Ю_пол",
+      "type": "floor",
+      "location": [0, 1000, 0],
+      "scale": [4, 4],
+      "folder": "Blockout/Corridors"
+    },
+    {
+      "name": "Коридор_З_пол",
+      "type": "floor",
+      "location": [-1000, 0, 0],
+      "scale": [6, 4],
+      "folder": "Blockout/Corridors"
+    },
+    {
+      "name": "Коридор_В_пол",
+      "type": "floor",
+      "location": [1000, 0, 0],
+      "scale": [6, 4],
+      "folder": "Blockout/Corridors"
+    },
+
+    { "_comment": "=== ОСВЕЩЕНИЕ (тёплый оранжевый, как в заброшенном заводе) ===" },
+    {
+      "name": "Свет_отстойник",
+      "type": "light",
+      "location": [0, 0, 350],
+      "intensity": 12000,
+      "color": [255, 160, 80],
+      "attenuation_radius": 1800,
+      "folder": "Lighting"
+    },
+    {
+      "name": "Свет_камера_отстоя",
+      "type": "light",
+      "location": [-1400, -1800, 350],
+      "intensity": 6000,
+      "color": [255, 180, 100],
+      "attenuation_radius": 1000,
+      "folder": "Lighting"
+    },
+    {
+      "name": "Свет_резервуар",
+      "type": "light",
+      "location": [1600, -1400, 350],
+      "intensity": 6000,
+      "color": [255, 180, 100],
+      "attenuation_radius": 1000,
+      "folder": "Lighting"
+    },
+    {
+      "name": "Свет_насосная",
+      "type": "light",
+      "location": [0, 1600, 350],
+      "intensity": 5000,
+      "color": [255, 200, 120],
+      "attenuation_radius": 900,
+      "folder": "Lighting"
+    },
+    {
+      "name": "Свет_бассейн",
+      "type": "light",
+      "location": [-1800, 400, 350],
+      "intensity": 6000,
+      "color": [200, 220, 255],
+      "attenuation_radius": 1000,
+      "folder": "Lighting"
+    },
+    {
+      "name": "Свет_коридор_север",
+      "type": "light",
+      "location": [0, -1200, 350],
+      "intensity": 4000,
+      "color": [255, 180, 100],
+      "attenuation_radius": 700,
+      "folder": "Lighting"
+    },
+    {
+      "name": "Свет_коридор_юг",
+      "type": "light",
+      "location": [0, 1000, 350],
+      "intensity": 4000,
+      "color": [255, 180, 100],
+      "attenuation_radius": 700,
+      "folder": "Lighting"
+    },
+    {
+      "name": "Свет_коридор_запад",
+      "type": "light",
+      "location": [-1000, 0, 350],
+      "intensity": 4000,
+      "color": [255, 180, 100],
+      "attenuation_radius": 700,
+      "folder": "Lighting"
+    },
+    {
+      "name": "Свет_коридор_восток",
+      "type": "light",
+      "location": [1000, 0, 350],
+      "intensity": 4000,
+      "color": [255, 180, 100],
+      "attenuation_radius": 700,
+      "folder": "Lighting"
+    },
+
+    { "_comment": "=== PLACEHOLDER'Ы (замените asset на реальные ассеты) ===" },
+    {
+      "name": "Щит_электрический",
+      "type": "mesh",
+      "asset": "cube",
+      "location": [-1350, -1750, 150],
+      "scale": [0.4, 0.1, 0.8],
+      "rotation": [0, 0, 0],
+      "folder": "Blockout/Objects"
+    },
+    {
+      "name": "Ящик_оборудования",
+      "type": "mesh",
+      "asset": "cube",
+      "location": [1550, -1350, 20],
+      "scale": [0.6, 0.4, 0.4],
+      "rotation": [0, 0, 10],
+      "folder": "Blockout/Objects"
+    },
+    {
+      "name": "Лестница_вертикальная",
+      "type": "mesh",
+      "asset": "cube",
+      "location": [-400, -2000, 200],
+      "scale": [0.8, 0.3, 3.5],
+      "rotation": [0, 0, 0],
+      "folder": "Blockout/Stairs"
+    }
+  ]
+}

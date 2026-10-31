@@ -1,0 +1,17 @@
+{
+  "level": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap",
+  "objects": [
+    {
+      "asset_path": "/Engine/BasicShapes/Cube",
+      "location": [0, 0, 100],
+      "rotation": [0, 0, 0],
+      "scale": [1, 1, 1]
+    },
+    {
+      "asset_path": "/Engine/BasicShapes/Sphere",
+      "location": [300, 0, 100],
+      "rotation": [0, 0, 0],
+      "scale": [1.5, 1.5, 1.5]
+    }
+  ]
+}
