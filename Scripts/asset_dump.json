@@ -1,0 +1,384 @@
+{
+ "/Game/Fab/Factory_Boiler_and_metal_tanks/factory_boiler_and_metal_tanks/StaticMeshes/factory_boiler_and_metal_tanks": {
+  "class": "StaticMesh",
+  "min": [
+   -1681.4,
+   543.0,
+   -13.4
+  ],
+  "max": [
+   -1548.9,
+   939.1,
+   349.7
+  ],
+  "size": [
+   132.5,
+   396.1,
+   363.1
+  ],
+  "triangles": 259328,
+  "materials": [
+   "Pipes_and_controller_box",
+   "Factory_boiler",
+   "Structure"
+  ]
+ },
+ "/Game/Fab/Tanks_with_pipes_-_industrial_equipment/tanks_with_pipes_industrial_equipment/StaticMeshes/tanks_with_pipes_industrial_equipment": {
+  "class": "StaticMesh",
+  "min": [
+   -107.7,
+   -66.8,
+   -0.0
+  ],
+  "max": [
+   338.3,
+   119.3,
+   145.3
+  ],
+  "size": [
+   446.1,
+   186.1,
+   145.3
+  ],
+  "triangles": 12372,
+  "materials": [
+   "Material12"
+  ]
+ },
+ "/Game/Fab/Liquid_storage_models_pack/liquid_storage_models_pack/StaticMeshes/liquid_storage_models_pack": {
+  "class": "StaticMesh",
+  "min": [
+   -41326.7,
+   -56474.6,
+   -0.0
+  ],
+  "max": [
+   26652.6,
+   -32080.2,
+   25178.9
+  ],
+  "size": [
+   67979.3,
+   24394.4,
+   25178.9
+  ],
+  "triangles": 21458,
+  "materials": [
+   "storage"
+  ]
+ },
+ "/Game/Fab/Industrial_machine/industrial_machine/StaticMeshes/industrial_machine": {
+  "class": "StaticMesh",
+  "min": [
+   -3698.0,
+   -24528.9,
+   14.4
+  ],
+  "max": [
+   3883.5,
+   24528.9,
+   7802.6
+  ],
+  "size": [
+   7581.6,
+   49057.9,
+   7788.2
+  ],
+  "triangles": 135768,
+  "materials": [
+   "part1",
+   "part2"
+  ]
+ },
+ "/Game/Fab/Copper_Pipe_Section/copper_pipe_section/StaticMeshes/copper_pipe_section": {
+  "class": "StaticMesh",
+  "min": [
+   -2257.4,
+   -125.5,
+   -67.6
+  ],
+  "max": [
+   -1678.1,
+   4753.7,
+   1124.8
+  ],
+  "size": [
+   579.3,
+   4879.2,
+   1192.4
+  ],
+  "triangles": 48634,
+  "materials": [
+   "CAOS1",
+   "Material_003",
+   "Material_002",
+   "Material_005"
+  ]
+ },
+ "/Game/Fab/Old_Rusted_Modular_Pipes/old_rusted_modular_pipes/StaticMeshes/old_rusted_modular_pipes": {
+  "class": "StaticMesh",
+  "min": [
+   -787.1,
+   -441.6,
+   -20.8
+  ],
+  "max": [
+   926.2,
+   438.7,
+   85.3
+  ],
+  "size": [
+   1713.3,
+   880.3,
+   106.2
+  ],
+  "triangles": 16120,
+  "materials": [
+   "pipes_002",
+   "stoppers_001"
+  ]
+ },
+ "/Game/Fab/FREE_Industrial-Stairs/scene/StaticMeshes/scene": {
+  "class": "StaticMesh",
+  "min": [
+   -35.7,
+   -96.7,
+   -100.0
+  ],
+  "max": [
+   35.7,
+   96.7,
+   100.0
+  ],
+  "size": [
+   71.4,
+   193.4,
+   200.0
+  ],
+  "triangles": 146660,
+  "materials": [
+   "M_Stairs"
+  ]
+ },
+ "/Game/Fab/Megascans/3D/Modular_Stairs_Kit_wlombbzdw/Medium/SM_wlombbzdw_tier_2/StaticMeshes/SM_wlombbzdw_0": {
+  "class": "StaticMesh",
+  "min": [
+   -52.9,
+   -138.7,
+   1.7
+  ],
+  "max": [
+   54.8,
+   6.6,
+   247.3
+  ],
+  "size": [
+   107.7,
+   145.4,
+   245.6
+  ],
+  "triangles": 2300,
+  "materials": [
+   "MI_wlombbzdw"
+  ]
+ },
+ "/Game/Fab/Megascans/3D/Modular_Stairs_Kit_wlombbzdw/Medium/SM_wlombbzdw_tier_2/StaticMeshes/SM_wlombbzdw_1": {
+  "class": "StaticMesh",
+  "min": [
+   -52.5,
+   -6.8,
+   -0.0
+  ],
+  "max": [
+   55.3,
+   46.0,
+   147.4
+  ],
+  "size": [
+   107.8,
+   52.8,
+   147.4
+  ],
+  "triangles": 1932,
+  "materials": [
+   "MI_wlombbzdw"
+  ]
+ },
+ "/Game/Fab/Megascans/3D/Modular_Stairs_Kit_wlombbzdw/Medium/SM_wlombbzdw_tier_2/StaticMeshes/SM_wlombbzdw_2": {
+  "class": "StaticMesh",
+  "min": [
+   -2.0,
+   -1.1,
+   -3.8
+  ],
+  "max": [
+   44.9,
+   26.4,
+   112.4
+  ],
+  "size": [
+   46.9,
+   27.5,
+   116.2
+  ],
+  "triangles": 658,
+  "materials": [
+   "MI_wlombbzdw"
+  ]
+ },
+ "/Game/Fab/Megascans/3D/Modular_Stairs_Kit_wlombbzdw/Medium/SM_wlombbzdw_tier_2/StaticMeshes/SM_wlombbzdw_3": {
+  "class": "StaticMesh",
+  "min": [
+   -3.4,
+   -1.4,
+   -3.8
+  ],
+  "max": [
+   174.6,
+   6.5,
+   112.6
+  ],
+  "size": [
+   178.0,
+   7.9,
+   116.4
+  ],
+  "triangles": 752,
+  "materials": [
+   "MI_wlombbzdw"
+  ]
+ },
+ "/Game/Fab/Megascans/3D/Modular_Stairs_Kit_wlombbzdw/Medium/SM_wlombbzdw_tier_2/StaticMeshes/SM_wlombbzdw_4": {
+  "class": "StaticMesh",
+  "min": [
+   -0.0,
+   -70.3,
+   -16.5
+  ],
+  "max": [
+   170.0,
+   70.4,
+   20.4
+  ],
+  "size": [
+   170.0,
+   140.7,
+   36.9
+  ],
+  "triangles": 458,
+  "materials": [
+   "MI_wlombbzdw"
+  ]
+ },
+ "/Game/Fab/Megascans/3D/Modular_Stairs_Kit_wlombbzdw/Medium/SM_wlombbzdw_tier_2/StaticMeshes/SM_wlombbzdw_5": {
+  "class": "StaticMesh",
+  "min": [
+   -47.9,
+   -21.3,
+   1.7
+  ],
+  "max": [
+   50.9,
+   0.0,
+   45.3
+  ],
+  "size": [
+   98.8,
+   21.3,
+   43.6
+  ],
+  "triangles": 814,
+  "materials": [
+   "MI_wlombbzdw"
+  ]
+ },
+ "/Game/WaterMaterials/Meshes/SM_Water_Plane": {
+  "class": "StaticMesh",
+  "min": [
+   -750.1,
+   -750.1,
+   -0.4
+  ],
+  "max": [
+   750.0,
+   750.1,
+   0.4
+  ],
+  "size": [
+   1500.1,
+   1500.1,
+   0.8
+  ],
+  "triangles": 1800,
+  "materials": [
+   "M_Ocean"
+  ]
+ },
+ "/Game/MY_Content/Buildings/House_1/StaticMeshes/House_1": {
+  "class": "StaticMesh",
+  "min": [
+   -613.3,
+   -408.0,
+   -28.4
+  ],
+  "max": [
+   578.8,
+   415.3,
+   932.5
+  ],
+  "size": [
+   1192.2,
+   823.3,
+   960.9
+  ],
+  "triangles": 1885,
+  "materials": [
+   "tripo_material_4db210a0-c71e-41f3-914f-6a9eace82021"
+  ]
+ },
+ "/Game/MY_Content/Buildings/House_2/StaticMeshes/House_2": {
+  "class": "StaticMesh",
+  "min": [
+   -2176.3,
+   -1537.7,
+   -110.5
+  ],
+  "max": [
+   1302.6,
+   1537.7,
+   2382.4
+  ],
+  "size": [
+   3478.9,
+   3075.4,
+   2492.9
+  ],
+  "triangles": 372,
+  "materials": [
+   "Material"
+  ]
+ },
+ "/Game/MY_Content/Buildings/House_3/StaticMeshes/House_3": {
+  "class": "StaticMesh",
+  "min": [
+   -16201.6,
+   -6846.9,
+   -114.0
+  ],
+  "max": [
+   644.2,
+   6081.1,
+   6102.8
+  ],
+  "size": [
+   16845.8,
+   12927.9,
+   6216.7
+  ],
+  "triangles": 1989,
+  "materials": [
+   "tripo_material_684718c3-5df7-41f8-8f2c-30ba0158cb69",
+   "Material"
+  ]
+ }
+}

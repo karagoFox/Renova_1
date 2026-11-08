@@ -1,0 +1,35 @@
+{
+  "note": "Дополнение к floor_minus4_details.json: лестницы ступенями, вертикальные лестницы, двери в проёмах стен, трубы в коридорах, наросты в комнате 1. Координаты абсолютные, в см.",
+  "objects": [
+    { "_comment": "=== ЛЕСТНИЦЫ СТУПЕНЯМИ (заменяют кубы из details) ===" },
+    { "type": "stairs", "name": "К02_Лестница_марш", "loc": [1735, 155, 5], "yaw": 0, "width": 80, "rise": 400, "run": 600, "folder": "Blockout/Room_02" },
+    { "type": "stairs", "name": "К06_Лестница_С", "loc": [1860, 725, -95], "yaw": 0, "width": 80, "rise": 150, "run": 250, "folder": "Blockout/Room_06" },
+    { "type": "stairs", "name": "К06_Лестница_Ю", "loc": [1860, 2525, -95], "yaw": 180, "width": 80, "rise": 150, "run": 250, "folder": "Blockout/Room_06" },
+    { "type": "stairs", "name": "К06_Лестница_З", "loc": [960, 1625, -95], "yaw": 90, "width": 80, "rise": 150, "run": 250, "folder": "Blockout/Room_06" },
+    { "type": "stairs", "name": "К06_Лестница_В", "loc": [2760, 1625, -95], "yaw": -90, "width": 80, "rise": 150, "run": 250, "folder": "Blockout/Room_06" },
+
+    { "_comment": "=== ВЕРТИКАЛЬНЫЕ ЛЕСТНИЦЫ (шахты) ===" },
+    { "type": "ladder", "name": "К02_Лестница_вертикальная", "loc": [1935, 155, 5], "height": 400, "yaw": 90, "folder": "Blockout/Room_02" },
+    { "type": "ladder", "name": "К08_Лестница_вертикальная", "loc": [4445, 5750, 30], "height": 350, "yaw": 0, "folder": "Blockout/Room_08" },
+
+    { "_comment": "=== ДВЕРИ (по проёмам между сегментами стен) ===" },
+    { "type": "door", "name": "Дверь_R10_север", "loc": [2500, 2825, -45], "yaw": 0, "width": 400, "height": 300, "folder": "Blockout/Doors" },
+    { "type": "door", "name": "Дверь_R03_юг", "loc": [3335, 775, 30], "yaw": 0, "width": 260, "height": 280, "folder": "Blockout/Doors" },
+    { "type": "door", "name": "Дверь_R02_запад", "loc": [1555, 0, 5], "yaw": 90, "width": 300, "height": 300, "folder": "Blockout/Doors" },
+    { "type": "door", "name": "Дверь_R13_север", "loc": [412, 2340, -45], "yaw": 0, "width": 220, "height": 280, "folder": "Blockout/Doors" },
+    { "type": "door", "name": "Дверь_R12_восток", "loc": [1300, 4040, -45], "yaw": 0, "width": 400, "height": 300, "folder": "Blockout/Doors" },
+
+    { "_comment": "=== ТРУБЫ В КОРИДОРАХ (магистрали вдоль стен) ===" },
+    { "type": "pipe", "name": "Магистраль_север", "start": [2105, 775, 330], "end": [3465, 775, 330], "radius": 0.3, "folder": "Blockout/Pipes" },
+    { "type": "pipe", "name": "Магистраль_север_мелкая", "start": [2105, 790, 260], "end": [3465, 790, 260], "radius": 0.12, "folder": "Blockout/Pipes" },
+    { "type": "pipe", "name": "Магистраль_R13", "start": [-700, 2340, 300], "end": [725, 2340, 300], "radius": 0.25, "folder": "Blockout/Pipes" },
+    { "type": "pipe", "name": "Магистраль_R02", "start": [1555, -400, 320], "end": [1555, 550, 320], "radius": 0.25, "folder": "Blockout/Pipes" },
+    { "type": "pipe", "name": "Магистраль_коридор_07", "start": [3500, 2650, 300], "end": [5000, 2650, 300], "radius": 0.3, "folder": "Blockout/Pipes" },
+    { "type": "pipe", "name": "Магистраль_юг", "start": [900, 4015, 250], "end": [1900, 4015, 250], "radius": 0.25, "folder": "Blockout/Pipes" },
+
+    { "_comment": "=== НАРОСТЫ В КОМНАТЕ 1 (по референсу) ===" },
+    { "type": "sphere", "name": "К01_Нарост_1", "loc": [400, 1800, 40], "scale": [1.1, 1.1, 0.9], "folder": "Blockout/Room_01" },
+    { "type": "sphere", "name": "К01_Нарост_2", "loc": [-250, 2250, 30], "scale": [0.8, 0.8, 0.6], "folder": "Blockout/Room_01" },
+    { "type": "sphere", "name": "К01_Яйца", "loc": [250, 2450, 15], "scale": [0.4, 0.4, 0.35], "folder": "Blockout/Room_01" }
+  ]
+}

@@ -1,0 +1,2062 @@
+[
+ {
+  "label": "Floor",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Plane.Plane",
+  "loc": [
+   100.0,
+   0.0,
+   0.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   14.0,
+   8.0,
+   1.0
+  ]
+ },
+ {
+  "label": "Cube11",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   10.0,
+   -615.0,
+   55.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   2.0,
+   2.0,
+   1.0
+  ]
+ },
+ {
+  "label": "LevelBorder4",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   705.0,
+   -295.0,
+   300.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   90.0
+  ],
+  "scale": [
+   3.0,
+   2.0,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder5",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   705.0,
+   270.0,
+   300.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   90.0
+  ],
+  "scale": [
+   2.5,
+   2.0,
+   4.0
+  ]
+ },
+ {
+  "label": "Cube14",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   1105.0,
+   -50.0,
+   55.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   10.0,
+   9.0,
+   1.0
+  ]
+ },
+ {
+  "label": "LevelBorder6",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   1555.0,
+   -275.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   90.0
+  ],
+  "scale": [
+   2.5,
+   1.0,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder7",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   1555.0,
+   350.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   90.0
+  ],
+  "scale": [
+   4.0,
+   1.0,
+   4.0
+  ]
+ },
+ {
+  "label": "Floor3",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Plane.Plane",
+  "loc": [
+   1835.0,
+   155.0,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   3.0,
+   13.0,
+   1.0
+  ]
+ },
+ {
+  "label": "LevelBorder9",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   2855.0,
+   -420.0,
+   255.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   25.0,
+   0.5,
+   5.0
+  ]
+ },
+ {
+  "label": "LevelBorder10",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   2080.0,
+   200.0,
+   255.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   90.0
+  ],
+  "scale": [
+   12.0,
+   0.5,
+   5.0
+  ]
+ },
+ {
+  "label": "Cube16",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   2005.0,
+   200.0,
+   30.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   12.0,
+   0.5
+  ]
+ },
+ {
+  "label": "Cube17",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   1655.0,
+   200.0,
+   30.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   12.0,
+   0.5
+  ]
+ },
+ {
+  "label": "Boolean",
+  "folder": "None",
+  "mesh": "/Game/TFPMovement/Demo/Levels/_GENERATED/Настя/Boolean_8BCE48B9.Boolean_8BCE48B9",
+  "loc": [
+   1700.0,
+   1800.0,
+   -95.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "Cube15",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   1105.0,
+   600.0,
+   55.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   10.0,
+   4.0,
+   1.0
+  ]
+ },
+ {
+  "label": "LevelBorder11",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   2655.0,
+   775.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   11.0,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder12",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   625.0,
+   690.0,
+   300.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   90.0
+  ],
+  "scale": [
+   5.0,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder13",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   -10.0,
+   915.0,
+   300.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "scale": [
+   13.25,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder14",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   375.0,
+   1490.0,
+   300.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   90.0
+  ],
+  "scale": [
+   12.0,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder15",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   575.0,
+   2065.0,
+   300.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   4.0,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder16",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   1900.0,
+   2825.0,
+   255.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   180.0
+  ],
+  "scale": [
+   8.0,
+   0.5,
+   5.0
+  ]
+ },
+ {
+  "label": "LevelBorder17",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   3100.0,
+   2825.0,
+   255.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   180.0
+  ],
+  "scale": [
+   8.0,
+   0.5,
+   5.0
+  ]
+ },
+ {
+  "label": "LevelBorder18",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   3030.0,
+   1705.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   90.0
+  ],
+  "scale": [
+   8.0,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "Cube18",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   2500.0,
+   3400.0,
+   -45.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   20.0,
+   12.0,
+   1.0
+  ]
+ },
+ {
+  "label": "Stairs",
+  "folder": "None",
+  "mesh": "/Game/TFPMovement/Demo/Levels/_GENERATED/Настя/Stairs_3681F111.Stairs_3681F111",
+  "loc": [
+   2500.0,
+   2920.0,
+   0.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   -90.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "LevelBorder19",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   3475.0,
+   3400.0,
+   255.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   90.0
+  ],
+  "scale": [
+   12.0,
+   0.5,
+   5.0
+  ]
+ },
+ {
+  "label": "Cube19",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   4200.0,
+   1800.0,
+   55.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   20.0,
+   20.0,
+   1.0
+  ]
+ },
+ {
+  "label": "LevelBorder20",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   3105.0,
+   2320.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   180.0
+  ],
+  "scale": [
+   2.0,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder21",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   3230.0,
+   2395.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   -90.0
+  ],
+  "scale": [
+   2.0,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder22",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   4255.0,
+   2470.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   20.0,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "Cube13",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   3065.0,
+   -300.0,
+   30.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   20.0,
+   2.0,
+   1.5
+  ]
+ },
+ {
+  "label": "Cube20",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   3065.0,
+   700.0,
+   30.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   20.0,
+   2.0,
+   1.5
+  ]
+ },
+ {
+  "label": "Cube21",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   2205.0,
+   200.0,
+   30.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   2.0,
+   8.0,
+   1.5
+  ]
+ },
+ {
+  "label": "Cube22",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   3865.0,
+   200.0,
+   30.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   4.0,
+   8.0,
+   1.5
+  ]
+ },
+ {
+  "label": "Cube23",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   3075.0,
+   205.0,
+   -75.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   16.0,
+   9.0,
+   0.5
+  ]
+ },
+ {
+  "label": "LevelBorder23",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   3690.0,
+   600.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   90.0
+  ],
+  "scale": [
+   4.0,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder24",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   3565.0,
+   775.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   -0.0
+  ],
+  "scale": [
+   2.0,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder25",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   4080.0,
+   855.0,
+   255.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   -90.0
+  ],
+  "scale": [
+   25.0,
+   0.5,
+   5.0
+  ]
+ },
+ {
+  "label": "LevelBorder26",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   3490.0,
+   950.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   90.0
+  ],
+  "scale": [
+   3.0,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder27",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   3780.0,
+   1075.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   5.5,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder28",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   3555.0,
+   1330.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   10.0,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder29",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   4205.0,
+   2080.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   180.0
+  ],
+  "scale": [
+   2.0,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder30",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   5030.0,
+   1945.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   90.0
+  ],
+  "scale": [
+   10.0,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder31",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   4805.0,
+   1470.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   180.0
+  ],
+  "scale": [
+   4.0,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder32",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   4630.0,
+   945.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   90.0
+  ],
+  "scale": [
+   10.0,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "Cube24",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   4355.0,
+   600.0,
+   55.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   5.0,
+   4.0,
+   1.0
+  ]
+ },
+ {
+  "label": "LevelBorder33",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   4355.0,
+   470.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   180.0
+  ],
+  "scale": [
+   5.0,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "Cube25",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   4350.0,
+   2950.0,
+   30.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   17.0,
+   3.0,
+   1.5
+  ]
+ },
+ {
+  "label": "Cube26",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   4650.0,
+   3600.0,
+   30.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   -90.0
+  ],
+  "scale": [
+   10.0,
+   5.0,
+   1.5
+  ]
+ },
+ {
+  "label": "LevelBorder34",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   5155.0,
+   2795.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   -90.0
+  ],
+  "scale": [
+   6.0,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder35",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   5025.0,
+   3075.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   180.0
+  ],
+  "scale": [
+   2.5,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder36",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   4875.0,
+   4550.0,
+   205.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   -90.0
+  ],
+  "scale": [
+   30.0,
+   0.5,
+   6.0
+  ]
+ },
+ {
+  "label": "LevelBorder37",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   4200.0,
+   4075.0,
+   205.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   180.0
+  ],
+  "scale": [
+   4.0,
+   0.5,
+   6.0
+  ]
+ },
+ {
+  "label": "Cube27",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   3340.0,
+   4600.0,
+   -90.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   -90.0
+  ],
+  "scale": [
+   31.0,
+   31.0,
+   1.0
+  ]
+ },
+ {
+  "label": "LevelBorder38",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   1525.0,
+   3400.0,
+   255.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   90.0
+  ],
+  "scale": [
+   12.0,
+   0.5,
+   5.0
+  ]
+ },
+ {
+  "label": "LevelBorder39",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   4020.0,
+   5050.0,
+   205.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   90.0
+  ],
+  "scale": [
+   20.0,
+   0.5,
+   6.0
+  ]
+ },
+ {
+  "label": "Cube28",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   4445.0,
+   5800.0,
+   30.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   -90.0
+  ],
+  "scale": [
+   5.0,
+   8.5,
+   1.5
+  ]
+ },
+ {
+  "label": "LevelBorder40",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   4445.0,
+   6025.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   180.0
+  ],
+  "scale": [
+   8.1,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder41",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   4750.0,
+   3975.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   90.0
+  ],
+  "scale": [
+   2.5,
+   2.0,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder42",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   3515.0,
+   4015.0,
+   205.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   180.0
+  ],
+  "scale": [
+   5.0,
+   0.5,
+   6.0
+  ]
+ },
+ {
+  "label": "LevelBorder43",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   3795.0,
+   4425.0,
+   205.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   180.0
+  ],
+  "scale": [
+   4.0,
+   0.5,
+   6.0
+  ]
+ },
+ {
+  "label": "LevelBorder44",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   3290.0,
+   4240.0,
+   205.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   90.0
+  ],
+  "scale": [
+   4.0,
+   0.5,
+   6.0
+  ]
+ },
+ {
+  "label": "Cube29",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   2600.0,
+   4215.0,
+   -45.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   14.0,
+   4.5,
+   1.0
+  ]
+ },
+ {
+  "label": "LevelBorder45",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   1700.0,
+   4015.0,
+   205.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   180.0
+  ],
+  "scale": [
+   4.0,
+   0.5,
+   6.0
+  ]
+ },
+ {
+  "label": "LevelBorder46",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   1875.0,
+   5040.0,
+   205.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   90.0
+  ],
+  "scale": [
+   20.0,
+   0.5,
+   6.0
+  ]
+ },
+ {
+  "label": "LevelBorder47",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   2150.0,
+   4415.0,
+   205.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   180.0
+  ],
+  "scale": [
+   5.0,
+   0.5,
+   6.0
+  ]
+ },
+ {
+  "label": "LevelBorder48",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   2965.0,
+   4415.0,
+   205.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   180.0
+  ],
+  "scale": [
+   6.0,
+   0.5,
+   6.0
+  ]
+ },
+ {
+  "label": "LevelBorder49",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   3695.0,
+   5125.0,
+   205.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   180.0
+  ],
+  "scale": [
+   6.0,
+   0.5,
+   6.0
+  ]
+ },
+ {
+  "label": "LevelBorder50",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   3420.0,
+   5450.0,
+   205.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   90.0
+  ],
+  "scale": [
+   6.0,
+   0.5,
+   6.0
+  ]
+ },
+ {
+  "label": "LevelBorder51",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   3320.0,
+   5775.0,
+   205.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   180.0
+  ],
+  "scale": [
+   4.0,
+   0.5,
+   6.0
+  ]
+ },
+ {
+  "label": "LevelBorder52",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   3145.0,
+   6000.0,
+   205.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   90.0
+  ],
+  "scale": [
+   4.0,
+   0.5,
+   6.0
+  ]
+ },
+ {
+  "label": "LevelBorder53",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   2500.0,
+   5900.0,
+   205.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   180.0
+  ],
+  "scale": [
+   12.5,
+   0.5,
+   6.0
+  ]
+ },
+ {
+  "label": "Cube30",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   1300.0,
+   3405.0,
+   -95.0
+  ],
+  "rot": [
+   9.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   5.0,
+   13.0,
+   2.0
+  ]
+ },
+ {
+  "label": "Cube31",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   1305.0,
+   4665.0,
+   -145.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   10.0,
+   12.5,
+   1.0
+  ]
+ },
+ {
+  "label": "LevelBorder54",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   1075.0,
+   3420.0,
+   255.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   90.0
+  ],
+  "scale": [
+   12.5,
+   0.5,
+   5.0
+  ]
+ },
+ {
+  "label": "LevelBorder55",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   850.0,
+   2815.0,
+   255.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   5.0,
+   0.5,
+   5.0
+  ]
+ },
+ {
+  "label": "LevelBorder56",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   750.0,
+   2440.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   90.0
+  ],
+  "scale": [
+   7.0,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "Cube32",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   1700.0,
+   4590.0,
+   -45.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   3.0,
+   11.0,
+   1.0
+  ]
+ },
+ {
+  "label": "Cube33",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   1305.0,
+   5790.0,
+   -145.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   10.0,
+   10.0,
+   1.0
+  ]
+ },
+ {
+  "label": "Cube34",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   305.0,
+   5540.0,
+   -145.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   10.0,
+   15.0,
+   1.0
+  ]
+ },
+ {
+  "label": "Cube35",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   975.0,
+   3800.0,
+   -45.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   2.5,
+   20.0,
+   1.0
+  ]
+ },
+ {
+  "label": "Cube36",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   100.0,
+   4650.0,
+   -45.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   -90.0
+  ],
+  "scale": [
+   3.0,
+   15.0,
+   1.0
+  ]
+ },
+ {
+  "label": "Boolean2",
+  "folder": "None",
+  "mesh": "/Game/TFPMovement/Demo/Levels/_GENERATED/Настя/Boolean_27DC6876.Boolean_27DC6876",
+  "loc": [
+   100.0,
+   3650.0,
+   -145.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "LevelBorder57",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   1000.0,
+   4070.0,
+   205.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   180.0
+  ],
+  "scale": [
+   2.0,
+   0.5,
+   6.0
+  ]
+ },
+ {
+  "label": "LevelBorder58",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   -170.0,
+   5545.0,
+   205.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   90.0
+  ],
+  "scale": [
+   15.0,
+   0.5,
+   6.0
+  ]
+ },
+ {
+  "label": "LevelBorder59",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   850.0,
+   6015.0,
+   205.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   180.0
+  ],
+  "scale": [
+   20.0,
+   0.5,
+   6.0
+  ]
+ },
+ {
+  "label": "LevelBorder60",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   -395.0,
+   4770.0,
+   205.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   180.0
+  ],
+  "scale": [
+   5.0,
+   0.5,
+   6.0
+  ]
+ },
+ {
+  "label": "LevelBorder61",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   -670.0,
+   3795.0,
+   205.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   90.0
+  ],
+  "scale": [
+   20.0,
+   0.5,
+   6.0
+  ]
+ },
+ {
+  "label": "LevelBorder62",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   -550.0,
+   2815.0,
+   205.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   180.0
+  ],
+  "scale": [
+   15.0,
+   0.5,
+   6.0
+  ]
+ },
+ {
+  "label": "Cube37",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   785.0,
+   3650.0,
+   -95.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.5,
+   11.0,
+   2.0
+  ]
+ },
+ {
+  "label": "Cube38",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   400.0,
+   2815.0,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   4.0,
+   0.5,
+   2.0
+  ]
+ },
+ {
+  "label": "Cube39",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   -550.0,
+   1800.0,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   15.0,
+   20.0,
+   2.0
+  ]
+ },
+ {
+  "label": "LevelBorder63",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   625.0,
+   2340.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   2.0,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder64",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   0.0,
+   2340.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   6.0,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder65",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   -850.0,
+   2565.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   90.0
+  ],
+  "scale": [
+   4.5,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder66",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   -1000.0,
+   2340.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   6.0,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder67",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   -225.0,
+   1965.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   90.0
+  ],
+  "scale": [
+   7.0,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder68",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   -1275.0,
+   1965.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   90.0
+  ],
+  "scale": [
+   7.0,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder69",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   -750.0,
+   1590.0,
+   305.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   11.0,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder70",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   -595.0,
+   1205.0,
+   300.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   90.0
+  ],
+  "scale": [
+   8.25,
+   0.5,
+   4.0
+  ]
+ },
+ {
+  "label": "LevelBorder71",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   1130.0,
+   -420.0,
+   255.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   9.5,
+   0.5,
+   5.0
+  ]
+ },
+ {
+  "label": "PlayerStart",
+  "folder": "None",
+  "mesh": null,
+  "loc": [
+   890.0,
+   -10.0,
+   230.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "label": "LevelBorder72",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   1080.0,
+   420.0,
+   250.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   9.5,
+   0.5,
+   5.0
+  ]
+ },
+ {
+  "label": "Cube40",
+  "folder": "Structures",
+  "mesh": "/Engine/BasicShapes/Cube.Cube",
+  "loc": [
+   1930.0,
+   3125.0,
+   555.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   65.75,
+   73.25,
+   1.0
+  ]
+ }
+]

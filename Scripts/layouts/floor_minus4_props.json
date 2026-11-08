@@ -1,0 +1,102 @@
+{
+  "level": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap",
+  "note": "Этаж -4 'Коллектор'. Реальные ассеты по референс-плану. pos = центр комнаты + offset, точка привязки = низ-центр bbox ассета. target_height в см (uniform scale), либо явный scale. yaw в градусах.",
+  "room_centers": {
+    "Room_01": [100, 2100, 0],
+    "Room_02": [1835, 155, 5],
+    "Room_03": [3065, 185, 30],
+    "Room_04": [4540, 1495, 55],
+    "Room_05": [3565, 1885, 55],
+    "Room_06": [1860, 1625, -95],
+    "Room_07": [4175, 3390, 30],
+    "Room_08": [4465, 4950, -5],
+    "Room_09": [2940, 5145, -90],
+    "Room_10": [2500, 3400, -45],
+    "Room_11": [855, 5330, -145],
+    "Room_12": [195, 3790, -45],
+    "Room_13": [-35, 2580, -45],
+    "Room_14": [-95, 1630, -45],
+    "Corridor_to_07": [4275, 2650, 30]
+  },
+  "objects": [
+    { "_comment": "ROOM 01 — Камера отстоя: ёмкость, настил, наросты" },
+    { "name": "К01_Ёмкость", "room": "Room_01", "offset": [0, 0, 0], "asset": "tanks", "yaw": 15, "target_height": 200, "folder": "Props/Room_01" },
+    { "name": "К01_Настил", "room": "Room_01", "offset": [-250, 250, 0], "asset": "platform", "yaw": 0, "scale": 1.5, "folder": "Props/Room_01" },
+    { "name": "К01_Нарост_1", "room": "Room_01", "offset": [300, -300, 0], "asset": "sphere", "scale": [1.1, 1.1, 0.9], "folder": "Props/Room_01" },
+    { "name": "К01_Нарост_2", "room": "Room_01", "offset": [-350, -150, 0], "asset": "sphere", "scale": [0.8, 0.8, 0.6], "folder": "Props/Room_01" },
+    { "name": "К01_Яйца", "room": "Room_01", "offset": [150, 350, 0], "asset": "sphere", "scale": [0.4, 0.4, 0.35], "folder": "Props/Room_01" },
+
+    { "_comment": "ROOM 02 — Вертикальная шахта: баки, лестницы" },
+    { "name": "К02_Баки", "room": "Room_02", "offset": [-300, -200, 0], "asset": "tanks", "yaw": 90, "target_height": 250, "folder": "Props/Room_02" },
+    { "name": "К02_Лестница_1", "room": "Room_02", "offset": [-100, 300, 0], "asset": "stairs", "yaw": 0, "target_height": 350, "folder": "Props/Room_02" },
+    { "name": "К02_Лестница_2", "room": "Room_02", "offset": [150, 300, 0], "asset": "stairs", "yaw": 180, "target_height": 350, "folder": "Props/Room_02" },
+    { "name": "К02_Труба", "room": "Room_02", "offset": [400, 0, 0], "asset": "pipes_small", "yaw": 0, "target_height": 120, "folder": "Props/Room_02" },
+
+    { "_comment": "ROOM 03 — Резервуар сточных вод: вода, баки, вертикальный резервуар" },
+    { "name": "К03_Вода", "room": "Room_03", "offset": [0, 0, -25], "asset": "water", "scale": [0.6, 0.6, 1], "folder": "Props/Room_03" },
+    { "name": "К03_Баки", "room": "Room_03", "offset": [0, 350, 0], "asset": "tanks", "yaw": 0, "target_height": 250, "folder": "Props/Room_03" },
+    { "name": "К03_Резервуар", "room": "Room_03", "offset": [-350, -250, 0], "asset": "storage", "yaw": 0, "target_height": 380, "folder": "Props/Room_03" },
+
+    { "_comment": "ROOM 04 — Фильтрационная камера: ряд фильтров" },
+    { "name": "К04_Фильтр_1", "room": "Room_04", "offset": [-300, 0, 0], "asset": "boiler", "yaw": 0, "scale": 1.0, "folder": "Props/Room_04" },
+    { "name": "К04_Фильтр_2", "room": "Room_04", "offset": [0, 0, 0], "asset": "boiler", "yaw": 0, "scale": 1.0, "folder": "Props/Room_04" },
+    { "name": "К04_Фильтр_3", "room": "Room_04", "offset": [300, 0, 0], "asset": "boiler", "yaw": 0, "scale": 1.0, "folder": "Props/Room_04" },
+    { "name": "К04_Трубы", "room": "Room_04", "offset": [0, -350, 0], "asset": "pipes_small", "yaw": 90, "target_height": 120, "folder": "Props/Room_04" },
+
+    { "_comment": "ROOM 05 — Распределительный узел: трубы, котёл" },
+    { "name": "К05_Коллектор", "room": "Room_05", "offset": [0, 0, 0], "asset": "pipes_big", "yaw": 0, "scale": 0.3, "folder": "Props/Room_05" },
+    { "name": "К05_Котёл", "room": "Room_05", "offset": [-400, -300, 0], "asset": "boiler", "yaw": 45, "scale": 1.0, "folder": "Props/Room_05" },
+    { "name": "К05_Труба_1", "room": "Room_05", "offset": [350, 250, 0], "asset": "pipes_small", "yaw": 0, "target_height": 100, "folder": "Props/Room_05" },
+
+    { "_comment": "ROOM 06 — Центральный отстойник: бассейн, мостики, лестницы" },
+    { "name": "К06_Вода", "room": "Room_06", "offset": [0, 0, -90], "asset": "water", "scale": [1.1, 1.1, 1], "folder": "Props/Room_06" },
+    { "name": "К06_Мостик_СЮ", "room": "Room_06", "offset": [0, 0, 10], "asset": "platform", "yaw": 90, "scale": [1, 8, 1], "folder": "Props/Room_06" },
+    { "name": "К06_Мостик_ЗВ", "room": "Room_06", "offset": [0, 0, 10], "asset": "platform", "yaw": 0, "scale": [8, 1, 1], "folder": "Props/Room_06" },
+    { "name": "К06_Лестница_С", "room": "Room_06", "offset": [0, -800, 0], "asset": "stairs", "yaw": 0, "target_height": 300, "folder": "Props/Room_06" },
+    { "name": "К06_Лестница_Ю", "room": "Room_06", "offset": [0, 800, 0], "asset": "stairs", "yaw": 180, "target_height": 300, "folder": "Props/Room_06" },
+    { "name": "К06_Трубы", "room": "Room_06", "offset": [700, 600, 0], "asset": "pipes_big", "yaw": 45, "scale": 0.35, "folder": "Props/Room_06" },
+
+    { "_comment": "ROOM 07 — Тоннель обслуживания: канал с водой, трубы" },
+    { "name": "К07_Вода", "room": "Room_07", "offset": [0, 0, -10], "asset": "water", "scale": [0.25, 0.9, 1], "folder": "Props/Room_07" },
+    { "name": "К07_Трубы_1", "room": "Room_07", "offset": [-300, 0, 0], "asset": "pipes_big", "yaw": 90, "scale": 0.3, "folder": "Props/Room_07" },
+    { "name": "К07_Трубы_2", "room": "Room_07", "offset": [300, 100, 0], "asset": "pipes_big", "yaw": 90, "scale": 0.25, "folder": "Props/Room_07" },
+
+    { "_comment": "ROOM 08 — Дренажный канал: вода, трубы, лестница" },
+    { "name": "К08_Вода", "room": "Room_08", "offset": [0, 0, -10], "asset": "water", "scale": [0.3, 0.8, 1], "folder": "Props/Room_08" },
+    { "name": "К08_Трубы", "room": "Room_08", "offset": [250, 0, 0], "asset": "pipes_big", "yaw": 90, "scale": 0.3, "folder": "Props/Room_08" },
+    { "name": "К08_Лестница", "room": "Room_08", "offset": [-300, -500, 0], "asset": "stairs", "yaw": 90, "target_height": 250, "folder": "Props/Room_08" },
+
+    { "_comment": "ROOM 09 — Обрушившийся коридор: обломки остаются, добавляем сломанные трубы" },
+    { "name": "К09_Труба_сломанная", "room": "Room_09", "offset": [200, 500, 0], "asset": "pipes_small", "yaw": 30, "target_height": 150, "folder": "Props/Room_09" },
+    { "name": "К09_Завал", "room": "Room_09", "offset": [-300, -200, 0], "asset": "pipes_big", "yaw": 120, "scale": 0.25, "folder": "Props/Room_09" },
+
+    { "_comment": "ROOM 10 — Насосная станция: 3 насоса, баки" },
+    { "name": "К10_Насос_1", "room": "Room_10", "offset": [-500, -200, 0], "asset": "machine", "yaw": 90, "scale": [0.03, 0.006, 0.03], "folder": "Props/Room_10" },
+    { "name": "К10_Насос_2", "room": "Room_10", "offset": [0, -200, 0], "asset": "machine", "yaw": 90, "scale": [0.03, 0.006, 0.03], "folder": "Props/Room_10" },
+    { "name": "К10_Насос_3", "room": "Room_10", "offset": [500, -200, 0], "asset": "machine", "yaw": 90, "scale": [0.03, 0.006, 0.03], "folder": "Props/Room_10" },
+    { "name": "К10_Баки", "room": "Room_10", "offset": [0, 300, 0], "asset": "tanks", "yaw": 0, "target_height": 250, "folder": "Props/Room_10" },
+
+    { "_comment": "ROOM 11 — Затопленный коридор: вода, настилы" },
+    { "name": "К11_Вода", "room": "Room_11", "offset": [0, 0, -140], "asset": "water", "scale": [0.8, 0.5, 1], "folder": "Props/Room_11" },
+    { "name": "К11_Настил_1", "room": "Room_11", "offset": [-400, 0, 10], "asset": "platform", "yaw": 0, "scale": 2.0, "folder": "Props/Room_11" },
+    { "name": "К11_Настил_2", "room": "Room_11", "offset": [300, 100, 10], "asset": "platform", "yaw": 15, "scale": 2.0, "folder": "Props/Room_11" },
+
+    { "_comment": "ROOM 12 — Бассейн технической воды: вода, насосы-баки" },
+    { "name": "К12_Вода", "room": "Room_12", "offset": [0, 0, -50], "asset": "water", "scale": [0.9, 0.9, 1], "folder": "Props/Room_12" },
+    { "name": "К12_Насос_1", "room": "Room_12", "offset": [-500, -400, 0], "asset": "tanks", "yaw": 20, "target_height": 200, "folder": "Props/Room_12" },
+    { "name": "К12_Насос_2", "room": "Room_12", "offset": [500, 400, 0], "asset": "tanks", "yaw": -15, "target_height": 200, "folder": "Props/Room_12" },
+    { "name": "К12_Труба", "room": "Room_12", "offset": [0, 600, 0], "asset": "pipes_small", "yaw": 90, "target_height": 120, "folder": "Props/Room_12" },
+
+    { "_comment": "ROOM 13 — Кабельная галерея: трубы вдоль стены (лотки остаются)" },
+    { "name": "К13_Трубы", "room": "Room_13", "offset": [0, -200, 0], "asset": "pipes_big", "yaw": 0, "scale": 0.25, "folder": "Props/Room_13" },
+    { "name": "К13_Труба_мелкая", "room": "Room_13", "offset": [300, 150, 0], "asset": "pipes_small", "yaw": 0, "target_height": 100, "folder": "Props/Room_13" },
+
+    { "_comment": "ROOM 14 — Склад списанного оборудования: старый станок, бак, нарост" },
+    { "name": "К14_Станок", "room": "Room_14", "offset": [300, -300, 0], "asset": "machine", "yaw": 25, "scale": [0.02, 0.004, 0.02], "folder": "Props/Room_14" },
+    { "name": "К14_Бак", "room": "Room_14", "offset": [-350, 200, 0], "asset": "tanks", "yaw": 45, "target_height": 180, "folder": "Props/Room_14" },
+    { "name": "К14_Нарост", "room": "Room_14", "offset": [-100, 400, 0], "asset": "sphere", "scale": [0.9, 0.9, 0.7], "folder": "Props/Room_14" },
+
+    { "_comment": "Коридор к комнате 7" },
+    { "name": "Кор_Трубы", "room": "Corridor_to_07", "offset": [0, 0, 0], "asset": "pipes_big", "yaw": 90, "scale": 0.25, "folder": "Props/Corridors" }
+  ]
+}
