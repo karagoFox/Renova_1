@@ -1,0 +1,460 @@
+{
+ "scale_m_per_px": 0.088,
+ "spawn": {
+  "plan_px": [
+   652.0,
+   995.0
+  ],
+  "world": [
+   3444.0,
+   5900.0
+  ]
+ },
+ "level": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap",
+ "z0": 1020,
+ "wall_h": 500,
+ "wall_t": 0.35,
+ "rooms": [
+  {
+   "name": "Room_01",
+   "x0": 345,
+   "y0": 95,
+   "x1": 615,
+   "y1": 253,
+   "dz": 0
+  },
+  {
+   "name": "Lift_02",
+   "x0": 615,
+   "y0": 85,
+   "x1": 697,
+   "y1": 253,
+   "dz": 0
+  },
+  {
+   "name": "Room_02",
+   "x0": 697,
+   "y0": 95,
+   "x1": 868,
+   "y1": 253,
+   "dz": 0
+  },
+  {
+   "name": "Room_03",
+   "x0": 340,
+   "y0": 253,
+   "x1": 1065,
+   "y1": 341,
+   "dz": 0
+  },
+  {
+   "name": "Room_04",
+   "x0": 868,
+   "y0": 95,
+   "x1": 1012,
+   "y1": 253,
+   "dz": 0
+  },
+  {
+   "name": "Room_05",
+   "x0": 305,
+   "y0": 341,
+   "x1": 548,
+   "y1": 463,
+   "dz": 0
+  },
+  {
+   "name": "Room_06",
+   "x0": 312,
+   "y0": 463,
+   "x1": 548,
+   "y1": 650,
+   "dz": 0
+  },
+  {
+   "name": "Room_07",
+   "x0": 618,
+   "y0": 341,
+   "x1": 883,
+   "y1": 584,
+   "dz": 0
+  },
+  {
+   "name": "Room_08",
+   "x0": 548,
+   "y0": 341,
+   "x1": 618,
+   "y1": 584,
+   "dz": 0
+  },
+  {
+   "name": "Corr_08E",
+   "x0": 883,
+   "y0": 341,
+   "x1": 950,
+   "y1": 584,
+   "dz": 0
+  },
+  {
+   "name": "Room_08B",
+   "x0": 548,
+   "y0": 584,
+   "x1": 950,
+   "y1": 656,
+   "dz": 0
+  },
+  {
+   "name": "Room_09",
+   "x0": 950,
+   "y0": 341,
+   "x1": 1065,
+   "y1": 565,
+   "dz": 0
+  },
+  {
+   "name": "Room_13",
+   "x0": 950,
+   "y0": 565,
+   "x1": 1025,
+   "y1": 656,
+   "dz": 0
+  },
+  {
+   "name": "Room_14",
+   "x0": 1025,
+   "y0": 600,
+   "x1": 1160,
+   "y1": 692,
+   "dz": 0
+  },
+  {
+   "name": "Room_10",
+   "x0": 295,
+   "y0": 650,
+   "x1": 548,
+   "y1": 830,
+   "dz": 0
+  },
+  {
+   "name": "Room_10B",
+   "x0": 295,
+   "y0": 830,
+   "x1": 470,
+   "y1": 965,
+   "dz": 0
+  },
+  {
+   "name": "Room_11",
+   "x0": 548,
+   "y0": 656,
+   "x1": 812,
+   "y1": 830,
+   "dz": 0
+  },
+  {
+   "name": "Room_12",
+   "x0": 812,
+   "y0": 656,
+   "x1": 1025,
+   "y1": 840,
+   "dz": 0
+  },
+  {
+   "name": "Room_15",
+   "x0": 470,
+   "y0": 830,
+   "x1": 812,
+   "y1": 1090,
+   "dz": 0
+  },
+  {
+   "name": "Room_16",
+   "x0": 812,
+   "y0": 840,
+   "x1": 1040,
+   "y1": 1055,
+   "dz": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "Room_01",
+   "b": "Room_03",
+   "axis": "h",
+   "fixed": 253,
+   "pos": 448,
+   "open": false
+  },
+  {
+   "a": "Room_01",
+   "b": "Room_03",
+   "axis": "h",
+   "fixed": 253,
+   "pos": 520,
+   "open": false
+  },
+  {
+   "a": "Lift_02",
+   "b": "Room_03",
+   "axis": "h",
+   "fixed": 253,
+   "pos": 655,
+   "open": false
+  },
+  {
+   "a": "Lift_02",
+   "b": "Room_02",
+   "axis": "v",
+   "fixed": 697,
+   "pos": 180,
+   "open": false
+  },
+  {
+   "a": "Room_02",
+   "b": "Room_03",
+   "axis": "h",
+   "fixed": 253,
+   "pos": 760,
+   "open": false
+  },
+  {
+   "a": "Room_04",
+   "b": "Room_03",
+   "axis": "h",
+   "fixed": 253,
+   "pos": 890,
+   "open": false
+  },
+  {
+   "a": "Room_03",
+   "b": "Room_05",
+   "axis": "h",
+   "fixed": 341,
+   "pos": 460,
+   "open": true
+  },
+  {
+   "a": "Room_03",
+   "b": "Room_08",
+   "axis": "h",
+   "fixed": 341,
+   "pos": 580,
+   "open": true
+  },
+  {
+   "a": "Room_03",
+   "b": "Room_07",
+   "axis": "h",
+   "fixed": 341,
+   "pos": 760,
+   "open": false
+  },
+  {
+   "a": "Room_03",
+   "b": "Corr_08E",
+   "axis": "h",
+   "fixed": 341,
+   "pos": 915,
+   "open": true
+  },
+  {
+   "a": "Room_03",
+   "b": "Room_09",
+   "axis": "h",
+   "fixed": 341,
+   "pos": 1005,
+   "open": true
+  },
+  {
+   "a": "Room_05",
+   "b": "Room_06",
+   "axis": "h",
+   "fixed": 463,
+   "pos": 470,
+   "open": false
+  },
+  {
+   "a": "Room_05",
+   "b": "Room_08",
+   "axis": "v",
+   "fixed": 548,
+   "pos": 430,
+   "open": true
+  },
+  {
+   "a": "Room_07",
+   "b": "Room_08",
+   "axis": "v",
+   "fixed": 618,
+   "pos": 460,
+   "open": true
+  },
+  {
+   "a": "Room_08",
+   "b": "Room_08B",
+   "axis": "h",
+   "fixed": 584,
+   "pos": 583,
+   "open": true
+  },
+  {
+   "a": "Room_07",
+   "b": "Room_08B",
+   "axis": "h",
+   "fixed": 584,
+   "pos": 750,
+   "open": true
+  },
+  {
+   "a": "Corr_08E",
+   "b": "Room_08B",
+   "axis": "h",
+   "fixed": 584,
+   "pos": 910,
+   "open": true
+  },
+  {
+   "a": "Corr_08E",
+   "b": "Room_09",
+   "axis": "v",
+   "fixed": 950,
+   "pos": 450,
+   "open": true
+  },
+  {
+   "a": "Room_09",
+   "b": "Room_13",
+   "axis": "h",
+   "fixed": 565,
+   "pos": 985,
+   "open": false
+  },
+  {
+   "a": "Room_08B",
+   "b": "Room_11",
+   "axis": "h",
+   "fixed": 656,
+   "pos": 675,
+   "open": true
+  },
+  {
+   "a": "Room_08B",
+   "b": "Room_12",
+   "axis": "h",
+   "fixed": 656,
+   "pos": 880,
+   "open": true
+  },
+  {
+   "a": "Room_08B",
+   "b": "Room_13",
+   "axis": "v",
+   "fixed": 950,
+   "pos": 615,
+   "open": true
+  },
+  {
+   "a": "Room_13",
+   "b": "Room_12",
+   "axis": "h",
+   "fixed": 656,
+   "pos": 985,
+   "open": false
+  },
+  {
+   "a": "Room_13",
+   "b": "Room_14",
+   "axis": "v",
+   "fixed": 1025,
+   "pos": 630,
+   "open": false
+  },
+  {
+   "a": "Room_11",
+   "b": "Room_12",
+   "axis": "v",
+   "fixed": 812,
+   "pos": 740,
+   "open": true
+  },
+  {
+   "a": "Room_06",
+   "b": "Room_10",
+   "axis": "h",
+   "fixed": 650,
+   "pos": 358,
+   "open": false
+  },
+  {
+   "a": "Room_10",
+   "b": "Room_10B",
+   "axis": "h",
+   "fixed": 830,
+   "pos": 358,
+   "open": false
+  },
+  {
+   "a": "Room_10B",
+   "b": "Room_15",
+   "axis": "v",
+   "fixed": 470,
+   "pos": 880,
+   "open": false
+  },
+  {
+   "a": "Room_10",
+   "b": "Room_15",
+   "axis": "h",
+   "fixed": 830,
+   "pos": 510,
+   "open": false
+  },
+  {
+   "a": "Room_11",
+   "b": "Room_15",
+   "axis": "h",
+   "fixed": 830,
+   "pos": 700,
+   "open": false
+  },
+  {
+   "a": "Room_12",
+   "b": "Room_16",
+   "axis": "h",
+   "fixed": 840,
+   "pos": 950,
+   "open": true
+  },
+  {
+   "a": "Room_15",
+   "b": "Room_16",
+   "axis": "v",
+   "fixed": 812,
+   "pos": 950,
+   "open": false
+  }
+ ],
+ "water": [
+  {
+   "room": "Room_15",
+   "x0": 476,
+   "y0": 850,
+   "x1": 616,
+   "y1": 1088,
+   "depth": 0.25
+  }
+ ],
+ "floor_holes": [
+  {
+   "room": "Room_15",
+   "x0": 618,
+   "y0": 925,
+   "x1": 692,
+   "y1": 1045
+  }
+ ],
+ "spawn_px": [
+  652.0,
+  995.0
+ ]
+}

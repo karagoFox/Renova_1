@@ -83,7 +83,8 @@ for d in doors:
         d["loc"][2],
     )
     actor = unreal.EditorLevelLibrary.spawn_actor_from_object(
-        bp, unreal.Vector(*hinge), unreal.Rotator(0, yaw, 0))
+        bp, unreal.Vector(*hinge),
+        unreal.Rotator(pitch=0.0, yaw=float(yaw), roll=0.0))  # позиционный порядок - (roll,pitch,yaw)! только ключи
     if actor:
         actor.set_actor_scale3d(unreal.Vector(w / 300, 1, d["height"] / 300))
         actor.set_actor_label(d["name"] + "_BP")

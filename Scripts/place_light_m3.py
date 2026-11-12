@@ -62,7 +62,7 @@ def main():
         nx = max(1, math.ceil(w_m / 9))
         ny = max(1, math.ceil(d_m / 9))
         color = (150, 220, 200) if name in WET else (255, 222, 178)
-        intensity = 2200 if max(w_m, d_m) > 12 else 1500
+        intensity = 18 if max(w_m, d_m) > 12 else 14
         radius = max(w_m, d_m) * 100 * 0.85 + 350
         for i in range(nx):
             for j in range(ny):
@@ -76,12 +76,12 @@ def main():
     for fx, fy in [(0.8, 0.8), (0.9, 0.55)]:
         x = WX(r["x0"] + (r["x1"] - r["x0"]) * fx)
         y = WY(r["y0"] + (r["y1"] - r["y0"]) * fy)
-        light("Room_16", x, y, Z0 + 120, (255, 60, 35), 1600, 700, "Н_Свет_аварийный")
+        light("Room_16", x, y, Z0 + 120, (255, 60, 35), 20, 700, "Н_Свет_аварийный")
     # холодный акцент над бассейном R10
     r = ROOMS["Room_10"]
     x = WX((r["x0"] + r["x1"]) / 2)
     y = WY((r["y0"] + r["y1"]) / 2)
-    light("Room_10", x, y, Z0 + 250, (90, 200, 220), 1400, 800, "Н_Свет_бассейн")
+    light("Room_10", x, y, Z0 + 250, (90, 200, 220), 15, 800, "Н_Свет_бассейн")
     unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).save_current_level()
     unreal.log(f"M3 lights placed: {n_lights}")
 

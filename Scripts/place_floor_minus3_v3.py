@@ -44,8 +44,11 @@ def Z(room):
 
 
 def spawn(asset, x, y, z, sx, sy, sz, folder, label, mat=None, rot=(0, 0, 0)):
+    # rot = (pitch, yaw, roll) - передаём ТОЛЬКО ключами: позиционный порядок
+    # конструктора unreal.Rotator - (roll, pitch, yaw) (проверено пробой 11.11)!
     actor = unreal.EditorLevelLibrary.spawn_actor_from_object(
-        asset, unreal.Vector(x, y, z), unreal.Rotator(*rot))
+        asset, unreal.Vector(x, y, z),
+        unreal.Rotator(pitch=rot[0], yaw=rot[1], roll=rot[2]))
     if not actor:
         unreal.log_error(f"Spawn failed: {label}")
         return None
@@ -189,8 +192,11 @@ def pipe_run(room, p0, p1, z, diameter):
     cx, cy = WX((p0[0] + p1[0]) / 2), WY((p0[1] + p1[1]) / 2)
     ln = math.hypot(p1[0] - p0[0], p1[1] - p0[1]) * PX
     horiz = abs(p1[1] - p0[1]) < 0.6
+    # труба лежит ТОЛЬКО с pitch (ось Y) = 90; направление - yaw: 0 вдоль X, 90 вдоль Y.
+    # rot здесь (pitch, yaw, roll) - см. AGENTS.md §11; дамп хранит (roll, pitch, yaw).
+    rot = (90, 0, 0) if horiz else (90, 90, 0)
     spawn(cyl, cx, cy, Z(room) + z, diameter, diameter, ln / 100.0,
-          f"System_M3/{room}", "Н_Труба", rot=(0, 90 if horiz else 0, 0))
+          f"System_M3/{room}", "Н_Труба", rot=rot)
     stats["pipe"] += 1
 
 
@@ -245,8 +251,8 @@ def pump_group(room, fx, fy, big=False):
     spawn(cube, x, y, z + 10 * s, 120 * s, 90 * s, 20, f, "Н_Насос_фундамент")
     spawn(cube, x, y, z + 45 * s, 80 * s, 60 * s, 70 * s, f, "Н_Насос_корпус")
     spawn(cyl, x, y, z + 115 * s, 0.55 * s, 0.55 * s, 1.4 * s, f, "Н_Насос_цилиндр")
-    spawn(cyl, x - 160 * s, y, z + 45 * s, 0.4 * s, 0.4 * s, 3.2 * s, f, "Н_Насос_подача", rot=(0, 90, 0))
-    spawn(cyl, x + 160 * s, y, z + 45 * s, 0.4 * s, 0.4 * s, 3.2 * s, f, "Н_Насос_отвод", rot=(0, 90, 0))
+    spawn(cyl, x - 160 * s, y, z + 45 * s, 0.4 * s, 0.4 * s, 3.2 * s, f, "Н_Насос_подача", rot=(90, 0, 0))
+    spawn(cyl, x + 160 * s, y, z + 45 * s, 0.4 * s, 0.4 * s, 3.2 * s, f, "Н_Насос_отвод", rot=(90, 0, 0))
     spawn(sph, x + 310 * s, y, z + 45 * s, 0.5 * s, 0.5 * s, 0.5 * s, f, "Н_Задвижка")
     stats["pump"] += 1
 
@@ -258,7 +264,7 @@ def machine_group(room, fx, fy):
     z = Z(room)
     spawn(cube, x, y, z + 60, 150, 120, 120, f, "Н_Машина_корпус")
     spawn(cyl, x, y, z + 150, 1.2, 1.2, 1.6, f, "Н_Машина_барабан")
-    spawn(cyl, x + 140, y, z + 60, 0.4, 0.4, 2.4, f, "Н_Машина_отвод", rot=(0, 90, 0))
+    spawn(cyl, x + 140, y, z + 60, 0.4, 0.4, 2.4, f, "Н_Машина_отвод", rot=(90, 0, 0))
     stats["props"] += 1
 
 
@@ -284,7 +290,7 @@ def place_equipment():
     cx, cy = frac("Room_06", 0.5, 0.55)
     length_m = (x1 - x0) * 0.7 * PX / 100.0
     spawn(cyl, cx, cy, Z("Room_06") + 70, 2.2, 2.2, length_m,
-          "Details_M3/Room_06", "Н_Цистерна_реагентов", rot=(0, 90, 0))
+          "Details_M3/Room_06", "Н_Цистерна_реагентов", rot=(90, 0, 0))
     for fx in (0.25, 0.75):
         sx_, sy_ = frac("Room_06", fx, 0.55)
         spawn(cube, sx_, sy_, Z("Room_06") + 25, 60, 120, 50, "Details_M3/Room_06", "Н_Седло")
@@ -321,7 +327,7 @@ def place_equipment():
         px, py = pcx + r_px * math.cos(a), pcy + r_px * math.sin(a)
         seg = 2 * 3.9 * math.sin(3.1416 / 12) * 100
         spawn(cube, WX(px), WY(py), Z("Room_10") + 105, seg, 6, 8, "System_M3/Room_10", "Н_Перила_поручень",
-              rot=(0, 0, -math.degrees(a)))
+              rot=(0, -math.degrees(a), 0))
     spawn(cyl, cx, cy, Z("Room_10") + 100, 1.5, 1.5, 4.0, "System_M3/Room_10", "Н_Центральная_колонна")
     for a in (0, 180):
         rad = math.radians(a)

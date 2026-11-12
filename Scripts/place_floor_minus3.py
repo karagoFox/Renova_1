@@ -35,8 +35,11 @@ stats = {"floor": 0, "ceil": 0, "wall": 0, "door": 0, "water": 0,
 
 
 def spawn(asset, x, y, z, sx, sy, sz, folder, label, mat=None, rot=(0, 0, 0)):
+    # rot = (pitch, yaw, roll) - передаём ТОЛЬКО ключами: позиционный порядок
+    # конструктора unreal.Rotator - (roll, pitch, yaw) (проверено пробой 11.11)!
     actor = unreal.EditorLevelLibrary.spawn_actor_from_object(
-        asset, unreal.Vector(x, y, z), unreal.Rotator(*rot))
+        asset, unreal.Vector(x, y, z),
+        unreal.Rotator(pitch=rot[0], yaw=rot[1], roll=rot[2]))
     if not actor:
         unreal.log_error(f"Spawn failed: {label}")
         return None
@@ -189,8 +192,8 @@ def pump_group(room, x, y, big=False):
     spawn(cube, WX(x), WY(y), Z0 + 45 * s, 80 * s, 60 * s, 70 * s, f, "Н_Насос_корпус")
     spawn(cyl, WX(x), WY(y), Z0 + (80 + 35) * s, 0.55 * s, 0.55 * s, 1.4 * s, f, "Н_Насос_цилиндр")
     # подача/отвод по оси x
-    spawn(cyl, WX(x - 1.6 * s), WY(y), Z0 + 45 * s, 0.4 * s, 0.4 * s, 3.2 * s, f, "Н_Насос_подача", rot=(0, 90, 0))
-    spawn(cyl, WX(x + 1.6 * s), WY(y), Z0 + 45 * s, 0.4 * s, 0.4 * s, 3.2 * s, f, "Н_Насос_отвод", rot=(0, 90, 0))
+    spawn(cyl, WX(x - 1.6 * s), WY(y), Z0 + 45 * s, 0.4 * s, 0.4 * s, 3.2 * s, f, "Н_Насос_подача", rot=(90, 0, 0))
+    spawn(cyl, WX(x + 1.6 * s), WY(y), Z0 + 45 * s, 0.4 * s, 0.4 * s, 3.2 * s, f, "Н_Насос_отвод", rot=(90, 0, 0))
     spawn(sph, WX(x + 3.1 * s), WY(y), Z0 + 45 * s, 0.5 * s, 0.5 * s, 0.5 * s, f, "Н_Задвижка")
     stats["pump"] += 1
 
@@ -200,8 +203,9 @@ def pipe_run(room, x0, y0, x1, y1, z, diameter, along_wall=True):
     cx, cy = WX((x0 + x1) / 2), WY((y0 + y1) / 2)
     ln = math.hypot(x1 - x0, y1 - y0) * 100
     horiz = abs(y1 - y0) < 0.01
+    # труба лежит с pitch (ось Y) = 90; направление - yaw: 0 вдоль X, 90 вдоль Y (см. AGENTS.md §11)
     spawn(cyl, cx, cy, Z0 + z, diameter, diameter, ln / 100,
-          f"System_M3/{room}", "Н_Труба", rot=(0, 90 if horiz else 0, 0))
+          f"System_M3/{room}", "Н_Труба", rot=(90, 0, 0) if horiz else (90, 90, 0))
     stats["pipe"] += 1
 
 
@@ -222,7 +226,7 @@ def place_equipment():
     pipe_run("Room_04", 55, 28.5, 55, 22.5, 50, 0.8)
     pipe_run("Room_04", 70, 28.5, 70, 22.5, 50, 0.8)
     # R6 резервуар реагентов: горизонтальная цистерна на седлах
-    spawn(cyl, WX(20), WY(36), Z0 + 70, 2.2, 2.2, 26, "Details_M3/Room_06", "Н_Цистерна_реагентов", rot=(0, 90, 0))
+    spawn(cyl, WX(20), WY(36), Z0 + 70, 2.2, 2.2, 26, "Details_M3/Room_06", "Н_Цистерна_реагентов", rot=(90, 0, 0))
     spawn(cube, WX(10), WY(36), Z0 + 25, 60, 120, 50, "Details_M3/Room_06", "Н_Седло")
     spawn(cube, WX(30), WY(36), Z0 + 25, 60, 120, 50, "Details_M3/Room_06", "Н_Седло")
     pipe_run("Room_06", 20, 36, 20, 32.5, 30, 0.5)

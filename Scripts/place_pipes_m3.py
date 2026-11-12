@@ -28,7 +28,8 @@ stats = {"main": 0, "riser": 0, "elbow": 0}
 
 def spawn(asset, x, y, z, sx, sy, sz, folder, label, rot=(0, 0, 0)):
     actor = unreal.EditorLevelLibrary.spawn_actor_from_object(
-        asset, unreal.Vector(x, y, z), unreal.Rotator(*rot))
+        asset, unreal.Vector(x, y, z),
+        unreal.Rotator(pitch=rot[0], yaw=rot[1], roll=rot[2]))
     if not actor:
         unreal.log_error(f"Spawn failed: {label}")
         return None
@@ -60,8 +61,9 @@ def main_pipe(room, p0, p1, z, diameter, label="Н_Магистраль"):
     cx, cy = WX((p0[0] + p1[0]) / 2), WY((p0[1] + p1[1]) / 2)
     ln = math.hypot(p1[0] - p0[0], p1[1] - p0[1]) * PX
     horiz = abs(p1[1] - p0[1]) < 0.6
+    # труба лежит с pitch (ось Y) = 90; yaw 0 - вдоль X, yaw 90 - вдоль Y (см. AGENTS.md §11)
     spawn(cyl, cx, cy, Z(room) + z * 100.0, diameter, diameter, ln / 100.0,
-          f"System_M3/{room}", label, rot=(0, 90 if horiz else 0, 0))
+          f"System_M3/{room}", label, rot=(90, 0, 0) if horiz else (90, 90, 0))
     stats["main"] += 1
 
 
