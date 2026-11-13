@@ -1,0 +1,33 @@
+; BP_Lift.EventGraph — активация по E (нужны все детали) и подъём с игроком
+; FIX: GetPlayerPawn вместо GetPlayerCharacter; явные (else ...); защита от повторного запуска через Progress
+(event EventTick (DeltaSeconds)
+  (bind pc (Game|GetPlayerController 0))
+  (bind pawn (Game|GetPlayerPawn 0))
+  (bind myLoc (Transformation|GetActorLocation))
+  (bind pawnLoc (Transformation|GetActorLocation :self pawn))
+  (bind dist (Transformation|GetDistanceTo :OtherActor pawn))
+  ; --- активация по E ---
+  (if (and (< dist 300.0) (Game|Player|WasInputKeyJustPressed :self pc :Key "E"))
+    (bind parts (Actor|GetAllActorsOfClass "/Game/MY_Content/Quest/BP_QuestPart.BP_QuestPart_C"))
+    (if (> (Variables|Default|GetProgress) 0.0)
+      (Development|PrintString "Лифт уже на этаже -3")
+      (else
+        (if (== (Utilities|Array|Length parts) 0)
+          (if (not (Variables|Default|GetRising))
+            (Variables|Default|SetRising true)
+            (Development|PrintString "Лифт отправляется на этаж -3")
+            (else (Development|PrintString "Лифт уже в пути")))
+          (else (Development|PrintString "Лифт обесточен: соберите 3 детали на этаже"))))))
+  ; --- движение вверх ---
+  (if (Variables|Default|GetRising)
+    (bind step (/ (* (Variables|Default|GetTravelHeight) DeltaSeconds) (Variables|Default|GetDuration)))
+    (bind delta (Math|Vector|MakeVector :X 0.0 :Y 0.0 :Z step))
+    (Transformation|SetActorLocation :NewLocation (+ myLoc delta))
+    (if (and (and (< dist 260.0)
+                  (> (- (.z pawnLoc) (.z myLoc)) -60.0))
+             (< (- (.z pawnLoc) (.z myLoc)) 320.0))
+      (Transformation|SetActorLocation pawn :NewLocation (+ pawnLoc delta)))
+    (Variables|Default|SetProgress (+ (Variables|Default|GetProgress) DeltaSeconds))
+    (if (>= (Variables|Default|GetProgress) (Variables|Default|GetDuration))
+      (Variables|Default|SetRising false)
+      (Development|PrintString "Лифт прибыл на этаж -3"))))

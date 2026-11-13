@@ -21,6 +21,20 @@
 			"Enabled": true
 		},
 		{
+			"Name": "AllToolsets",
+			"Enabled": true,
+			"TargetAllowList": [
+				"Editor"
+			]
+		},
+		{
+			"Name": "PythonScriptPlugin",
+			"Enabled": true,
+			"TargetAllowList": [
+				"Editor"
+			]
+		},
+		{
 			"Name": "PCGExternalDataInterop",
 			"Enabled": true
 		},

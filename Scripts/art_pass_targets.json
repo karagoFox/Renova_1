@@ -1,0 +1,1762 @@
+[
+ {
+  "folder": "System/Room_10",
+  "label": "К10_Фундамент_0",
+  "loc": [
+   2000.0,
+   3200.0,
+   -30.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   2.0,
+   1.6,
+   0.3
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_10",
+  "label": "К10_Насос_0",
+  "loc": [
+   2000.0,
+   3440.0,
+   85.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.8,
+   1.8,
+   2.0
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_10",
+  "label": "К10_Насос_0_фланец",
+  "loc": [
+   2000.0,
+   3440.0,
+   195.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.08,
+   1.08,
+   0.2
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_10",
+  "label": "К10_Задвижка_0",
+  "loc": [
+   2000.0,
+   3275.0,
+   120.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.4,
+   0.4,
+   0.4
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_10",
+  "label": "К10_Фундамент_1",
+  "loc": [
+   2500.0,
+   3200.0,
+   -30.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   2.0,
+   1.6,
+   0.3
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_10",
+  "label": "К10_Насос_1",
+  "loc": [
+   2500.0,
+   3440.0,
+   85.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.8,
+   1.8,
+   2.0
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_10",
+  "label": "К10_Насос_1_фланец",
+  "loc": [
+   2500.0,
+   3440.0,
+   195.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.08,
+   1.08,
+   0.2
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_10",
+  "label": "К10_Задвижка_1",
+  "loc": [
+   2500.0,
+   3275.0,
+   120.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.4,
+   0.4,
+   0.4
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_10",
+  "label": "К10_Фундамент_2",
+  "loc": [
+   3000.0,
+   3200.0,
+   -30.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   2.0,
+   1.6,
+   0.3
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_10",
+  "label": "К10_Насос_2",
+  "loc": [
+   3000.0,
+   3440.0,
+   85.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.8,
+   1.8,
+   2.0
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_10",
+  "label": "К10_Насос_2_фланец",
+  "loc": [
+   3000.0,
+   3440.0,
+   195.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.08,
+   1.08,
+   0.2
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_10",
+  "label": "К10_Задвижка_2",
+  "loc": [
+   3000.0,
+   3275.0,
+   120.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.4,
+   0.4,
+   0.4
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_10",
+  "label": "К10_Ящики_000",
+  "loc": [
+   1600.0,
+   3850.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_10",
+  "label": "К10_Ящики_001",
+  "loc": [
+   1600.0,
+   3850.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_10",
+  "label": "К10_Ящики_010",
+  "loc": [
+   1600.0,
+   3925.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_10",
+  "label": "К10_Ящики_011",
+  "loc": [
+   1600.0,
+   3925.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_10",
+  "label": "К10_Ящики_100",
+  "loc": [
+   1695.0,
+   3850.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_10",
+  "label": "К10_Ящики_101",
+  "loc": [
+   1695.0,
+   3850.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_10",
+  "label": "К10_Ящики_110",
+  "loc": [
+   1695.0,
+   3925.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_10",
+  "label": "К10_Ящики_111",
+  "loc": [
+   1695.0,
+   3925.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_10",
+  "label": "К10_Бочки_0",
+  "loc": [
+   1985.0,
+   3865.0,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   90.0,
+   -0.0
+  ],
+  "scale": [
+   0.7,
+   0.7,
+   1.0
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_10",
+  "label": "К10_Бочки_1",
+  "loc": [
+   1985.0,
+   3950.0,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   90.0,
+   -0.0
+  ],
+  "scale": [
+   0.7,
+   0.7,
+   1.0
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_10",
+  "label": "К10_Бочки_2",
+  "loc": [
+   1985.0,
+   4035.0,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   90.0,
+   -0.0
+  ],
+  "scale": [
+   0.7,
+   0.7,
+   1.0
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_10",
+  "label": "К10_Бочки_3",
+  "loc": [
+   1985.0,
+   4120.0,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   90.0,
+   -0.0
+  ],
+  "scale": [
+   0.7,
+   0.7,
+   1.0
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_06",
+  "label": "К06_Насос_0",
+  "loc": [
+   2284.264,
+   2379.264,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.6,
+   1.6,
+   2.0
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_06",
+  "label": "К06_Насос_0_фланец",
+  "loc": [
+   2284.264,
+   2379.264,
+   115.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.96,
+   0.96,
+   0.2
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_06",
+  "label": "К06_Насос_1",
+  "loc": [
+   1435.736,
+   2379.264,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.6,
+   1.6,
+   2.0
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_06",
+  "label": "К06_Насос_1_фланец",
+  "loc": [
+   1435.736,
+   2379.264,
+   115.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.96,
+   0.96,
+   0.2
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_06",
+  "label": "К06_Насос_2",
+  "loc": [
+   1435.736,
+   1225.736,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.6,
+   1.6,
+   2.0
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_06",
+  "label": "К06_Насос_2_фланец",
+  "loc": [
+   1435.736,
+   1225.736,
+   115.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.96,
+   0.96,
+   0.2
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_06",
+  "label": "К06_Насос_3",
+  "loc": [
+   2269.264,
+   1225.736,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.6,
+   1.6,
+   2.0
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_06",
+  "label": "К06_Насос_3_фланец",
+  "loc": [
+   2269.264,
+   1225.736,
+   115.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.96,
+   0.96,
+   0.2
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_04",
+  "label": "К04_Вентиль_0",
+  "loc": [
+   4240.0,
+   1350.0,
+   200.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.3,
+   0.3,
+   0.3
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_04",
+  "label": "К04_Вентиль_1",
+  "loc": [
+   4540.0,
+   1350.0,
+   200.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.3,
+   0.3,
+   0.3
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_04",
+  "label": "К04_Вентиль_2",
+  "loc": [
+   4840.0,
+   1350.0,
+   200.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.3,
+   0.3,
+   0.3
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_04",
+  "label": "К04_Ящики_000",
+  "loc": [
+   4900.0,
+   1800.0,
+   90.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_04",
+  "label": "К04_Ящики_001",
+  "loc": [
+   4900.0,
+   1800.0,
+   162.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_04",
+  "label": "К04_Ящики_100",
+  "loc": [
+   4995.0,
+   1800.0,
+   90.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_04",
+  "label": "К04_Ящики_101",
+  "loc": [
+   4995.0,
+   1800.0,
+   162.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_05",
+  "label": "К05_Задвижка_0",
+  "loc": [
+   3365.0,
+   1685.0,
+   150.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.35,
+   0.35,
+   0.35
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_05",
+  "label": "К05_Задвижка_1",
+  "loc": [
+   3765.0,
+   1685.0,
+   150.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.35,
+   0.35,
+   0.35
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_05",
+  "label": "К05_Задвижка_2",
+  "loc": [
+   3365.0,
+   2085.0,
+   150.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.35,
+   0.35,
+   0.35
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_05",
+  "label": "К05_Задвижка_3",
+  "loc": [
+   3765.0,
+   2085.0,
+   150.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.35,
+   0.35,
+   0.35
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_05",
+  "label": "К05_Бочки_0",
+  "loc": [
+   3300.0,
+   2150.0,
+   105.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.7,
+   0.7,
+   1.0
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_05",
+  "label": "К05_Бочки_1",
+  "loc": [
+   3385.0,
+   2150.0,
+   105.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.7,
+   0.7,
+   1.0
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_05",
+  "label": "К05_Бочки_2",
+  "loc": [
+   3470.0,
+   2150.0,
+   105.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.7,
+   0.7,
+   1.0
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_07",
+  "label": "К07_Ящики_000",
+  "loc": [
+   4340.0,
+   3900.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_07",
+  "label": "К07_Ящики_001",
+  "loc": [
+   4340.0,
+   3900.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_07",
+  "label": "К07_Ящики_010",
+  "loc": [
+   4340.0,
+   3975.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_07",
+  "label": "К07_Ящики_011",
+  "loc": [
+   4340.0,
+   3975.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_12",
+  "label": "К12_Насос_0",
+  "loc": [
+   -405.0,
+   3540.0,
+   35.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.4,
+   1.4,
+   1.6
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_12",
+  "label": "К12_Насос_0_фланец",
+  "loc": [
+   -405.0,
+   3540.0,
+   125.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.84,
+   0.84,
+   0.2
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_12",
+  "label": "К12_Насос_1",
+  "loc": [
+   615.0,
+   4660.0,
+   75.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.4,
+   1.4,
+   1.6
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_12",
+  "label": "К12_Насос_1_фланец",
+  "loc": [
+   615.0,
+   4660.0,
+   165.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.84,
+   0.84,
+   0.2
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_12",
+  "label": "К12_Насос_2",
+  "loc": [
+   -405.0,
+   4290.0,
+   35.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.4,
+   1.4,
+   1.6
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_12",
+  "label": "К12_Насос_2_фланец",
+  "loc": [
+   -405.0,
+   4540.0,
+   125.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.84,
+   0.84,
+   0.2
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_12",
+  "label": "К12_Насос_3",
+  "loc": [
+   710.0,
+   3220.0,
+   35.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   1.4,
+   1.4,
+   1.6
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_12",
+  "label": "К12_Насос_3_фланец",
+  "loc": [
+   710.0,
+   3220.0,
+   125.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.84,
+   0.84,
+   0.2
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_13",
+  "label": "К13_Ящики_000",
+  "loc": [
+   -355.0,
+   2745.0,
+   135.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_13",
+  "label": "К13_Ящики_001",
+  "loc": [
+   -355.0,
+   2745.0,
+   207.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_13",
+  "label": "К13_Ящики_100",
+  "loc": [
+   -260.0,
+   2745.0,
+   135.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_13",
+  "label": "К13_Ящики_101",
+  "loc": [
+   -260.0,
+   2745.0,
+   207.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_13",
+  "label": "К13_Ящики_200",
+  "loc": [
+   -165.0,
+   2745.0,
+   135.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_13",
+  "label": "К13_Ящики_201",
+  "loc": [
+   -165.0,
+   2745.0,
+   207.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_14",
+  "label": "К14_Штабель_1_000",
+  "loc": [
+   -500.0,
+   1350.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_14",
+  "label": "К14_Штабель_1_001",
+  "loc": [
+   -500.0,
+   1350.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_14",
+  "label": "К14_Штабель_1_002",
+  "loc": [
+   -500.0,
+   1350.0,
+   134.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_14",
+  "label": "К14_Штабель_1_010",
+  "loc": [
+   -500.0,
+   1425.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_14",
+  "label": "К14_Штабель_1_011",
+  "loc": [
+   -500.0,
+   1425.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_14",
+  "label": "К14_Штабель_1_012",
+  "loc": [
+   -500.0,
+   1425.0,
+   134.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_14",
+  "label": "К14_Штабель_1_100",
+  "loc": [
+   -405.0,
+   1350.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_14",
+  "label": "К14_Штабель_1_101",
+  "loc": [
+   -405.0,
+   1350.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_14",
+  "label": "К14_Штабель_1_102",
+  "loc": [
+   -405.0,
+   1350.0,
+   134.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_14",
+  "label": "К14_Штабель_1_110",
+  "loc": [
+   -405.0,
+   1425.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_14",
+  "label": "К14_Штабель_1_111",
+  "loc": [
+   -405.0,
+   1425.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_14",
+  "label": "К14_Штабель_1_112",
+  "loc": [
+   -405.0,
+   1425.0,
+   134.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_14",
+  "label": "К14_Штабель_2_000",
+  "loc": [
+   -500.0,
+   1900.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_14",
+  "label": "К14_Штабель_2_001",
+  "loc": [
+   -500.0,
+   1900.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_14",
+  "label": "К14_Штабель_2_100",
+  "loc": [
+   -405.0,
+   1900.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_14",
+  "label": "К14_Штабель_2_101",
+  "loc": [
+   -405.0,
+   1900.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_14",
+  "label": "К14_Штабель_3_000",
+  "loc": [
+   250.0,
+   1350.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_14",
+  "label": "К14_Штабель_3_001",
+  "loc": [
+   250.0,
+   1350.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_14",
+  "label": "К14_Штабель_3_010",
+  "loc": [
+   250.0,
+   1425.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_14",
+  "label": "К14_Штабель_3_011",
+  "loc": [
+   250.0,
+   1425.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.9,
+   0.7,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "folder": "System/Room_14",
+  "label": "К14_Бочки_0",
+  "loc": [
+   -200.0,
+   1950.0,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.7,
+   0.7,
+   1.0
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_14",
+  "label": "К14_Бочки_1",
+  "loc": [
+   -115.0,
+   1950.0,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.7,
+   0.7,
+   1.0
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_14",
+  "label": "К14_Бочки_2",
+  "loc": [
+   -30.0,
+   1950.0,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.7,
+   0.7,
+   1.0
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "folder": "System/Room_14",
+  "label": "К14_Бочки_3",
+  "loc": [
+   55.0,
+   1950.0,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": [
+   0.7,
+   0.7,
+   1.0
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ }
+]
