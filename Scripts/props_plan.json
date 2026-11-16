@@ -1,0 +1,547 @@
+{
+ "paths": {
+  "SM_Bucket01a": "/Game/UndergroundTunnel/Meshes/Props/SM_Bucket01a",
+  "SM_ChainLink01a": "/Game/UndergroundTunnel/Meshes/Props/SM_ChainLink01a",
+  "SM_ConcreteStair01a": "/Game/UndergroundTunnel/Meshes/Structural/SM_ConcreteStair01a",
+  "SM_DebrisPile01a": "/Game/UndergroundTunnel/Meshes/Props/SM_DebrisPile01a",
+  "SM_DebrisPile02a": "/Game/UndergroundTunnel/Meshes/Props/SM_DebrisPile02a",
+  "SM_DebrisPile03a": "/Game/UndergroundTunnel/Meshes/Props/SM_DebrisPile03a",
+  "SM_Dolly01a": "/Game/UndergroundTunnel/Meshes/Props/SM_Dolly01a",
+  "SM_ElectricalBox04a": "/Game/UndergroundTunnel/Meshes/Props/SM_ElectricalBox04a",
+  "SM_ElectricalBox05a": "/Game/UndergroundTunnel/Meshes/Props/SM_ElectricalBox05a",
+  "SM_ElectricalBox05c": "/Game/UndergroundTunnel/Meshes/Props/SM_ElectricalBox05c",
+  "SM_ElectricalBox05e": "/Game/UndergroundTunnel/Meshes/Props/SM_ElectricalBox05e",
+  "SM_ElectricalWire01a_Straight_100": "/Game/UndergroundTunnel/Meshes/Props/SM_ElectricalWire01a_Straight_100",
+  "SM_ElectricalWire01a_Straight_200": "/Game/UndergroundTunnel/Meshes/Props/SM_ElectricalWire01a_Straight_200",
+  "SM_ElectricalWire01a_Straight_50": "/Game/UndergroundTunnel/Meshes/Props/SM_ElectricalWire01a_Straight_50",
+  "SM_ElectricalWire02a": "/Game/UndergroundTunnel/Meshes/Props/SM_ElectricalWire02a",
+  "SM_GasCan01a": "/Game/UndergroundTunnel/Meshes/Props/SM_GasCan01a",
+  "SM_Ladder01a": "/Game/UndergroundTunnel/Meshes/Props/SM_Ladder01a",
+  "SM_Ladder01b": "/Game/UndergroundTunnel/Meshes/Props/SM_Ladder01b",
+  "SM_Light01a": "/Game/UndergroundTunnel/Meshes/Props/SM_Light01a",
+  "SM_MetalPanel01a": "/Game/UndergroundTunnel/Meshes/Props/SM_MetalPanel01a",
+  "SM_MetalPlate01a": "/Game/UndergroundTunnel/Meshes/Props/SM_MetalPlate01a",
+  "SM_MetalShelf01b": "/Game/UndergroundTunnel/Meshes/Props/SM_MetalShelf01b",
+  "SM_MetalShelf02a": "/Game/UndergroundTunnel/Meshes/Props/SM_MetalShelf02a",
+  "SM_MetalShelf02b": "/Game/UndergroundTunnel/Meshes/Props/SM_MetalShelf02b",
+  "SM_OilBottle01a": "/Game/UndergroundTunnel/Meshes/Props/SM_OilBottle01a",
+  "SM_Oildrum01a": "/Game/UndergroundTunnel/Meshes/Props/SM_Oildrum01a",
+  "SM_Oildrum01b": "/Game/UndergroundTunnel/Meshes/Props/SM_Oildrum01b",
+  "SM_Paintcan01a": "/Game/UndergroundTunnel/Meshes/Props/SM_Paintcan01a",
+  "SM_Railing01a_End_A": "/Game/UndergroundTunnel/Meshes/Props/SM_Railing01a_End_A",
+  "SM_Railing01a_Mid_A": "/Game/UndergroundTunnel/Meshes/Props/SM_Railing01a_Mid_A",
+  "SM_Sign01a": "/Game/UndergroundTunnel/Meshes/Props/SM_Sign01a",
+  "SM_Sign05a": "/Game/UndergroundTunnel/Meshes/Props/SM_Sign05a",
+  "SM_Sign10a": "/Game/UndergroundTunnel/Meshes/Props/SM_Sign10a",
+  "SM_Sign15a": "/Game/UndergroundTunnel/Meshes/Props/SM_Sign15a",
+  "SM_Tire01a": "/Game/UndergroundTunnel/Meshes/Props/SM_Tire01a",
+  "SM_WoodBoard01a": "/Game/UndergroundTunnel/Meshes/Props/SM_WoodBoard01a",
+  "SM_WoodCrate01a": "/Game/UndergroundTunnel/Meshes/Props/SM_WoodCrate01a",
+  "SM_WoodCrate02a": "/Game/UndergroundTunnel/Meshes/Props/SM_WoodCrate02a",
+  "SM_WoodPallet01a": "/Game/UndergroundTunnel/Meshes/Props/SM_WoodPallet01a",
+  "SM_WoodPallet01c": "/Game/UndergroundTunnel/Meshes/Props/SM_WoodPallet01c",
+  "Sm_Cinderblock01a": "/Game/UndergroundTunnel/Meshes/Props/Sm_Cinderblock01a",
+  "Sm_PropaneTank01a": "/Game/UndergroundTunnel/Meshes/Props/Sm_PropaneTank01a",
+  "Sm_Toolbox01a": "/Game/UndergroundTunnel/Meshes/Props/Sm_Toolbox01a"
+ },
+ "props": {
+  "SM_Bucket01a": {
+   "zoff": 0,
+   "depth": 17
+  },
+  "SM_GasCan01a": {
+   "zoff": 0.1,
+   "depth": 14
+  },
+  "SM_Paintcan01a": {
+   "zoff": 0,
+   "depth": 12
+  },
+  "SM_OilBottle01a": {
+   "zoff": 0,
+   "depth": 8
+  },
+  "Sm_Toolbox01a": {
+   "zoff": 0,
+   "depth": 25
+  },
+  "SM_Oildrum01a": {
+   "zoff": 0.1,
+   "depth": 31
+  },
+  "SM_Oildrum01b": {
+   "zoff": 0.1,
+   "depth": 34
+  },
+  "SM_WoodCrate01a": {
+   "zoff": 0,
+   "depth": 53
+  },
+  "SM_WoodCrate02a": {
+   "zoff": 0,
+   "depth": 53
+  },
+  "SM_WoodPallet01a": {
+   "zoff": 8.3,
+   "depth": 79
+  },
+  "SM_WoodPallet01c": {
+   "zoff": 8.3,
+   "depth": 79
+  },
+  "SM_MetalShelf01b": {
+   "zoff": 0,
+   "depth": 34
+  },
+  "SM_MetalShelf02a": {
+   "zoff": 0,
+   "depth": 34
+  },
+  "SM_MetalShelf02b": {
+   "zoff": 0,
+   "depth": 34
+  },
+  "SM_DebrisPile01a": {
+   "zoff": 0,
+   "depth": 100
+  },
+  "SM_DebrisPile02a": {
+   "zoff": 0,
+   "depth": 100
+  },
+  "SM_DebrisPile03a": {
+   "zoff": 1.6,
+   "depth": 100
+  },
+  "SM_Tire01a": {
+   "zoff": 10.1,
+   "depth": 31
+  },
+  "Sm_PropaneTank01a": {
+   "zoff": 0,
+   "depth": 20
+  },
+  "Sm_Cinderblock01a": {
+   "zoff": 10.1,
+   "depth": 21
+  },
+  "SM_WoodBoard01a": {
+   "zoff": 0.5,
+   "depth": 65
+  },
+  "SM_Dolly01a": {
+   "zoff": 0,
+   "depth": 24
+  },
+  "SM_Ladder01a": {
+   "zoff": 262.5,
+   "depth": 10
+  },
+  "SM_Ladder01b": {
+   "zoff": 119.2,
+   "depth": 10
+  },
+  "SM_ElectricalBox04a": {
+   "zoff": 120,
+   "depth": 18
+  },
+  "SM_ElectricalBox05a": {
+   "zoff": 140,
+   "depth": 10
+  },
+  "SM_ElectricalBox05c": {
+   "zoff": 160,
+   "depth": 10
+  },
+  "SM_ElectricalBox05e": {
+   "zoff": 180,
+   "depth": 11
+  },
+  "SM_Sign01a": {
+   "zoff": 170,
+   "depth": 2
+  },
+  "SM_Sign05a": {
+   "zoff": 180,
+   "depth": 2
+  },
+  "SM_Sign10a": {
+   "zoff": 165,
+   "depth": 2
+  },
+  "SM_Sign15a": {
+   "zoff": 180,
+   "depth": 2
+  }
+ },
+ "wires": [
+  "SM_ElectricalWire01a_Straight_50",
+  "SM_ElectricalWire01a_Straight_100",
+  "SM_ElectricalWire01a_Straight_200"
+ ],
+ "rooms": {
+  "10": [
+   2000,
+   3000,
+   3300,
+   3700,
+   [
+    [
+     "SM_Bucket01a",
+     2,
+     "floor"
+    ],
+    [
+     "SM_GasCan01a",
+     1,
+     "floor"
+    ],
+    [
+     "SM_OilBottle01a",
+     2,
+     "floor"
+    ],
+    [
+     "SM_Paintcan01a",
+     1,
+     "floor"
+    ],
+    [
+     "Sm_Toolbox01a",
+     1,
+     "floor"
+    ],
+    [
+     "SM_Sign05a",
+     1,
+     "hang"
+    ]
+   ]
+  ],
+  "13": [
+   -300,
+   2350,
+   350,
+   2900,
+   [
+    [
+     "SM_ElectricalBox05a",
+     2,
+     "hang"
+    ],
+    [
+     "SM_ElectricalBox05c",
+     1,
+     "hang"
+    ],
+    [
+     "SM_ElectricalBox05e",
+     1,
+     "hang"
+    ],
+    [
+     "WIRE",
+     3,
+     "wire"
+    ],
+    [
+     "SM_MetalShelf02b",
+     1,
+     "floor"
+    ],
+    [
+     "SM_WoodPallet01a",
+     1,
+     "floor"
+    ],
+    [
+     "SM_WoodCrate01a",
+     2,
+     "floor"
+    ]
+   ]
+  ],
+  "14": [
+   -1000,
+   1500,
+   300,
+   2150,
+   [
+    [
+     "SM_MetalShelf01b",
+     1,
+     "floor"
+    ],
+    [
+     "SM_MetalShelf02a",
+     1,
+     "floor"
+    ],
+    [
+     "SM_WoodPallet01a",
+     1,
+     "floor"
+    ],
+    [
+     "SM_WoodPallet01c",
+     1,
+     "floor"
+    ],
+    [
+     "SM_WoodCrate01a",
+     1,
+     "floor"
+    ],
+    [
+     "SM_WoodCrate02a",
+     1,
+     "floor"
+    ],
+    [
+     "SM_Oildrum01a",
+     2,
+     "floor"
+    ],
+    [
+     "SM_Oildrum01b",
+     1,
+     "floor"
+    ],
+    [
+     "SM_Dolly01a",
+     1,
+     "floor"
+    ],
+    [
+     "SM_Tire01a",
+     2,
+     "floor"
+    ],
+    [
+     "Sm_PropaneTank01a",
+     1,
+     "floor"
+    ],
+    [
+     "Sm_Cinderblock01a",
+     3,
+     "floor"
+    ],
+    [
+     "SM_WoodBoard01a",
+     2,
+     "floor"
+    ]
+   ]
+  ],
+  "04": [
+   3300,
+   500,
+   5050,
+   2100,
+   [
+    [
+     "SM_Bucket01a",
+     1,
+     "floor"
+    ],
+    [
+     "SM_Paintcan01a",
+     1,
+     "floor"
+    ],
+    [
+     "SM_OilBottle01a",
+     1,
+     "floor"
+    ],
+    [
+     "SM_Sign10a",
+     1,
+     "hang"
+    ],
+    [
+     "SM_WoodPallet01c",
+     1,
+     "floor"
+    ]
+   ]
+  ],
+  "09": [
+   2200,
+   4400,
+   4000,
+   5900,
+   [
+    [
+     "SM_DebrisPile01a",
+     1,
+     "floor"
+    ],
+    [
+     "SM_DebrisPile02a",
+     1,
+     "floor"
+    ],
+    [
+     "SM_DebrisPile03a",
+     1,
+     "floor"
+    ],
+    [
+     "Sm_Cinderblock01a",
+     2,
+     "floor"
+    ],
+    [
+     "SM_WoodBoard01a",
+     2,
+     "floor"
+    ],
+    [
+     "SM_Tire01a",
+     1,
+     "floor"
+    ]
+   ]
+  ],
+  "08": [
+   1950,
+   4100,
+   4900,
+   5900,
+   [
+    [
+     "SM_Ladder01a",
+     1,
+     "hang"
+    ],
+    [
+     "SM_Bucket01a",
+     1,
+     "floor"
+    ],
+    [
+     "SM_GasCan01a",
+     1,
+     "floor"
+    ],
+    [
+     "SM_Sign15a",
+     1,
+     "hang"
+    ]
+   ]
+  ],
+  "07": [
+   3900,
+   3000,
+   4500,
+   4000,
+   [
+    [
+     "SM_Ladder01b",
+     1,
+     "hang"
+    ],
+    [
+     "SM_Bucket01a",
+     1,
+     "floor"
+    ],
+    [
+     "SM_Sign01a",
+     1,
+     "hang"
+    ]
+   ]
+  ],
+  "03": [
+   2300,
+   -350,
+   4000,
+   750,
+   [
+    [
+     "SM_ElectricalBox04a",
+     1,
+     "hang"
+    ],
+    [
+     "SM_Ladder01b",
+     1,
+     "hang"
+    ],
+    [
+     "SM_Sign01a",
+     1,
+     "hang"
+    ],
+    [
+     "SM_Paintcan01a",
+     1,
+     "floor"
+    ],
+    [
+     "WIRE",
+     2,
+     "wire"
+    ]
+   ]
+  ],
+  "02": [
+   1000,
+   -350,
+   2050,
+   550,
+   [
+    [
+     "SM_WoodPallet01a",
+     1,
+     "floor"
+    ],
+    [
+     "SM_WoodCrate02a",
+     1,
+     "floor"
+    ],
+    [
+     "SM_Bucket01a",
+     1,
+     "floor"
+    ]
+   ]
+  ],
+  "06": [
+   1150,
+   100,
+   3650,
+   3550,
+   [
+    [
+     "SM_Bucket01a",
+     1,
+     "floor"
+    ],
+    [
+     "SM_Sign05a",
+     1,
+     "hang"
+    ]
+   ]
+  ],
+  "01": [
+   -400,
+   250,
+   250,
+   750,
+   [
+    [
+     "SM_Sign01a",
+     1,
+     "hang"
+    ]
+   ]
+  ]
+ }
+}

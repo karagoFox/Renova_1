@@ -1,0 +1,3 @@
+{
+ "script": "import json\n\ndef call(ts, tool, args):\n    return execute_tool('editor_toolset.toolsets.'+ts+'.'+tool, json.dumps(args))\n\ndef run():\n    out={}\n    for q in ['К10','К03_Насос_1','К10_Насос','К06','Бочки','К05_Бочки_0','Ящики','Вентиль','Задвижка','Фланец','Фундамент','Штабель']:\n        try:\n            r=call('scene','SceneTools.find_actors',{'tag':'','name':q,'collision_channels':[]})\n            out[q]=len(r['returnValue'])\n        except Exception as e:\n            out[q]='ERR '+str(e)\n    return {'json':json.dumps(out, ensure_ascii=False)}"
+}

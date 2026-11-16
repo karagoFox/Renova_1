@@ -1,0 +1,31 @@
+PATTERN LevelBorder: refs=177 new=177 elapsed=0s
+PATTERN Потолок: refs=132 new=23 elapsed=119s
+  progress: 200, 134s
+PATTERN Дверь: refs=186 new=186 elapsed=134s
+PATTERN К02_: refs=106 new=106 elapsed=259s
+  progress: 400, 268s
+PATTERN К06_: refs=150 new=150 elapsed=330s
+  progress: 600, 402s
+PATTERN К01_: refs=117 new=117 elapsed=430s
+PATTERN К05_: refs=93 new=93 elapsed=508s
+  progress: 800, 536s
+PATTERN П_Вода: refs=3 new=3 elapsed=571s
+PATTERN П_Бассейн: refs=97 new=97 elapsed=573s
+PATTERN П_Канал: refs=0 new=0 elapsed=638s
+PATTERN Магистраль: refs=53 new=53 elapsed=638s
+  progress: 1000, 670s
+PATTERN К03_: refs=81 new=81 elapsed=674s
+PATTERN К04_: refs=46 new=46 elapsed=728s
+PATTERN К07_: refs=90 new=90 elapsed=759s
+  progress: 1200, 790s
+PATTERN К08_: refs=98 new=98 elapsed=791s
+PATTERN К10_: refs=105 new=105 elapsed=796s
+  progress: 1400, 848s
+PATTERN К11_: refs=66 new=66 elapsed=865s
+PATTERN К12_: refs=137 new=137 elapsed=909s
+  progress: 1600, 982s
+PATTERN К13_: refs=37 new=37 elapsed=1001s
+PATTERN К14_: refs=40 new=40 elapsed=1026s
+PATTERN АМ_: refs=444 new=199 elapsed=1053s
+  progress: 1800, 1116s
+TOTAL: 1904 in 1185s

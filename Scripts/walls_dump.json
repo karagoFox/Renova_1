@@ -1,0 +1,3 @@
+{
+ "script": "import json\n\ndef call(ts, tool, args):\n    return execute_tool('editor_toolset.toolsets.'+ts+'.'+tool, json.dumps(args))\n\ndef run():\n    out=[]\n    for q in ['Н_Стена','П_Стена']:\n        r=call('scene','SceneTools.find_actors',{'tag':'','name':q,'collision_channels':[]})\n        for ref in r['returnValue']:\n            lb=call('actor','ActorTools.get_label',{'actor':ref})['returnValue']\n            b=call('actor','ActorTools.get_actor_bounds',{'actor':ref})['returnValue']\n            out.append({'label':lb,'min':b['min'],'max':b['max']})\n    return {'walls':out,'n':len(out)}"
+}

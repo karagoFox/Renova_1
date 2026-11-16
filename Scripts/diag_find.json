@@ -1,0 +1,3 @@
+{
+ "script": "import json\n\ndef run():\n    out={}\n    for q in ['К10','Насос','Бочки','Ящики','Задвижка','Вентиль']:\n        try:\n            res=find_actors(name=q, tag='', collision_channels=[])\n            out[q]=res\n        except Exception as e:\n            out[q]={'err':str(e)}\n    return {'json':json.dumps(out, ensure_ascii=False, default=str)}"
+}

@@ -1,0 +1,1 @@
+{"script": "import json\n\ndef run():\n    r = execute_tool('editor_toolset.toolsets.asset.AssetTools.find_assets', json.dumps({'folder_path': '/Game/Fab/Fans_For_Metro', 'name': '_', 'recursive': True}))\n    return {'raw': repr(r)[:1500]}\n"}

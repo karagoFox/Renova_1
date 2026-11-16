@@ -1,0 +1,5 @@
+line 61: KeyError: 'К13_Ящики_10'
+Traceback (script frames only):
+  File "<script>", line 61, in run
+    bottom=grp_base[sg]+it.get('level',0)*STACK_PITCH
+           ~~~~~~~~^^^^

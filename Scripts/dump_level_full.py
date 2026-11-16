@@ -4,7 +4,7 @@ import os
 import unreal
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(SCRIPT_DIR, "level_dump_after_user_edits.json")
+OUT = os.path.join(SCRIPT_DIR, "level_dump_full_2026-11-15_after_network_v3.json")
 LEVEL = "/Game/TFPMovement/Demo/Levels/L_Default_DevMap"
 
 unreal.EditorLevelLibrary.load_level(LEVEL)

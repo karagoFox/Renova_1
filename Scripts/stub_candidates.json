@@ -1,0 +1,244 @@
+[
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_218",
+  "label": "К09_Обломок_1",
+  "folder": "Details/Room_09",
+  "xf": {
+   "location": {
+    "x": 2640,
+    "y": 4745,
+    "z": -6
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 20.00000000000001,
+    "roll": 0
+   },
+   "scale": {
+    "x": 2,
+    "y": 1.5,
+    "z": 1
+   }
+  }
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_219",
+  "label": "К09_Обломок_2",
+  "folder": "Details/Room_09",
+  "xf": {
+   "location": {
+    "x": 3340,
+    "y": 5445,
+    "z": -13
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -25.000000000000007,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1.5,
+    "y": 1,
+    "z": 0.8
+   }
+  }
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_220",
+  "label": "К09_Обломок_3",
+  "folder": "Details/Room_09",
+  "xf": {
+   "location": {
+    "x": 2940,
+    "y": 5145,
+    "z": -14
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 45.00000000000003,
+    "roll": 0
+   },
+   "scale": {
+    "x": 3,
+    "y": 2,
+    "z": 0.6
+   }
+  }
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_221",
+  "label": "К09_Обломок_4",
+  "folder": "Details/Room_09",
+  "xf": {
+   "location": {
+    "x": 2440,
+    "y": 5645,
+    "z": -25
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -14.999999999999996,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1.5,
+    "y": 1.5,
+    "z": 0.5
+   }
+  }
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_222",
+  "label": "К09_Обломок_5",
+  "folder": "Details/Room_09",
+  "xf": {
+   "location": {
+    "x": 3440,
+    "y": 4645,
+    "z": -55
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 30.000000000000025,
+    "roll": 0
+   },
+   "scale": {
+    "x": 2,
+    "y": 1,
+    "z": 0.7
+   }
+  }
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_223",
+  "label": "К09_Ящик_1",
+  "folder": "Details/Room_09",
+  "xf": {
+   "location": {
+    "x": 2540,
+    "y": 5345,
+    "z": -70
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 10.000000000000002,
+    "roll": 0
+   },
+   "scale": {
+    "x": 0.7,
+    "y": 0.5,
+    "z": 0.5
+   }
+  }
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_224",
+  "label": "К09_Ящик_2",
+  "folder": "Details/Room_09",
+  "xf": {
+   "location": {
+    "x": 3240,
+    "y": 4835,
+    "z": -20
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -20,
+    "roll": 0
+   },
+   "scale": {
+    "x": 0.5,
+    "y": 0.4,
+    "z": 0.4
+   }
+  }
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_225",
+  "label": "К09_Труба_обломанная",
+  "folder": "Details/Room_09",
+  "xf": {
+   "location": {
+    "x": 3140,
+    "y": 5645,
+    "z": 153
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 30.000000000000025,
+    "roll": 0
+   },
+   "scale": {
+    "x": 0.44999999999999996,
+    "y": 0.44999999999999996,
+    "z": 4
+   }
+  }
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_838",
+  "label": "К09_Платформа_Лифт",
+  "folder": "Details/Room_09",
+  "xf": {
+   "location": {
+    "x": 3740,
+    "y": 5445,
+    "z": -20
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 4.5,
+    "y": 4,
+    "z": 0.5
+   }
+  }
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1265",
+  "label": "К09_Облом_трубы_1_участок_1",
+  "folder": "System/Room_09",
+  "xf": {
+   "location": {
+    "x": 2600,
+    "y": 4800,
+    "z": 135
+   },
+   "rotation": {
+    "pitch": 26.565052032470717,
+    "yaw": 1.1112400823431493e-16,
+    "roll": -3.8377680778503436
+   },
+   "scale": {
+    "x": 0.6,
+    "y": 0.6,
+    "z": 4.482186966202994
+   }
+  }
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1266",
+  "label": "К09_Облом_трубы_2_участок_1",
+  "folder": "System/Room_09",
+  "xf": {
+   "location": {
+    "x": 3250,
+    "y": 5400,
+    "z": 60
+   },
+   "rotation": {
+    "pitch": 33.69006729125976,
+    "yaw": 2.3890943660655283e-16,
+    "roll": -6.330509185791017
+   },
+   "scale": {
+    "x": 0.5,
+    "y": 0.5,
+    "z": 3.6276714294434105
+   }
+  }
+ }
+]

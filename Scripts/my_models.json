@@ -1,0 +1,1419 @@
+[
+ {
+  "path": "/Game/MY_Content/Art/Models/SM_worn_metal_rack",
+  "size_cm": [
+   91.5,
+   60.0,
+   190.0
+  ],
+  "min": [
+   -46.0,
+   -30.0,
+   -0.0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/SM_wooden_military_crate",
+  "size_cm": [
+   124.2,
+   52.0,
+   46.5
+  ],
+  "min": [
+   -62.1,
+   -26.0,
+   -0.0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/SM_wooden_crate_02",
+  "size_cm": [
+   116.6,
+   52.9,
+   46.4
+  ],
+  "min": [
+   -58.3,
+   -26.5,
+   -1.0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/SM_wooden_crate_01",
+  "size_cm": [
+   82.5,
+   40.9,
+   35.0
+  ],
+  "min": [
+   -41.3,
+   -19.6,
+   -0.8
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/SM_steel_frame_shelves_01",
+  "size_cm": [
+   109.7,
+   50.2,
+   214.1
+  ],
+  "min": [
+   -54.9,
+   -25.1,
+   -0.1
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/SM_portable_generator",
+  "size_cm": [
+   81.8,
+   56.4,
+   57.7
+  ],
+  "min": [
+   -41.5,
+   -28.2,
+   0.0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/SM_old_military_crate",
+  "size_cm": [
+   181.5,
+   97.6,
+   30.1
+  ],
+  "min": [
+   -91.3,
+   -66.7,
+   -0.0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/SM_old_military_compressor",
+  "size_cm": [
+   59.8,
+   167.6,
+   117.9
+  ],
+  "min": [
+   -29.9,
+   -105.7,
+   -0.2
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/SM_ladder_sectioned_01",
+  "size_cm": [
+   66.2,
+   17.8,
+   213.5
+  ],
+  "min": [
+   -30.1,
+   -9.6,
+   -0.0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/SM_drill_press_01",
+  "size_cm": [
+   35.4,
+   59.9,
+   90.1
+  ],
+  "min": [
+   -19.4,
+   -35.3,
+   -0.0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/SM_can_rusted",
+  "size_cm": [
+   12.5,
+   12.5,
+   15.1
+  ],
+  "min": [
+   -6.2,
+   -6.1,
+   -0.1
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/SM_barrel_03",
+  "size_cm": [
+   63.4,
+   63.9,
+   93.0
+  ],
+  "min": [
+   -31.7,
+   -31.9,
+   -0.0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/SM_Barrel_02",
+  "size_cm": [
+   48.8,
+   48.5,
+   88.0
+  ],
+  "min": [
+   -24.4,
+   -24.2,
+   0.5
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/SM_Barrel_01",
+  "size_cm": [
+   56.3,
+   56.3,
+   88.0
+  ],
+  "min": [
+   -28.2,
+   -28.2,
+   -0.7
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/SM_ammo_box",
+  "size_cm": [
+   8.7,
+   25.8,
+   17.7
+  ],
+  "min": [
+   -4.3,
+   -12.9,
+   -0.0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_industrial_pipes_01_modular_industrial_pipes_01_pipe07",
+  "size_cm": [
+   35.7,
+   20.6,
+   41.1
+  ],
+  "min": [
+   -17.8,
+   -10.3,
+   -20.6
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_industrial_pipes_01_modular_industrial_pipes_01_pipe06",
+  "size_cm": [
+   62.1,
+   41.5,
+   71.9
+  ],
+  "min": [
+   -0.0,
+   -20.8,
+   -36.0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_industrial_pipes_01_modular_industrial_pipes_01_pipe05",
+  "size_cm": [
+   59.8,
+   20.6,
+   43.3
+  ],
+  "min": [
+   -29.9,
+   -10.3,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_industrial_pipes_01_modular_industrial_pipes_01_pipe04",
+  "size_cm": [
+   85.4,
+   81.4,
+   39.6
+  ],
+  "min": [
+   -42.7,
+   -40.7,
+   -19.8
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_industrial_pipes_01_modular_industrial_pipes_01_pipe03",
+  "size_cm": [
+   262.9,
+   119.7,
+   41.3
+  ],
+  "min": [
+   -262.9,
+   -59.9,
+   -20.6
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_industrial_pipes_01_modular_industrial_pipes_01_pipe02",
+  "size_cm": [
+   1407.3,
+   49.5,
+   49.7
+  ],
+  "min": [
+   -1407.3,
+   -24.8,
+   -24.9
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_straight_long",
+  "size_cm": [
+   1396.7,
+   2.6,
+   4.2
+  ],
+  "min": [
+   -1396.7,
+   -1.3,
+   -2.1
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_chainlink_fence_modular_chainlink_fence_door_gate",
+  "size_cm": [
+   95.1,
+   5.0,
+   181.7
+  ],
+  "min": [
+   0,
+   -2.5,
+   -90.9
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_chainlink_fence_modular_chainlink_fence",
+  "size_cm": [
+   93.4,
+   4.9,
+   237
+  ],
+  "min": [
+   -46.7,
+   -2.4,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_industrial_pipes_01_modular_industrial_pipes_01_pipe08",
+  "size_cm": [
+   26.6,
+   30.8,
+   37.9
+  ],
+  "min": [
+   -13.3,
+   -15.4,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_industrial_pipes_01_modular_industrial_pipes_01_pipe01",
+  "size_cm": [
+   20.7,
+   20.6,
+   85.9
+  ],
+  "min": [
+   -10.4,
+   -10.3,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_turn_short",
+  "size_cm": [
+   11.2,
+   2.6,
+   12.1
+  ],
+  "min": [
+   -5.6,
+   -1.3,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_turn_long",
+  "size_cm": [
+   22.1,
+   2.6,
+   21.3
+  ],
+  "min": [
+   -11.0,
+   -1.3,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/SM_metal_jerrycan",
+  "size_cm": [
+   35.0,
+   17.2,
+   45.5
+  ],
+  "min": [
+   -17.0,
+   -8.9,
+   0.0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/SM_metal_jerrycan_green",
+  "size_cm": [
+   36.0,
+   17.1,
+   50.0
+  ],
+  "min": [
+   -18.8,
+   -8.5,
+   -0.0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/SM_metal_stool_01",
+  "size_cm": [
+   35.2,
+   35.5,
+   88.3
+  ],
+  "min": [
+   -17.6,
+   -17.7,
+   0.0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/SM_metal_trash_can",
+  "size_cm": [
+   177.8,
+   55.6,
+   90.6
+  ],
+  "min": [
+   -95.3,
+   -27.8,
+   0.0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_to_double_4",
+  "size_cm": [
+   11.8,
+   2.6,
+   20.7
+  ],
+  "min": [
+   -5.9,
+   -1.3,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/SM_oil_tin",
+  "size_cm": [
+   11.5,
+   15.4,
+   20.5
+  ],
+  "min": [
+   -6.7,
+   -7.8,
+   -0.1
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_to_double_3",
+  "size_cm": [
+   13.3,
+   2.6,
+   20.7
+  ],
+  "min": [
+   -6.6,
+   -1.3,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/SM_wooden_ladder_02",
+  "size_cm": [
+   99.0,
+   61.8,
+   172.2
+  ],
+  "min": [
+   -53.7,
+   -31.2,
+   -0.2
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_to_double_2",
+  "size_cm": [
+   6.3,
+   2.6,
+   10.7
+  ],
+  "min": [
+   -3.1,
+   -1.3,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_to_double_1",
+  "size_cm": [
+   8.3,
+   2.6,
+   10.7
+  ],
+  "min": [
+   -4.1,
+   -1.3,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_switch",
+  "size_cm": [
+   14.7,
+   5.2,
+   37.9
+  ],
+  "min": [
+   -7.3,
+   -2.6,
+   -37.9
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_straight_short",
+  "size_cm": [
+   4.2,
+   2.6,
+   10.7
+  ],
+  "min": [
+   -2.1,
+   -1.3,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_straight_medium",
+  "size_cm": [
+   4.2,
+   2.6,
+   20.7
+  ],
+  "min": [
+   -2.1,
+   -1.3,
+   0.0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_scurve_4",
+  "size_cm": [
+   7.6,
+   2.6,
+   10.7
+  ],
+  "min": [
+   -3.8,
+   -1.3,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_scurve_3",
+  "size_cm": [
+   7.6,
+   2.6,
+   20.7
+  ],
+  "min": [
+   -3.8,
+   -1.3,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_scurve_2",
+  "size_cm": [
+   12.6,
+   2.6,
+   20.7
+  ],
+  "min": [
+   -6.3,
+   -1.3,
+   0.0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_scurve_1",
+  "size_cm": [
+   12.6,
+   2.6,
+   10.7
+  ],
+  "min": [
+   -6.3,
+   -1.3,
+   0.0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_plug_covered_2",
+  "size_cm": [
+   5.7,
+   7.1,
+   18.3
+  ],
+  "min": [
+   -2.8,
+   -3.6,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_plug_covered",
+  "size_cm": [
+   6.4,
+   5.5,
+   14.2
+  ],
+  "min": [
+   -3.2,
+   -2.7,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_plug_4x",
+  "size_cm": [
+   9.4,
+   4.2,
+   15.4
+  ],
+  "min": [
+   -4.7,
+   -2.1,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_mount",
+  "size_cm": [
+   4.2,
+   2.6,
+   1.5
+  ],
+  "min": [
+   -2.1,
+   -1.3,
+   -0.7
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_lightswitch_double",
+  "size_cm": [
+   9.5,
+   5.5,
+   20.7
+  ],
+  "min": [
+   -4.7,
+   -2.7,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_lightswitch_2",
+  "size_cm": [
+   5.7,
+   5.3,
+   13.1
+  ],
+  "min": [
+   -2.9,
+   -2.6,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_lightswitch",
+  "size_cm": [
+   6.8,
+   5.5,
+   13.6
+  ],
+  "min": [
+   -3.4,
+   -2.7,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_end",
+  "size_cm": [
+   1.7,
+   2.5,
+   10.4
+  ],
+  "min": [
+   -0.9,
+   -1.3,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_double_uturn",
+  "size_cm": [
+   3.5,
+   1.1,
+   4.6
+  ],
+  "min": [
+   -1.7,
+   -0.6,
+   -4.6
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_double_turn_short",
+  "size_cm": [
+   11.2,
+   2.6,
+   11.8
+  ],
+  "min": [
+   -5.6,
+   -1.3,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_double_turn_long",
+  "size_cm": [
+   21.2,
+   2.6,
+   21.8
+  ],
+  "min": [
+   -10.6,
+   -1.3,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_double_scurve",
+  "size_cm": [
+   14.3,
+   2.6,
+   20.7
+  ],
+  "min": [
+   -7.1,
+   -1.3,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_double_mount",
+  "size_cm": [
+   5.6,
+   2.6,
+   1.5
+  ],
+  "min": [
+   -2.8,
+   -1.3,
+   -0.7
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_double_junction",
+  "size_cm": [
+   14.8,
+   2.6,
+   20.7
+  ],
+  "min": [
+   -7.4,
+   -1.3,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_double_end",
+  "size_cm": [
+   3.7,
+   2.5,
+   10.4
+  ],
+  "min": [
+   -1.9,
+   -1.3,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_double_alt_turn",
+  "size_cm": [
+   11.9,
+   2.2,
+   14.9
+  ],
+  "min": [
+   -5.9,
+   -1.1,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_double_alt_short",
+  "size_cm": [
+   9.7,
+   2.2,
+   21.4
+  ],
+  "min": [
+   -4.8,
+   -1.1,
+   0.0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_double_alt_long",
+  "size_cm": [
+   10.0,
+   2.2,
+   61.4
+  ],
+  "min": [
+   -5.0,
+   -1.1,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_double_10cm",
+  "size_cm": [
+   3.0,
+   1.1,
+   10
+  ],
+  "min": [
+   -1.5,
+   -0.6,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_double",
+  "size_cm": [
+   5.6,
+   2.6,
+   20.7
+  ],
+  "min": [
+   -2.8,
+   -1.3,
+   0.0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_corner_towards",
+  "size_cm": [
+   4.2,
+   10.3,
+   10.0
+  ],
+  "min": [
+   -2.1,
+   -5.1,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_corner_away",
+  "size_cm": [
+   4.2,
+   12.2,
+   12.6
+  ],
+  "min": [
+   -2.1,
+   -6.1,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_bridge_3",
+  "size_cm": [
+   4.2,
+   2.7,
+   10.7
+  ],
+  "min": [
+   -2.1,
+   -1.3,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_bridge_2",
+  "size_cm": [
+   4.2,
+   2.9,
+   20.7
+  ],
+  "min": [
+   -2.1,
+   -1.4,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_bridge_1",
+  "size_cm": [
+   4.2,
+   4.6,
+   20.7
+  ],
+  "min": [
+   -2.1,
+   -2.3,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_box_turn",
+  "size_cm": [
+   13.2,
+   3.7,
+   13.2
+  ],
+  "min": [
+   -6.6,
+   -1.8,
+   -0.0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_box_double_to_single_2",
+  "size_cm": [
+   12.2,
+   3.7,
+   13.2
+  ],
+  "min": [
+   -6.1,
+   -1.8,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_box_double_to_single",
+  "size_cm": [
+   6.5,
+   3.7,
+   20.0
+  ],
+  "min": [
+   -3.2,
+   -1.8,
+   -10.0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_box_double",
+  "size_cm": [
+   6.5,
+   3.7,
+   20.0
+  ],
+  "min": [
+   -3.2,
+   -1.8,
+   -10.0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_box_4way",
+  "size_cm": [
+   20,
+   3.7,
+   20.0
+  ],
+  "min": [
+   -10,
+   -1.8,
+   -10.0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_box_3way",
+  "size_cm": [
+   13.2,
+   3.7,
+   20.0
+  ],
+  "min": [
+   0,
+   -1.8,
+   -10.0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_5cm",
+  "size_cm": [
+   1.0,
+   1.1,
+   5.0
+  ],
+  "min": [
+   -0.5,
+   -0.6,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_3way_junction",
+  "size_cm": [
+   18.7,
+   2.9,
+   20.9
+  ],
+  "min": [
+   -9.4,
+   -1.4,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_2cm",
+  "size_cm": [
+   1.0,
+   1.1,
+   2.0
+  ],
+  "min": [
+   -0.5,
+   -0.6,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_electric_cables_cable_10cm",
+  "size_cm": [
+   1.0,
+   1.1,
+   10
+  ],
+  "min": [
+   -0.5,
+   -0.6,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_chainlink_fence_modular_chainlink_post_middle",
+  "size_cm": [
+   15.0,
+   14.8,
+   252.3
+  ],
+  "min": [
+   -7.5,
+   -7.4,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_chainlink_fence_modular_chainlink_fence_start_01_corner_02",
+  "size_cm": [
+   14.9,
+   14.9,
+   252.3
+  ],
+  "min": [
+   -7.5,
+   -7.5,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_chainlink_fence_modular_chainlink_fence_start_01_corner_01",
+  "size_cm": [
+   14.9,
+   14.9,
+   252.3
+  ],
+  "min": [
+   -7.5,
+   -7.5,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_chainlink_fence_modular_chainlink_fence_post_bracket_03",
+  "size_cm": [
+   11.3,
+   11.3,
+   2.4
+  ],
+  "min": [
+   -5.6,
+   -5.7,
+   -1.2
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_chainlink_fence_modular_chainlink_fence_post_bracket_02",
+  "size_cm": [
+   14.6,
+   8.0,
+   2.4
+  ],
+  "min": [
+   -7.3,
+   -4.0,
+   -1.2
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_chainlink_fence_modular_chainlink_fence_post_bracket_01",
+  "size_cm": [
+   11.3,
+   8.0,
+   2.4
+  ],
+  "min": [
+   0,
+   -4.0,
+   -1.2
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_chainlink_fence_modular_chainlink_fence_post",
+  "size_cm": [
+   14.9,
+   14.9,
+   252.3
+  ],
+  "min": [
+   -7.5,
+   -7.5,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_chainlink_fence_modular_chainlink_fence_end_02",
+  "size_cm": [
+   14.9,
+   14.8,
+   252.3
+  ],
+  "min": [
+   -7.5,
+   -7.4,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_chainlink_fence_modular_chainlink_fence_end_01",
+  "size_cm": [
+   14.9,
+   14.8,
+   252.3
+  ],
+  "min": [
+   -7.5,
+   -7.4,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_chainlink_fence_modular_chainlink_fence_double",
+  "size_cm": [
+   191.4,
+   4.9,
+   237
+  ],
+  "min": [
+   -95.7,
+   -2.4,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_chainlink_fence_modular_chainlink_fence_door_latch",
+  "size_cm": [
+   25.8,
+   7.0,
+   2.9
+  ],
+  "min": [
+   0,
+   -3.5,
+   -1.5
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_chainlink_fence_modular_chainlink_fence_door_frame",
+  "size_cm": [
+   191.1,
+   14.8,
+   252.3
+  ],
+  "min": [
+   -95.5,
+   -7.4,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_chainlink_fence_modular_chainlink_fence_corner_support",
+  "size_cm": [
+   108.0,
+   8.0,
+   90.0
+  ],
+  "min": [
+   -54.0,
+   -4.0,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_chainlink_fence_modular_chainlink_fence_corner_outer",
+  "size_cm": [
+   111.4,
+   111.4,
+   252.3
+  ],
+  "min": [
+   -55.7,
+   -55.7,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_chainlink_fence_modular_chainlink_fence_corner_inner",
+  "size_cm": [
+   111.4,
+   111.4,
+   252.3
+  ],
+  "min": [
+   -55.7,
+   -55.7,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_chainlink_fence_modular_chainlink_fence_bar_bracket_03",
+  "size_cm": [
+   11.5,
+   11.5,
+   2
+  ],
+  "min": [
+   -5.8,
+   0,
+   -1
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_chainlink_fence_modular_chainlink_fence_bar_bracket_02",
+  "size_cm": [
+   15.0,
+   8.0,
+   2
+  ],
+  "min": [
+   -7.5,
+   -8.0,
+   -1
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Art/Models/PipesKit/modular_chainlink_fence_modular_chainlink_fence_bar_bracket_01",
+  "size_cm": [
+   11.5,
+   8.0,
+   2
+  ],
+  "min": [
+   0,
+   -4.0,
+   -1
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Floor_-4/Models/Industrial_colun",
+  "size_cm": [
+   3304.4,
+   3304.4,
+   7678.4
+  ],
+  "min": [
+   -1652.2,
+   -1652.2,
+   -1535.7
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Floor_-4/Models/SM_ControlPanel_mo",
+  "size_cm": [
+   57.2,
+   66.9,
+   126.8
+  ],
+  "min": [
+   -28.6,
+   -33.5,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Floor_-4/Models/SM_ElevatorRails_mo",
+  "size_cm": [
+   62.2,
+   427.4,
+   551.9
+  ],
+  "min": [
+   -31.1,
+   -213.7,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Floor_-4/Models/SM_HatchElevator_mo",
+  "size_cm": [
+   401.6,
+   519.6,
+   125.0
+  ],
+  "min": [
+   -200.8,
+   -259.8,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Floor_-4/Models/SM_ElevatorGrated_B_mo",
+  "size_cm": [
+   296.7,
+   300.0,
+   126.6
+  ],
+  "min": [
+   -148.4,
+   -150.0,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Floor_-4/Models/SM_ControlPanelLever_mo",
+  "size_cm": [
+   2.6,
+   6.4,
+   6.5
+  ],
+  "min": [
+   -1.3,
+   -3.2,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Floor_-4/Models/SM_Level012Elevator_mo",
+  "size_cm": [
+   522.1,
+   519.9,
+   126.7
+  ],
+  "min": [
+   -261.1,
+   -259.9,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Floor_-4/Models/SM_Level012ElevatorDoor_A_mo",
+  "size_cm": [
+   189.1,
+   6.9,
+   92.9
+  ],
+  "min": [
+   -94.5,
+   -3.4,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Floor_-4/Models/SM_HatchElevatorDoor_mo",
+  "size_cm": [
+   96.4,
+   6.8,
+   95.9
+  ],
+  "min": [
+   -48.2,
+   -3.4,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Floor_-4/Models/SM_ElevatorGrated_A_mo",
+  "size_cm": [
+   296.7,
+   300.0,
+   126.7
+  ],
+  "min": [
+   -148.4,
+   -150.0,
+   0
+  ]
+ },
+ {
+  "path": "/Game/MY_Content/Floor_-4/Models/SM_ElevatorDoorLeft_A_mo",
+  "size_cm": [
+   106.9,
+   6.9,
+   92.9
+  ],
+  "min": [
+   -53.5,
+   -3.4,
+   0
+  ]
+ }
+]

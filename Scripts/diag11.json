@@ -1,0 +1,3 @@
+{
+ "script": "import json\n\ndef call(ts, tool, args):\n    return execute_tool('editor_toolset.toolsets.'+ts+'.'+tool, json.dumps(args))\n\ndef run():\n    out={}\n    for q in ['SM_А04','SM_А05','SM_А06','SM_А07','SM_А10','SM_А12','SM_А13','SM_А14']:\n        r=call('scene','SceneTools.find_actors',{'tag':'','name':q,'collision_channels':[]})\n        out[q]=len(r['returnValue'])\n    for q in ['А04_Ящики','А05_Бочки','А06_Насос','А07_Ящики','А10_Бочки','А10_Ящики','А12_Насос','А13_Ящики','А14_Штабель','А14_Бочки']:\n        r=call('scene','SceneTools.find_actors',{'tag':'','name':q,'collision_channels':[]})\n        out['cube_'+q]=len(r['returnValue'])\n    return out"
+}

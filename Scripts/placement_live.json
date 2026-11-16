@@ -1,0 +1,1240 @@
+[
+ {
+  "old_label": "К10_Насос_0",
+  "room": "10",
+  "model": "/Game/MY_Content/Art/Models/SM_old_military_compressor",
+  "loc": [
+   2000.0,
+   3440.0,
+   85.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.15,
+  "kind": "replace",
+  "level": 0,
+  "live_label": "А10_Насос_0",
+  "model_basename": "SM_old_military_compressor"
+ },
+ {
+  "old_label": "К10_Насос_1",
+  "room": "10",
+  "model": "/Game/MY_Content/Art/Models/SM_portable_generator",
+  "loc": [
+   2500.0,
+   3440.0,
+   85.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.8,
+  "kind": "replace",
+  "level": 0,
+  "live_label": "А10_Насос_1",
+  "model_basename": "SM_portable_generator"
+ },
+ {
+  "old_label": "К10_Насос_2",
+  "room": "10",
+  "model": "/Game/MY_Content/Art/Models/SM_drill_press_01",
+  "loc": [
+   3000.0,
+   3440.0,
+   85.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 2.0,
+  "kind": "replace",
+  "level": 0,
+  "live_label": "А10_Насос_2",
+  "model_basename": "SM_drill_press_01"
+ },
+ {
+  "old_label": "К10_Бочки_0",
+  "room": "10",
+  "model": "/Game/MY_Content/Art/Models/SM_Barrel_01",
+  "loc": [
+   1985.0,
+   3865.0,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   90.0,
+   -0.0
+  ],
+  "u": 1.05,
+  "kind": "replace",
+  "level": 0,
+  "live_label": "А10_Бочки_0",
+  "model_basename": "SM_Barrel_01"
+ },
+ {
+  "old_label": "К10_Бочки_1",
+  "room": "10",
+  "model": "/Game/MY_Content/Art/Models/SM_barrel_03",
+  "loc": [
+   1985.0,
+   3950.0,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   90.0,
+   -0.0
+  ],
+  "u": 1.0,
+  "kind": "replace",
+  "level": 0,
+  "live_label": "А10_Бочки_1",
+  "model_basename": "SM_barrel_03"
+ },
+ {
+  "old_label": "К10_Бочки_2",
+  "room": "10",
+  "model": "/Game/MY_Content/Art/Models/SM_Barrel_02",
+  "loc": [
+   1985.0,
+   4035.0,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   90.0,
+   -0.0
+  ],
+  "u": 1.1,
+  "kind": "replace",
+  "level": 0,
+  "live_label": "А10_Бочки_2",
+  "model_basename": "SM_Barrel_02"
+ },
+ {
+  "old_label": "К10_Бочки_3",
+  "room": "10",
+  "model": "/Game/MY_Content/Art/Models/SM_can_rusted",
+  "loc": [
+   1985.0,
+   4120.0,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   90.0,
+   -0.0
+  ],
+  "u": 3.0,
+  "kind": "replace",
+  "level": 0,
+  "live_label": "А10_Бочки_3",
+  "model_basename": "SM_can_rusted"
+ },
+ {
+  "old_label": "К06_Насос_0",
+  "room": "06",
+  "model": "/Game/MY_Content/Art/Models/SM_old_military_compressor",
+  "loc": [
+   2284.264,
+   2379.264,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.15,
+  "kind": "replace",
+  "level": 0,
+  "live_label": "А06_Насос_0",
+  "model_basename": "SM_old_military_compressor"
+ },
+ {
+  "old_label": "К06_Насос_1",
+  "room": "06",
+  "model": "/Game/MY_Content/Art/Models/SM_portable_generator",
+  "loc": [
+   1435.736,
+   2379.264,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.8,
+  "kind": "replace",
+  "level": 0,
+  "live_label": "А06_Насос_1",
+  "model_basename": "SM_portable_generator"
+ },
+ {
+  "old_label": "К06_Насос_2",
+  "room": "06",
+  "model": "/Game/MY_Content/Art/Models/SM_drill_press_01",
+  "loc": [
+   1435.736,
+   1225.736,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 2.0,
+  "kind": "replace",
+  "level": 0,
+  "live_label": "А06_Насос_2",
+  "model_basename": "SM_drill_press_01"
+ },
+ {
+  "old_label": "К06_Насос_3",
+  "room": "06",
+  "model": "/Game/MY_Content/Art/Models/SM_old_military_compressor",
+  "loc": [
+   2269.264,
+   1225.736,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.15,
+  "kind": "replace",
+  "level": 0,
+  "live_label": "А06_Насос_3",
+  "model_basename": "SM_old_military_compressor"
+ },
+ {
+  "old_label": "К05_Бочки_0",
+  "room": "05",
+  "model": "/Game/MY_Content/Art/Models/SM_Barrel_01",
+  "loc": [
+   3300.0,
+   2150.0,
+   105.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.05,
+  "kind": "replace",
+  "level": 0,
+  "live_label": "А05_Бочки_0",
+  "model_basename": "SM_Barrel_01"
+ },
+ {
+  "old_label": "К05_Бочки_1",
+  "room": "05",
+  "model": "/Game/MY_Content/Art/Models/SM_barrel_03",
+  "loc": [
+   3385.0,
+   2150.0,
+   105.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.0,
+  "kind": "replace",
+  "level": 0,
+  "live_label": "А05_Бочки_1",
+  "model_basename": "SM_barrel_03"
+ },
+ {
+  "old_label": "К05_Бочки_2",
+  "room": "05",
+  "model": "/Game/MY_Content/Art/Models/SM_Barrel_02",
+  "loc": [
+   3470.0,
+   2150.0,
+   105.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.1,
+  "kind": "replace",
+  "level": 0,
+  "live_label": "А05_Бочки_2",
+  "model_basename": "SM_Barrel_02"
+ },
+ {
+  "old_label": "К12_Насос_0",
+  "room": "12",
+  "model": "/Game/MY_Content/Art/Models/SM_portable_generator",
+  "loc": [
+   -405.0,
+   3540.0,
+   35.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.8,
+  "kind": "replace",
+  "level": 0,
+  "live_label": "А12_Насос_0",
+  "model_basename": "SM_portable_generator"
+ },
+ {
+  "old_label": "К12_Насос_1",
+  "room": "12",
+  "model": "/Game/MY_Content/Art/Models/SM_drill_press_01",
+  "loc": [
+   615.0,
+   4660.0,
+   75.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 2.0,
+  "kind": "replace",
+  "level": 0,
+  "live_label": "А12_Насос_1",
+  "model_basename": "SM_drill_press_01"
+ },
+ {
+  "old_label": "К12_Насос_2",
+  "room": "12",
+  "model": "/Game/MY_Content/Art/Models/SM_old_military_compressor",
+  "loc": [
+   -405.0,
+   4290.0,
+   35.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.15,
+  "kind": "replace",
+  "level": 0,
+  "live_label": "А12_Насос_2",
+  "model_basename": "SM_old_military_compressor"
+ },
+ {
+  "old_label": "К12_Насос_3",
+  "room": "12",
+  "model": "/Game/MY_Content/Art/Models/SM_portable_generator",
+  "loc": [
+   710.0,
+   3220.0,
+   35.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.8,
+  "kind": "replace",
+  "level": 0,
+  "live_label": "А12_Насос_3",
+  "model_basename": "SM_portable_generator"
+ },
+ {
+  "old_label": "К14_Бочки_0",
+  "room": "14",
+  "model": "/Game/MY_Content/Art/Models/SM_can_rusted",
+  "loc": [
+   -200.0,
+   1950.0,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 3.0,
+  "kind": "replace",
+  "level": 0,
+  "live_label": "А14_Бочки_0",
+  "model_basename": "SM_can_rusted"
+ },
+ {
+  "old_label": "К14_Бочки_1",
+  "room": "14",
+  "model": "/Game/MY_Content/Art/Models/SM_Barrel_01",
+  "loc": [
+   -115.0,
+   1950.0,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.05,
+  "kind": "replace",
+  "level": 0,
+  "live_label": "А14_Бочки_1",
+  "model_basename": "SM_Barrel_01"
+ },
+ {
+  "old_label": "К14_Бочки_2",
+  "room": "14",
+  "model": "/Game/MY_Content/Art/Models/SM_barrel_03",
+  "loc": [
+   -30.0,
+   1950.0,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.0,
+  "kind": "replace",
+  "level": 0,
+  "live_label": "А14_Бочки_2",
+  "model_basename": "SM_barrel_03"
+ },
+ {
+  "old_label": "К14_Бочки_3",
+  "room": "14",
+  "model": "/Game/MY_Content/Art/Models/SM_Barrel_02",
+  "loc": [
+   55.0,
+   1950.0,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.1,
+  "kind": "replace",
+  "level": 0,
+  "live_label": "А14_Бочки_3",
+  "model_basename": "SM_Barrel_02"
+ },
+ {
+  "old_label": "К10_Ящики_000",
+  "room": "10",
+  "model": "/Game/MY_Content/Art/Models/SM_wooden_crate_01",
+  "loc": [
+   1600.0,
+   3850.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.15,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К10_Ящики_00",
+  "live_label": "А10_Ящики_000",
+  "model_basename": "SM_wooden_crate_01"
+ },
+ {
+  "old_label": "К10_Ящики_001",
+  "room": "10",
+  "model": "/Game/MY_Content/Art/Models/SM_wooden_crate_02",
+  "loc": [
+   1600.0,
+   3850.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.8,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К10_Ящики_00",
+  "live_label": "А10_Ящики_001",
+  "model_basename": "SM_wooden_crate_02"
+ },
+ {
+  "old_label": "К10_Ящики_010",
+  "room": "10",
+  "model": "/Game/MY_Content/Art/Models/SM_wooden_military_crate",
+  "loc": [
+   1600.0,
+   3925.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.75,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К10_Ящики_01",
+  "live_label": "А10_Ящики_010",
+  "model_basename": "SM_wooden_military_crate"
+ },
+ {
+  "old_label": "К10_Ящики_100",
+  "room": "10",
+  "model": "/Game/MY_Content/Art/Models/SM_wooden_crate_01",
+  "loc": [
+   1695.0,
+   3850.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.15,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К10_Ящики_10",
+  "live_label": "А10_Ящики_100",
+  "model_basename": "SM_wooden_crate_01"
+ },
+ {
+  "old_label": "К10_Ящики_101",
+  "room": "10",
+  "model": "/Game/MY_Content/Art/Models/SM_wooden_crate_02",
+  "loc": [
+   1695.0,
+   3850.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.8,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К10_Ящики_10",
+  "live_label": "А10_Ящики_101",
+  "model_basename": "SM_wooden_crate_02"
+ },
+ {
+  "old_label": "К10_Ящики_110",
+  "room": "10",
+  "model": "/Game/MY_Content/Art/Models/SM_wooden_military_crate",
+  "loc": [
+   1695.0,
+   3925.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.75,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К10_Ящики_11",
+  "live_label": "А10_Ящики_110",
+  "model_basename": "SM_wooden_military_crate"
+ },
+ {
+  "old_label": "К10_Ящики_111",
+  "room": "10",
+  "model": "/Game/MY_Content/Art/Models/SM_old_military_crate",
+  "loc": [
+   1695.0,
+   3925.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.5,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К10_Ящики_11",
+  "live_label": "А10_Ящики_111",
+  "model_basename": "SM_old_military_crate"
+ },
+ {
+  "old_label": "К04_Ящики_000",
+  "room": "04",
+  "model": "/Game/MY_Content/Art/Models/SM_wooden_crate_01",
+  "loc": [
+   4900.0,
+   1800.0,
+   90.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.15,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К04_Ящики_00",
+  "live_label": "А04_Ящики_000",
+  "model_basename": "SM_wooden_crate_01"
+ },
+ {
+  "old_label": "К04_Ящики_001",
+  "room": "04",
+  "model": "/Game/MY_Content/Art/Models/SM_wooden_crate_02",
+  "loc": [
+   4900.0,
+   1800.0,
+   162.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.8,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К04_Ящики_00",
+  "live_label": "А04_Ящики_001",
+  "model_basename": "SM_wooden_crate_02"
+ },
+ {
+  "old_label": "К04_Ящики_100",
+  "room": "04",
+  "model": "/Game/MY_Content/Art/Models/SM_wooden_military_crate",
+  "loc": [
+   4995.0,
+   1800.0,
+   90.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.75,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К04_Ящики_10",
+  "live_label": "А04_Ящики_100",
+  "model_basename": "SM_wooden_military_crate"
+ },
+ {
+  "old_label": "К04_Ящики_101",
+  "room": "04",
+  "model": "/Game/MY_Content/Art/Models/SM_old_military_crate",
+  "loc": [
+   4995.0,
+   1800.0,
+   162.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.5,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К04_Ящики_10",
+  "live_label": "А04_Ящики_101",
+  "model_basename": "SM_old_military_crate"
+ },
+ {
+  "old_label": "К07_Ящики_000",
+  "room": "07",
+  "model": "/Game/MY_Content/Art/Models/SM_wooden_crate_01",
+  "loc": [
+   4340.0,
+   3900.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.15,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К07_Ящики_00",
+  "live_label": "А07_Ящики_000",
+  "model_basename": "SM_wooden_crate_01"
+ },
+ {
+  "old_label": "К07_Ящики_001",
+  "room": "07",
+  "model": "/Game/MY_Content/Art/Models/SM_wooden_crate_02",
+  "loc": [
+   4340.0,
+   3900.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.8,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К07_Ящики_00",
+  "live_label": "А07_Ящики_001",
+  "model_basename": "SM_wooden_crate_02"
+ },
+ {
+  "old_label": "К07_Ящики_010",
+  "room": "07",
+  "model": "/Game/MY_Content/Art/Models/SM_wooden_military_crate",
+  "loc": [
+   4340.0,
+   3975.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.75,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К07_Ящики_01",
+  "live_label": "А07_Ящики_010",
+  "model_basename": "SM_wooden_military_crate"
+ },
+ {
+  "old_label": "К07_Ящики_011",
+  "room": "07",
+  "model": "/Game/MY_Content/Art/Models/SM_old_military_crate",
+  "loc": [
+   4340.0,
+   3975.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.5,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К07_Ящики_01",
+  "live_label": "А07_Ящики_011",
+  "model_basename": "SM_old_military_crate"
+ },
+ {
+  "old_label": "К13_Ящики_000",
+  "room": "13",
+  "model": "/Game/MY_Content/Art/Models/SM_steel_frame_shelves_01",
+  "loc": [
+   -355.0,
+   2745.0,
+   135.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.8,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К13_Ящики_00",
+  "live_label": "А13_Ящики_000",
+  "model_basename": "SM_steel_frame_shelves_01"
+ },
+ {
+  "old_label": "К13_Ящики_101",
+  "room": "13",
+  "model": "/Game/MY_Content/Art/Models/SM_steel_frame_shelves_01",
+  "loc": [
+   -260.0,
+   2745.0,
+   207.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.8,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К13_Ящики_10",
+  "live_label": "А13_Ящики_101",
+  "model_basename": "SM_steel_frame_shelves_01"
+ },
+ {
+  "old_label": "К13_Ящики_200",
+  "room": "13",
+  "model": "/Game/MY_Content/Art/Models/SM_worn_metal_rack",
+  "loc": [
+   -165.0,
+   2745.0,
+   135.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.9,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К13_Ящики_20",
+  "live_label": "А13_Ящики_200",
+  "model_basename": "SM_worn_metal_rack"
+ },
+ {
+  "old_label": "К13_Ящики_201",
+  "room": "13",
+  "model": "/Game/MY_Content/Art/Models/SM_ammo_box",
+  "loc": [
+   -165.0,
+   2745.0,
+   207.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 2.0,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К13_Ящики_20",
+  "live_label": "А13_Ящики_201",
+  "model_basename": "SM_ammo_box"
+ },
+ {
+  "old_label": "К14_Штабель_1_000",
+  "room": "14",
+  "model": "/Game/MY_Content/Art/Models/SM_wooden_military_crate",
+  "loc": [
+   -500.0,
+   1350.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.75,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К14_Штабель_1_00",
+  "live_label": "А14_Штабель_1_000",
+  "model_basename": "SM_wooden_military_crate"
+ },
+ {
+  "old_label": "К14_Штабель_1_001",
+  "room": "14",
+  "model": "/Game/MY_Content/Art/Models/SM_old_military_crate",
+  "loc": [
+   -500.0,
+   1350.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.5,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К14_Штабель_1_00",
+  "live_label": "А14_Штабель_1_001",
+  "model_basename": "SM_old_military_crate"
+ },
+ {
+  "old_label": "К14_Штабель_1_002",
+  "room": "14",
+  "model": "/Game/MY_Content/Art/Models/SM_wooden_crate_02",
+  "loc": [
+   -500.0,
+   1350.0,
+   134.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.8,
+  "kind": "replace",
+  "level": 2,
+  "stack_group": "К14_Штабель_1_00",
+  "live_label": "А14_Штабель_1_002",
+  "model_basename": "SM_wooden_crate_02"
+ },
+ {
+  "old_label": "К14_Штабель_1_010",
+  "room": "14",
+  "model": "/Game/MY_Content/Art/Models/SM_wooden_military_crate",
+  "loc": [
+   -500.0,
+   1425.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.75,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К14_Штабель_1_01",
+  "live_label": "А14_Штабель_1_010",
+  "model_basename": "SM_wooden_military_crate"
+ },
+ {
+  "old_label": "К14_Штабель_1_011",
+  "room": "14",
+  "model": "/Game/MY_Content/Art/Models/SM_old_military_crate",
+  "loc": [
+   -500.0,
+   1425.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.5,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К14_Штабель_1_01",
+  "live_label": "А14_Штабель_1_011",
+  "model_basename": "SM_old_military_crate"
+ },
+ {
+  "old_label": "К14_Штабель_1_012",
+  "room": "14",
+  "model": "/Game/MY_Content/Art/Models/SM_wooden_crate_02",
+  "loc": [
+   -500.0,
+   1425.0,
+   134.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.8,
+  "kind": "replace",
+  "level": 2,
+  "stack_group": "К14_Штабель_1_01",
+  "live_label": "А14_Штабель_1_012",
+  "model_basename": "SM_wooden_crate_02"
+ },
+ {
+  "old_label": "К14_Штабель_1_100",
+  "room": "14",
+  "model": "/Game/MY_Content/Art/Models/SM_wooden_military_crate",
+  "loc": [
+   -405.0,
+   1350.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.75,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К14_Штабель_1_10",
+  "live_label": "А14_Штабель_1_100",
+  "model_basename": "SM_wooden_military_crate"
+ },
+ {
+  "old_label": "К14_Штабель_1_101",
+  "room": "14",
+  "model": "/Game/MY_Content/Art/Models/SM_old_military_crate",
+  "loc": [
+   -405.0,
+   1350.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.5,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К14_Штабель_1_10",
+  "live_label": "А14_Штабель_1_101",
+  "model_basename": "SM_old_military_crate"
+ },
+ {
+  "old_label": "К14_Штабель_1_102",
+  "room": "14",
+  "model": "/Game/MY_Content/Art/Models/SM_wooden_crate_02",
+  "loc": [
+   -405.0,
+   1350.0,
+   134.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.8,
+  "kind": "replace",
+  "level": 2,
+  "stack_group": "К14_Штабель_1_10",
+  "live_label": "А14_Штабель_1_102",
+  "model_basename": "SM_wooden_crate_02"
+ },
+ {
+  "old_label": "К14_Штабель_1_110",
+  "room": "14",
+  "model": "/Game/MY_Content/Art/Models/SM_wooden_military_crate",
+  "loc": [
+   -405.0,
+   1425.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.75,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К14_Штабель_1_11",
+  "live_label": "А14_Штабель_1_110",
+  "model_basename": "SM_wooden_military_crate"
+ },
+ {
+  "old_label": "К14_Штабель_1_111",
+  "room": "14",
+  "model": "/Game/MY_Content/Art/Models/SM_old_military_crate",
+  "loc": [
+   -405.0,
+   1425.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.5,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К14_Штабель_1_11",
+  "live_label": "А14_Штабель_1_111",
+  "model_basename": "SM_old_military_crate"
+ },
+ {
+  "old_label": "К14_Штабель_1_112",
+  "room": "14",
+  "model": "/Game/MY_Content/Art/Models/SM_wooden_crate_02",
+  "loc": [
+   -405.0,
+   1425.0,
+   134.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.8,
+  "kind": "replace",
+  "level": 2,
+  "stack_group": "К14_Штабель_1_11",
+  "live_label": "А14_Штабель_1_112",
+  "model_basename": "SM_wooden_crate_02"
+ },
+ {
+  "old_label": "К14_Штабель_2_000",
+  "room": "14",
+  "model": "/Game/MY_Content/Art/Models/SM_wooden_military_crate",
+  "loc": [
+   -500.0,
+   1900.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.75,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К14_Штабель_2_00",
+  "live_label": "А14_Штабель_2_000",
+  "model_basename": "SM_wooden_military_crate"
+ },
+ {
+  "old_label": "К14_Штабель_2_100",
+  "room": "14",
+  "model": "/Game/MY_Content/Art/Models/SM_wooden_crate_02",
+  "loc": [
+   -405.0,
+   1900.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.8,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К14_Штабель_2_10",
+  "live_label": "А14_Штабель_2_100",
+  "model_basename": "SM_wooden_crate_02"
+ },
+ {
+  "old_label": "К14_Штабель_2_101",
+  "room": "14",
+  "model": "/Game/MY_Content/Art/Models/SM_wooden_military_crate",
+  "loc": [
+   -405.0,
+   1900.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.75,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К14_Штабель_2_10",
+  "live_label": "А14_Штабель_2_101",
+  "model_basename": "SM_wooden_military_crate"
+ },
+ {
+  "old_label": "К14_Штабель_3_000",
+  "room": "14",
+  "model": "/Game/MY_Content/Art/Models/SM_old_military_crate",
+  "loc": [
+   250.0,
+   1350.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.5,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К14_Штабель_3_00",
+  "live_label": "А14_Штабель_3_000",
+  "model_basename": "SM_old_military_crate"
+ },
+ {
+  "old_label": "К14_Штабель_3_001",
+  "room": "14",
+  "model": "/Game/MY_Content/Art/Models/SM_wooden_crate_02",
+  "loc": [
+   250.0,
+   1350.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.8,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К14_Штабель_3_00",
+  "live_label": "А14_Штабель_3_001",
+  "model_basename": "SM_wooden_crate_02"
+ },
+ {
+  "old_label": "К14_Штабель_3_010",
+  "room": "14",
+  "model": "/Game/MY_Content/Art/Models/SM_wooden_military_crate",
+  "loc": [
+   250.0,
+   1425.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.75,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К14_Штабель_3_01",
+  "live_label": "А14_Штабель_3_010",
+  "model_basename": "SM_wooden_military_crate"
+ },
+ {
+  "old_label": "К14_Штабель_3_011",
+  "room": "14",
+  "model": "/Game/MY_Content/Art/Models/SM_old_military_crate",
+  "loc": [
+   250.0,
+   1425.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.5,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К14_Штабель_3_01",
+  "live_label": "А14_Штабель_3_011",
+  "model_basename": "SM_old_military_crate"
+ }
+]

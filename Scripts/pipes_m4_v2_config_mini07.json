@@ -1,0 +1,50 @@
+{
+ "prefix": "АМ_",
+ "folder_base": "ArtPipes",
+ "walls": [
+  {
+   "room": "Room_07",
+   "tag": "07_0",
+   "axis": "x",
+   "fixed": 3400.0,
+   "inward": -30.0,
+   "diam": 0.4,
+   "floor": -40.0,
+   "tiers": [
+    0.5,
+    1.22,
+    2.19
+   ],
+   "runs": [
+    [
+     3500.0,
+     4075.0
+    ]
+   ],
+   "fittings": true,
+   "cable": true
+  },
+  {
+   "room": "Room_07",
+   "tag": "07_1",
+   "axis": "x",
+   "fixed": 4015.0,
+   "inward": -30.0,
+   "diam": 0.4,
+   "floor": -40.0,
+   "tiers": [
+    0.5,
+    1.22,
+    2.19
+   ],
+   "runs": [
+    [
+     3500.0,
+     3765.0
+    ]
+   ],
+   "fittings": true,
+   "cable": true
+  }
+ ]
+}

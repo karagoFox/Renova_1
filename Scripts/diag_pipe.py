@@ -1,0 +1,42 @@
+# -*- coding: utf-8 -*-
+"""Диагностика: контрольный спавн pipe02 в пустом месте + фото."""
+import json, subprocess, os
+
+UE = r"E:\Kimi-projects\daimon-share\daimon\runtime\kimi-code\home\plugins\managed\unreal-engine\skills\unreal-mcp\scripts\ue-mcp.py"
+SCENE = "editor_toolset.toolsets.scene.SceneTools"
+ACT = "editor_toolset.toolsets.actor.ActorTools"
+APP = "editor_toolset.toolsets.editor_app.EditorAppToolset"
+
+def call(ts, tool, args):
+    p = subprocess.run(["python", UE, "call", ts, tool, "-"],
+                       input=json.dumps(args), capture_output=True, text=True,
+                       encoding='utf-8', errors='replace')
+    if p.returncode != 0:
+        raise RuntimeError(f"{tool}: {p.stdout} {p.stderr}")
+    return json.loads(p.stdout)
+
+A_PIPE = "/Game/MY_Content/Art/Models/PipesKit/modular_industrial_pipes_01_modular_industrial_pipes_01_pipe02"
+
+# убрать старые контрольные
+for ref in call(SCENE, "find_actors", {"name": "ДИАГ_труба", "tag": "", "collision_channels": []})["returnValue"]:
+    call(SCENE, "remove_from_scene", {"actor": ref})
+
+# контрольная труба: pitch=90, должен лечь вдоль X
+r = call(SCENE, "add_to_scene_from_asset", {
+    "asset_path": A_PIPE, "name": "ДИАГ_труба_гориз",
+    "xform": {"location": {"x": 0, "y": 3100, "z": 400},
+              "rotation": {"pitch": 90, "yaw": 0, "roll": 0},
+              "scale": {"x": 2.4, "y": 2.4, "z": 7.2}}})["returnValue"]
+ref = {"refPath": r["refPath"]}
+print("spawned:", r)
+
+b = call(ACT, "get_actor_bounds", {"actor": ref})["returnValue"]
+print("bounds:", json.dumps(b, ensure_ascii=False))
+
+t = call(ACT, "get_actor_transform", {"actor": ref})["returnValue"]
+print("transform:", json.dumps(t, ensure_ascii=False))
+
+# сфокусироваться и снять
+call(APP, "FocusOnActors", {"actors": [ref], "duration": 0.0})
+img = call(APP, "CaptureEditorImage", {})
+print("capture:", json.dumps(img, ensure_ascii=False)[:500])

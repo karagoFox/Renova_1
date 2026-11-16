@@ -1,0 +1,487 @@
+{
+ "prefix": "АМ_",
+ "folder_base": "ArtPipes",
+ "walls": [
+  {
+   "room": "Room_01",
+   "tag": "01_0",
+   "axis": "x",
+   "fixed": 2440.0,
+   "inward": -30.0,
+   "diam": 0.5,
+   "floor": 105.0,
+   "tiers": [
+    0.5,
+    1.4,
+    2.61
+   ],
+   "runs": [],
+   "fittings": false,
+   "cable": false
+  },
+  {
+   "room": "Room_01",
+   "tag": "01_1",
+   "axis": "x",
+   "fixed": 1965.0,
+   "inward": 30.0,
+   "diam": 0.5,
+   "floor": 105.0,
+   "tiers": [
+    0.5,
+    1.4,
+    2.61
+   ],
+   "runs": [],
+   "fittings": false,
+   "cable": false
+  },
+  {
+   "room": "Room_02",
+   "tag": "02_0",
+   "axis": "x",
+   "fixed": 200.0,
+   "inward": -30.0,
+   "diam": 0.4,
+   "floor": 95.0,
+   "tiers": [
+    0.5,
+    1.22,
+    2.19
+   ],
+   "runs": [],
+   "fittings": false,
+   "cable": false
+  },
+  {
+   "room": "Room_02",
+   "tag": "02_1",
+   "axis": "x",
+   "fixed": -420.0,
+   "inward": 30.0,
+   "diam": 0.4,
+   "floor": 105.0,
+   "tiers": [
+    0.5,
+    1.22,
+    2.19
+   ],
+   "runs": [
+    [
+     1045.0,
+     1305.0
+    ]
+   ],
+   "fittings": true,
+   "cable": true
+  },
+  {
+   "room": "Room_03",
+   "tag": "03_0",
+   "axis": "x",
+   "fixed": -420.0,
+   "inward": 30.0,
+   "diam": 0.4,
+   "floor": 105.0,
+   "tiers": [
+    0.5,
+    1.22,
+    2.19
+   ],
+   "runs": [
+    [
+     2335.0,
+     3752.9
+    ]
+   ],
+   "fittings": true,
+   "cable": true
+  },
+  {
+   "room": "Room_03",
+   "tag": "03_1",
+   "axis": "x",
+   "fixed": 775.0,
+   "inward": -30.0,
+   "diam": 0.4,
+   "floor": 105.0,
+   "tiers": [
+    0.5,
+    1.22,
+    2.19
+   ],
+   "runs": [
+    [
+     2335.0,
+     2840.0
+    ]
+   ],
+   "fittings": true,
+   "cable": true
+  },
+  {
+   "room": "Room_04",
+   "tag": "04_0",
+   "axis": "x",
+   "fixed": 855.0,
+   "inward": 30.0,
+   "diam": 0.4,
+   "floor": 105.0,
+   "tiers": [
+    0.5,
+    1.22,
+    2.19
+   ],
+   "runs": [
+    [
+     4229.0,
+     4410.0
+    ]
+   ],
+   "fittings": true,
+   "cable": true
+  },
+  {
+   "room": "Room_04",
+   "tag": "04_1",
+   "axis": "x",
+   "fixed": 1945.0,
+   "inward": -30.0,
+   "diam": 0.4,
+   "floor": 105.0,
+   "tiers": [
+    0.5,
+    1.22,
+    2.19
+   ],
+   "runs": [
+    [
+     4530.0,
+     4810.0
+    ]
+   ],
+   "fittings": true,
+   "cable": true
+  },
+  {
+   "room": "Room_05",
+   "tag": "05_0",
+   "axis": "x",
+   "fixed": 1330.0,
+   "inward": 30.0,
+   "diam": 0.4,
+   "floor": 105.0,
+   "tiers": [
+    0.5,
+    1.22,
+    2.19
+   ],
+   "runs": [
+    [
+     3310.0,
+     3950.2
+    ]
+   ],
+   "fittings": true,
+   "cable": true
+  },
+  {
+   "room": "Room_07",
+   "tag": "07_0",
+   "axis": "x",
+   "fixed": 3400.0,
+   "inward": -30.0,
+   "diam": 0.4,
+   "floor": -40.0,
+   "tiers": [
+    0.5,
+    1.22,
+    2.19
+   ],
+   "runs": [
+    [
+     3724.0,
+     4075.0
+    ]
+   ],
+   "fittings": true,
+   "cable": true
+  },
+  {
+   "room": "Room_07",
+   "tag": "07_1",
+   "axis": "x",
+   "fixed": 4015.0,
+   "inward": -30.0,
+   "diam": 0.4,
+   "floor": -40.0,
+   "tiers": [
+    0.5,
+    1.22,
+    2.19
+   ],
+   "runs": [],
+   "fittings": false,
+   "cable": false
+  },
+  {
+   "room": "Room_08",
+   "tag": "08_0",
+   "axis": "x",
+   "fixed": 4550.0,
+   "inward": 30.0,
+   "diam": 0.5,
+   "floor": -40.0,
+   "tiers": [
+    0.5,
+    1.4,
+    2.61
+   ],
+   "runs": [
+    [
+     4280.0,
+     4635.0
+    ]
+   ],
+   "fittings": true,
+   "cable": true
+  },
+  {
+   "room": "Room_08",
+   "tag": "08_1",
+   "axis": "x",
+   "fixed": 5050.0,
+   "inward": -30.0,
+   "diam": 0.5,
+   "floor": -40.0,
+   "tiers": [
+    0.5,
+    1.4,
+    2.61
+   ],
+   "runs": [
+    [
+     4280.0,
+     4635.0
+    ]
+   ],
+   "fittings": true,
+   "cable": true
+  },
+  {
+   "room": "Room_10",
+   "tag": "10_0",
+   "axis": "x",
+   "fixed": 3400.0,
+   "inward": 30.0,
+   "diam": 0.6,
+   "floor": 5.0,
+   "tiers": [
+    0.5,
+    1.58,
+    3.03
+   ],
+   "runs": [
+    [
+     1785.0,
+     2125.0
+    ]
+   ],
+   "fittings": true,
+   "cable": true
+  },
+  {
+   "room": "Room_10",
+   "tag": "10_1",
+   "axis": "x",
+   "fixed": 2825.0,
+   "inward": 30.0,
+   "diam": 0.6,
+   "floor": 5.0,
+   "tiers": [
+    0.5,
+    1.58,
+    3.03
+   ],
+   "runs": [],
+   "fittings": false,
+   "cable": false
+  },
+  {
+   "room": "Room_11",
+   "tag": "11_0",
+   "axis": "x",
+   "fixed": 5040.0,
+   "inward": 30.0,
+   "diam": 0.4,
+   "floor": -95.0,
+   "tiers": [
+    0.5,
+    1.22,
+    2.19
+   ],
+   "runs": [
+    [
+     875.0,
+     1655.0
+    ]
+   ],
+   "fittings": true,
+   "cable": true
+  },
+  {
+   "room": "Room_11",
+   "tag": "11_1",
+   "axis": "x",
+   "fixed": 6015.0,
+   "inward": -30.0,
+   "diam": 0.4,
+   "floor": -95.0,
+   "tiers": [
+    0.5,
+    1.22,
+    2.19
+   ],
+   "runs": [
+    [
+     -59.5,
+     1655.0
+    ]
+   ],
+   "fittings": true,
+   "cable": true
+  },
+  {
+   "room": "Room_12",
+   "tag": "12_0",
+   "axis": "x",
+   "fixed": 3935.0,
+   "inward": -30.0,
+   "diam": 0.6,
+   "floor": 20.0,
+   "tiers": [
+    0.5,
+    1.58,
+    3.03
+   ],
+   "runs": [
+    [
+     -410.0,
+     430.0
+    ]
+   ],
+   "fittings": true,
+   "cable": true
+  },
+  {
+   "room": "Room_12",
+   "tag": "12_1",
+   "axis": "x",
+   "fixed": 3415.0,
+   "inward": 30.0,
+   "diam": 0.6,
+   "floor": 20.0,
+   "tiers": [
+    0.5,
+    1.58,
+    3.03
+   ],
+   "runs": [
+    [
+     450.0,
+     732.5
+    ]
+   ],
+   "fittings": true,
+   "cable": true
+  },
+  {
+   "room": "Room_13",
+   "tag": "13_0",
+   "axis": "x",
+   "fixed": 2815.0,
+   "inward": -30.0,
+   "diam": 0.4,
+   "floor": 5.0,
+   "tiers": [
+    0.5,
+    1.22,
+    2.19
+   ],
+   "runs": [
+    [
+     -590.0,
+     -150.0
+    ]
+   ],
+   "fittings": true,
+   "cable": true
+  },
+  {
+   "room": "Room_13",
+   "tag": "13_1",
+   "axis": "x",
+   "fixed": 2340.0,
+   "inward": 30.0,
+   "diam": 0.4,
+   "floor": 105.0,
+   "tiers": [
+    0.5,
+    1.22,
+    2.19
+   ],
+   "runs": [
+    [
+     -300.0,
+     -50.0
+    ]
+   ],
+   "fittings": true,
+   "cable": true
+  },
+  {
+   "room": "Room_14",
+   "tag": "14_0",
+   "axis": "x",
+   "fixed": 915.0,
+   "inward": 30.0,
+   "diam": 0.4,
+   "floor": 105.0,
+   "tiers": [
+    0.5,
+    1.22,
+    2.19
+   ],
+   "runs": [
+    [
+     -335.0,
+     205.0
+    ]
+   ],
+   "fittings": true,
+   "cable": true
+  },
+  {
+   "room": "Room_14",
+   "tag": "14_1",
+   "axis": "x",
+   "fixed": 1490.0,
+   "inward": 30.0,
+   "diam": 0.4,
+   "floor": 105.0,
+   "tiers": [
+    0.5,
+    1.22,
+    2.19
+   ],
+   "runs": [
+    [
+     -225.0,
+     205.0
+    ]
+   ],
+   "fittings": true,
+   "cable": true
+  }
+ ]
+}

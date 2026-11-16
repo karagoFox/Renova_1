@@ -1,0 +1,3 @@
+{
+ "script": "import json\n\ndef call(ts, tool, args):\n    return execute_tool('editor_toolset.toolsets.'+ts+'.'+tool, json.dumps(args))\n\ndef run():\n    t=call('scene','SceneTools.trace_world',{'start':{'x':2080,'y':3380,'z':1000},'end':{'x':2080,'y':3380,'z':-600}})\n    box={'min':{'x':2020,'y':3350,'z':30},'max':{'x':2140,'y':3410,'z':120}}\n    r=call('scene','SceneTools.find_actors',{'tag':'','name':'','collision_channels':[],'bounds':box})\n    refs=r['returnValue']\n    lbs=[]\n    for ref in refs[:15]:\n        lb=call('actor','ActorTools.get_label',{'actor':ref})\n        lbs.append(lb['returnValue'])\n    return {'trace':t['returnValue'],'n':len(refs),'labels':lbs}"
+}

@@ -1,0 +1,3 @@
+{
+ "script": "import json\n\ndef call(ts, tool, args):\n    return execute_tool('editor_toolset.toolsets.'+ts+'.'+tool, json.dumps(args))\n\ndef run():\n    r=call('scene','SceneTools.find_actors',{'tag':'','name':'К04_Фильтр_3','collision_channels':[]})\n    ref=r['returnValue'][0]\n    comps=call('actor','ActorTools.get_components',{'actor':ref})['returnValue']\n    c=comps[0]\n    props=call('object','ObjectTools.get_properties',{'instance':c,'properties':['StaticMesh']})\n    return {'comp':c,'props':str(props)[:500]}"
+}

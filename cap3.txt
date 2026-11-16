@@ -1,0 +1,3 @@
+Function "CaptureViewport", could not convert incoming function input params Json to a UStruct. Incoming function input params Json may be incorrect or contain unsupported types.
+Function input params Json -
+{"captureTransform":{"location":{"x":-280,"y":1500,"z":300},"rotation":{"pitch":-45,"yaw":0,"roll":0}},"annotations":false,"bShowUI":false}

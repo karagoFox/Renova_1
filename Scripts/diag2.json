@@ -1,0 +1,3 @@
+{
+ "script": "import json\n\ndef find_actors(name):\n    return execute_tool('editor_toolset.toolsets.scene.SceneTools.find_actors', json.dumps({'tag': '', 'name': name, 'collision_channels': []}))\n\ndef run():\n    out={}\n    for q in ['К10_Насос_0','К06_Насос_0','SM_R5_Коллектор','SM_','Насос']:\n        try:\n            r=find_actors(q)\n            rv=r.get('returnValue') if isinstance(r,dict) else r\n            out[q]={'n': len(rv) if isinstance(rv,list) else rv, 'sample': str(rv)[:400]}\n        except Exception as e:\n            out[q]={'err':str(e)}\n    return {'json':json.dumps(out, ensure_ascii=False)}"
+}

@@ -1,0 +1,3 @@
+{
+ "script": "import json\n\ndef call(ts, tool, args):\n    return execute_tool('editor_toolset.toolsets.'+ts+'.'+tool, json.dumps(args))\n\ndef run():\n    out={}\n    for folder in ['/Game/Fab/Liquid_storage_models_pack','/Game/Fab/Factory_Boiler_and_metal_tanks','/Game/Fab/Fans_For_Metro']:\n        r=call('asset','AssetTools.find_assets',{'folder_path':folder,'name':'','recursive':True})\n        out[folder]=r['returnValue']\n    return out"
+}

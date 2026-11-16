@@ -1,0 +1,1574 @@
+[
+ {
+  "old_label": "К10_Насос_0",
+  "room": "10",
+  "model": "SM_old_military_compressor",
+  "loc": [
+   2000.0,
+   3440.0,
+   85.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.15,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К10_Насос_1",
+  "room": "10",
+  "model": "SM_portable_generator",
+  "loc": [
+   2500.0,
+   3440.0,
+   85.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.8,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К10_Насос_2",
+  "room": "10",
+  "model": "SM_drill_press_01",
+  "loc": [
+   3000.0,
+   3440.0,
+   85.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 2.0,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К10_Бочки_0",
+  "room": "10",
+  "model": "SM_Barrel_01",
+  "loc": [
+   1985.0,
+   3865.0,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   90.0,
+   -0.0
+  ],
+  "u": 1.05,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К10_Бочки_1",
+  "room": "10",
+  "model": "SM_barrel_03",
+  "loc": [
+   1985.0,
+   3950.0,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   90.0,
+   -0.0
+  ],
+  "u": 1.0,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К10_Бочки_2",
+  "room": "10",
+  "model": "SM_Barrel_02",
+  "loc": [
+   1985.0,
+   4035.0,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   90.0,
+   -0.0
+  ],
+  "u": 1.1,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К10_Бочки_3",
+  "room": "10",
+  "model": "SM_can_rusted",
+  "loc": [
+   1985.0,
+   4120.0,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   90.0,
+   -0.0
+  ],
+  "u": 3.0,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К06_Насос_0",
+  "room": "06",
+  "model": "SM_old_military_compressor",
+  "loc": [
+   2284.264,
+   2379.264,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.15,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К06_Насос_1",
+  "room": "06",
+  "model": "SM_portable_generator",
+  "loc": [
+   1435.736,
+   2379.264,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.8,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К06_Насос_2",
+  "room": "06",
+  "model": "SM_drill_press_01",
+  "loc": [
+   1435.736,
+   1225.736,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 2.0,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К06_Насос_3",
+  "room": "06",
+  "model": "SM_old_military_compressor",
+  "loc": [
+   2269.264,
+   1225.736,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.15,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К05_Бочки_0",
+  "room": "05",
+  "model": "SM_Barrel_01",
+  "loc": [
+   3300.0,
+   2150.0,
+   105.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.05,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К05_Бочки_1",
+  "room": "05",
+  "model": "SM_barrel_03",
+  "loc": [
+   3385.0,
+   2150.0,
+   105.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.0,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К05_Бочки_2",
+  "room": "05",
+  "model": "SM_Barrel_02",
+  "loc": [
+   3470.0,
+   2150.0,
+   105.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.1,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К12_Насос_0",
+  "room": "12",
+  "model": "SM_portable_generator",
+  "loc": [
+   -405.0,
+   3540.0,
+   35.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.8,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К12_Насос_1",
+  "room": "12",
+  "model": "SM_drill_press_01",
+  "loc": [
+   615.0,
+   4660.0,
+   75.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 2.0,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К12_Насос_2",
+  "room": "12",
+  "model": "SM_old_military_compressor",
+  "loc": [
+   -405.0,
+   4290.0,
+   35.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.15,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К12_Насос_3",
+  "room": "12",
+  "model": "SM_portable_generator",
+  "loc": [
+   710.0,
+   3220.0,
+   35.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.8,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К14_Бочки_0",
+  "room": "14",
+  "model": "SM_can_rusted",
+  "loc": [
+   -200.0,
+   1950.0,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 3.0,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К14_Бочки_1",
+  "room": "14",
+  "model": "SM_Barrel_01",
+  "loc": [
+   -115.0,
+   1950.0,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.05,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К14_Бочки_2",
+  "room": "14",
+  "model": "SM_barrel_03",
+  "loc": [
+   -30.0,
+   1950.0,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.0,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К14_Бочки_3",
+  "room": "14",
+  "model": "SM_Barrel_02",
+  "loc": [
+   55.0,
+   1950.0,
+   5.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.1,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К10_Насос_0_фланец",
+  "room": "10",
+  "model": null,
+  "loc": [
+   2000.0,
+   3440.0,
+   195.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.0,
+  "kind": "delete",
+  "level": 0
+ },
+ {
+  "old_label": "К10_Насос_1_фланец",
+  "room": "10",
+  "model": null,
+  "loc": [
+   2500.0,
+   3440.0,
+   195.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.0,
+  "kind": "delete",
+  "level": 0
+ },
+ {
+  "old_label": "К10_Насос_2_фланец",
+  "room": "10",
+  "model": null,
+  "loc": [
+   3000.0,
+   3440.0,
+   195.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.0,
+  "kind": "delete",
+  "level": 0
+ },
+ {
+  "old_label": "К06_Насос_0_фланец",
+  "room": "06",
+  "model": null,
+  "loc": [
+   2284.264,
+   2379.264,
+   115.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.0,
+  "kind": "delete",
+  "level": 0
+ },
+ {
+  "old_label": "К06_Насос_1_фланец",
+  "room": "06",
+  "model": null,
+  "loc": [
+   1435.736,
+   2379.264,
+   115.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.0,
+  "kind": "delete",
+  "level": 0
+ },
+ {
+  "old_label": "К06_Насос_2_фланец",
+  "room": "06",
+  "model": null,
+  "loc": [
+   1435.736,
+   1225.736,
+   115.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.0,
+  "kind": "delete",
+  "level": 0
+ },
+ {
+  "old_label": "К06_Насос_3_фланец",
+  "room": "06",
+  "model": null,
+  "loc": [
+   2269.264,
+   1225.736,
+   115.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.0,
+  "kind": "delete",
+  "level": 0
+ },
+ {
+  "old_label": "К12_Насос_0_фланец",
+  "room": "12",
+  "model": null,
+  "loc": [
+   -405.0,
+   3540.0,
+   125.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.0,
+  "kind": "delete",
+  "level": 0
+ },
+ {
+  "old_label": "К12_Насос_1_фланец",
+  "room": "12",
+  "model": null,
+  "loc": [
+   615.0,
+   4660.0,
+   165.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.0,
+  "kind": "delete",
+  "level": 0
+ },
+ {
+  "old_label": "К12_Насос_2_фланец",
+  "room": "12",
+  "model": null,
+  "loc": [
+   -405.0,
+   4540.0,
+   125.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.0,
+  "kind": "delete",
+  "level": 0
+ },
+ {
+  "old_label": "К12_Насос_3_фланец",
+  "room": "12",
+  "model": null,
+  "loc": [
+   710.0,
+   3220.0,
+   125.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.0,
+  "kind": "delete",
+  "level": 0
+ },
+ {
+  "old_label": "К10_Задвижка_0",
+  "room": "10",
+  "model": "/Game/MY_Content/Art/Models/PipesKit/modular_industrial_pipes_01_modular_industrial_pipes_01_pipe08",
+  "loc": [
+   2000.0,
+   3275.0,
+   120.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.3,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К10_Задвижка_1",
+  "room": "10",
+  "model": "/Game/MY_Content/Art/Models/PipesKit/modular_industrial_pipes_01_modular_industrial_pipes_01_pipe08",
+  "loc": [
+   2500.0,
+   3275.0,
+   120.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.3,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К10_Задвижка_2",
+  "room": "10",
+  "model": "/Game/MY_Content/Art/Models/PipesKit/modular_industrial_pipes_01_modular_industrial_pipes_01_pipe08",
+  "loc": [
+   3000.0,
+   3275.0,
+   120.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.3,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К04_Вентиль_0",
+  "room": "04",
+  "model": "/Game/MY_Content/Art/Models/PipesKit/modular_industrial_pipes_01_modular_industrial_pipes_01_pipe08",
+  "loc": [
+   4240.0,
+   1350.0,
+   200.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.3,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К04_Вентиль_1",
+  "room": "04",
+  "model": "/Game/MY_Content/Art/Models/PipesKit/modular_industrial_pipes_01_modular_industrial_pipes_01_pipe08",
+  "loc": [
+   4540.0,
+   1350.0,
+   200.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.3,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К04_Вентиль_2",
+  "room": "04",
+  "model": "/Game/MY_Content/Art/Models/PipesKit/modular_industrial_pipes_01_modular_industrial_pipes_01_pipe08",
+  "loc": [
+   4840.0,
+   1350.0,
+   200.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.3,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К05_Задвижка_0",
+  "room": "05",
+  "model": "/Game/MY_Content/Art/Models/PipesKit/modular_industrial_pipes_01_modular_industrial_pipes_01_pipe08",
+  "loc": [
+   3365.0,
+   1685.0,
+   150.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.3,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К05_Задвижка_1",
+  "room": "05",
+  "model": "/Game/MY_Content/Art/Models/PipesKit/modular_industrial_pipes_01_modular_industrial_pipes_01_pipe08",
+  "loc": [
+   3765.0,
+   1685.0,
+   150.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.3,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К05_Задвижка_2",
+  "room": "05",
+  "model": "/Game/MY_Content/Art/Models/PipesKit/modular_industrial_pipes_01_modular_industrial_pipes_01_pipe08",
+  "loc": [
+   3365.0,
+   2085.0,
+   150.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.3,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К05_Задвижка_3",
+  "room": "05",
+  "model": "/Game/MY_Content/Art/Models/PipesKit/modular_industrial_pipes_01_modular_industrial_pipes_01_pipe08",
+  "loc": [
+   3765.0,
+   2085.0,
+   150.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.3,
+  "kind": "replace",
+  "level": 0
+ },
+ {
+  "old_label": "К10_Ящики_000",
+  "room": "10",
+  "model": "SM_wooden_crate_01",
+  "loc": [
+   1600.0,
+   3850.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.15,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К10_Ящики_00"
+ },
+ {
+  "old_label": "К10_Ящики_001",
+  "room": "10",
+  "model": "SM_wooden_crate_02",
+  "loc": [
+   1600.0,
+   3850.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.8,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К10_Ящики_00"
+ },
+ {
+  "old_label": "К10_Ящики_010",
+  "room": "10",
+  "model": "SM_wooden_military_crate",
+  "loc": [
+   1600.0,
+   3925.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.75,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К10_Ящики_01"
+ },
+ {
+  "old_label": "К10_Ящики_011",
+  "room": "10",
+  "model": "SM_old_military_crate",
+  "loc": [
+   1600.0,
+   3925.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.5,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К10_Ящики_01"
+ },
+ {
+  "old_label": "К10_Ящики_100",
+  "room": "10",
+  "model": "SM_wooden_crate_01",
+  "loc": [
+   1695.0,
+   3850.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.15,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К10_Ящики_10"
+ },
+ {
+  "old_label": "К10_Ящики_101",
+  "room": "10",
+  "model": "SM_wooden_crate_02",
+  "loc": [
+   1695.0,
+   3850.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.8,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К10_Ящики_10"
+ },
+ {
+  "old_label": "К10_Ящики_110",
+  "room": "10",
+  "model": "SM_wooden_military_crate",
+  "loc": [
+   1695.0,
+   3925.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.75,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К10_Ящики_11"
+ },
+ {
+  "old_label": "К10_Ящики_111",
+  "room": "10",
+  "model": "SM_old_military_crate",
+  "loc": [
+   1695.0,
+   3925.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.5,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К10_Ящики_11"
+ },
+ {
+  "old_label": "К04_Ящики_000",
+  "room": "04",
+  "model": "SM_wooden_crate_01",
+  "loc": [
+   4900.0,
+   1800.0,
+   90.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.15,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К04_Ящики_00"
+ },
+ {
+  "old_label": "К04_Ящики_001",
+  "room": "04",
+  "model": "SM_wooden_crate_02",
+  "loc": [
+   4900.0,
+   1800.0,
+   162.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.8,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К04_Ящики_00"
+ },
+ {
+  "old_label": "К04_Ящики_100",
+  "room": "04",
+  "model": "SM_wooden_military_crate",
+  "loc": [
+   4995.0,
+   1800.0,
+   90.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.75,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К04_Ящики_10"
+ },
+ {
+  "old_label": "К04_Ящики_101",
+  "room": "04",
+  "model": "SM_old_military_crate",
+  "loc": [
+   4995.0,
+   1800.0,
+   162.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.5,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К04_Ящики_10"
+ },
+ {
+  "old_label": "К07_Ящики_000",
+  "room": "07",
+  "model": "SM_wooden_crate_01",
+  "loc": [
+   4340.0,
+   3900.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 1.15,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К07_Ящики_00"
+ },
+ {
+  "old_label": "К07_Ящики_001",
+  "room": "07",
+  "model": "SM_wooden_crate_02",
+  "loc": [
+   4340.0,
+   3900.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.8,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К07_Ящики_00"
+ },
+ {
+  "old_label": "К07_Ящики_010",
+  "room": "07",
+  "model": "SM_wooden_military_crate",
+  "loc": [
+   4340.0,
+   3975.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.75,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К07_Ящики_01"
+ },
+ {
+  "old_label": "К07_Ящики_011",
+  "room": "07",
+  "model": "SM_old_military_crate",
+  "loc": [
+   4340.0,
+   3975.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.5,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К07_Ящики_01"
+ },
+ {
+  "old_label": "К13_Ящики_000",
+  "room": "13",
+  "model": "SM_steel_frame_shelves_01",
+  "loc": [
+   -355.0,
+   2745.0,
+   135.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.8,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К13_Ящики_00"
+ },
+ {
+  "old_label": "К13_Ящики_001",
+  "room": "13",
+  "model": "SM_worn_metal_rack",
+  "loc": [
+   -355.0,
+   2745.0,
+   207.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.9,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К13_Ящики_00"
+ },
+ {
+  "old_label": "К13_Ящики_100",
+  "room": "13",
+  "model": "SM_ammo_box",
+  "loc": [
+   -260.0,
+   2745.0,
+   135.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 2.0,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К13_Ящики_10"
+ },
+ {
+  "old_label": "К13_Ящики_101",
+  "room": "13",
+  "model": "SM_steel_frame_shelves_01",
+  "loc": [
+   -260.0,
+   2745.0,
+   207.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.8,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К13_Ящики_10"
+ },
+ {
+  "old_label": "К13_Ящики_200",
+  "room": "13",
+  "model": "SM_worn_metal_rack",
+  "loc": [
+   -165.0,
+   2745.0,
+   135.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.9,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К13_Ящики_20"
+ },
+ {
+  "old_label": "К13_Ящики_201",
+  "room": "13",
+  "model": "SM_ammo_box",
+  "loc": [
+   -165.0,
+   2745.0,
+   207.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 2.0,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К13_Ящики_20"
+ },
+ {
+  "old_label": "К14_Штабель_1_000",
+  "room": "14",
+  "model": "SM_wooden_military_crate",
+  "loc": [
+   -500.0,
+   1350.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.75,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К14_Штабель_1_00"
+ },
+ {
+  "old_label": "К14_Штабель_1_001",
+  "room": "14",
+  "model": "SM_old_military_crate",
+  "loc": [
+   -500.0,
+   1350.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.5,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К14_Штабель_1_00"
+ },
+ {
+  "old_label": "К14_Штабель_1_002",
+  "room": "14",
+  "model": "SM_wooden_crate_02",
+  "loc": [
+   -500.0,
+   1350.0,
+   134.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.8,
+  "kind": "replace",
+  "level": 2,
+  "stack_group": "К14_Штабель_1_00"
+ },
+ {
+  "old_label": "К14_Штабель_1_010",
+  "room": "14",
+  "model": "SM_wooden_military_crate",
+  "loc": [
+   -500.0,
+   1425.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.75,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К14_Штабель_1_01"
+ },
+ {
+  "old_label": "К14_Штабель_1_011",
+  "room": "14",
+  "model": "SM_old_military_crate",
+  "loc": [
+   -500.0,
+   1425.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.5,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К14_Штабель_1_01"
+ },
+ {
+  "old_label": "К14_Штабель_1_012",
+  "room": "14",
+  "model": "SM_wooden_crate_02",
+  "loc": [
+   -500.0,
+   1425.0,
+   134.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.8,
+  "kind": "replace",
+  "level": 2,
+  "stack_group": "К14_Штабель_1_01"
+ },
+ {
+  "old_label": "К14_Штабель_1_100",
+  "room": "14",
+  "model": "SM_wooden_military_crate",
+  "loc": [
+   -405.0,
+   1350.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.75,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К14_Штабель_1_10"
+ },
+ {
+  "old_label": "К14_Штабель_1_101",
+  "room": "14",
+  "model": "SM_old_military_crate",
+  "loc": [
+   -405.0,
+   1350.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.5,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К14_Штабель_1_10"
+ },
+ {
+  "old_label": "К14_Штабель_1_102",
+  "room": "14",
+  "model": "SM_wooden_crate_02",
+  "loc": [
+   -405.0,
+   1350.0,
+   134.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.8,
+  "kind": "replace",
+  "level": 2,
+  "stack_group": "К14_Штабель_1_10"
+ },
+ {
+  "old_label": "К14_Штабель_1_110",
+  "room": "14",
+  "model": "SM_wooden_military_crate",
+  "loc": [
+   -405.0,
+   1425.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.75,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К14_Штабель_1_11"
+ },
+ {
+  "old_label": "К14_Штабель_1_111",
+  "room": "14",
+  "model": "SM_old_military_crate",
+  "loc": [
+   -405.0,
+   1425.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.5,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К14_Штабель_1_11"
+ },
+ {
+  "old_label": "К14_Штабель_1_112",
+  "room": "14",
+  "model": "SM_wooden_crate_02",
+  "loc": [
+   -405.0,
+   1425.0,
+   134.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.8,
+  "kind": "replace",
+  "level": 2,
+  "stack_group": "К14_Штабель_1_11"
+ },
+ {
+  "old_label": "К14_Штабель_2_000",
+  "room": "14",
+  "model": "SM_wooden_military_crate",
+  "loc": [
+   -500.0,
+   1900.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.75,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К14_Штабель_2_00"
+ },
+ {
+  "old_label": "К14_Штабель_2_001",
+  "room": "14",
+  "model": "SM_old_military_crate",
+  "loc": [
+   -500.0,
+   1900.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.5,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К14_Штабель_2_00"
+ },
+ {
+  "old_label": "К14_Штабель_2_100",
+  "room": "14",
+  "model": "SM_wooden_crate_02",
+  "loc": [
+   -405.0,
+   1900.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.8,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К14_Штабель_2_10"
+ },
+ {
+  "old_label": "К14_Штабель_2_101",
+  "room": "14",
+  "model": "SM_wooden_military_crate",
+  "loc": [
+   -405.0,
+   1900.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.75,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К14_Штабель_2_10"
+ },
+ {
+  "old_label": "К14_Штабель_3_000",
+  "room": "14",
+  "model": "SM_old_military_crate",
+  "loc": [
+   250.0,
+   1350.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.5,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К14_Штабель_3_00"
+ },
+ {
+  "old_label": "К14_Штабель_3_001",
+  "room": "14",
+  "model": "SM_wooden_crate_02",
+  "loc": [
+   250.0,
+   1350.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.8,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К14_Штабель_3_00"
+ },
+ {
+  "old_label": "К14_Штабель_3_010",
+  "room": "14",
+  "model": "SM_wooden_military_crate",
+  "loc": [
+   250.0,
+   1425.0,
+   -10.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.75,
+  "kind": "replace",
+  "level": 0,
+  "stack_group": "К14_Штабель_3_01"
+ },
+ {
+  "old_label": "К14_Штабель_3_011",
+  "room": "14",
+  "model": "SM_old_military_crate",
+  "loc": [
+   250.0,
+   1425.0,
+   62.0
+  ],
+  "rot": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "u": 0.5,
+  "kind": "replace",
+  "level": 1,
+  "stack_group": "К14_Штабель_3_01"
+ }
+]
