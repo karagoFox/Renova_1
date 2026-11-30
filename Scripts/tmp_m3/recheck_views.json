@@ -1,0 +1,26 @@
+[
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureViewport",
+    "args": {
+      "captureTransform": {
+        "location": {"x": 2868.5, "y": 3304.25, "z": 880.0},
+        "rotation": {"pitch": -20.0, "yaw": 44.0, "roll": 0.0}
+      },
+      "annotations": [],
+      "bShowUI": false
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureViewport",
+    "args": {
+      "captureTransform": {
+        "location": {"x": 4648.5, "y": 4506.75, "z": 900.0},
+        "rotation": {"pitch": -8.0, "yaw": -28.0, "roll": 0.0}
+      },
+      "annotations": [],
+      "bShowUI": false
+    }
+  }
+]

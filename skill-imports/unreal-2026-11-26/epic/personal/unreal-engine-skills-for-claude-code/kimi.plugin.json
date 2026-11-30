@@ -1,0 +1,25 @@
+{
+  "$schema": "https://catalog.msh.team/misc/kimi.plugin.schema.json",
+  "name": "unreal-engine-skills-for-claude-code",
+  "version": "3.1.2",
+  "description": "Control Unreal Editor directly from Claude Code via MCP. Hundreds of tools exposed via Unreal's ToolsetRegistry across 30+ toolsets: actors, blueprints, materials, Niagara, Control Rigs, Sequencer, State Trees, widgets, Gameplay Ability System, automation testing, and more.",
+  "keywords": [],
+  "author": "Thomas Mansencal",
+  "license": "MIT",
+  "interface": {
+    "displayName": "Unreal Engine Skills For Claude Code",
+    "shortDescription": "Control Unreal Editor directly from Claude Code via MCP. Hundreds of tools exposed via Unreal's ToolsetRegistry across 3",
+    "longDescription": "Control Unreal Editor directly from Claude Code via MCP. Hundreds of tools exposed via Unreal's ToolsetRegistry across 30+ toolsets: actors, blueprints, materials, Niagara, Control Rigs, Sequencer, State Trees, widgets, Gameplay Ability System, automation testing, and more.",
+    "developerName": "Thomas Mansencal",
+    "category": "PRODUCTIVITY"
+  },
+  "skills": "./skills/",
+  "hooks": [
+    {
+      "event": "SessionStart",
+      "command": "bash ${CLAUDE_PLUGIN_ROOT}/hooks/unreal-context.sh",
+      "matcher": "startup|resume|clear",
+      "timeout": 5
+    }
+  ]
+}

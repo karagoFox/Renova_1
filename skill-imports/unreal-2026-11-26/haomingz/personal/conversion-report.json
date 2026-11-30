@@ -1,0 +1,55 @@
+{
+  "source": "https://github.com/haomingz/kimi-skills",
+  "market": "personal",
+  "total": 1,
+  "converted_and_usable": 0,
+  "converted_but_unusable": 0,
+  "converted_with_validate_errors": 0,
+  "failed": 1,
+  "notes": [
+    "the repo has no recognizable plugin manifest, but the root has SKILL.md/skills/; wrapping the whole repo as a skill-only plugin"
+  ],
+  "lang": "en-US",
+  "registration_plan": {
+    "registerable": [],
+    "hold_rights_review": [],
+    "hold_hooks_or_setup": [],
+    "hold_deps_unavailable": [],
+    "hold_validate_errors": [],
+    "failed": [
+      {
+        "name": "github-com-haomingz-kimi-skills",
+        "error": "source directory failed the source guard check: a single file exceeds 50MB; refusing to package: \\\\?\\C:\\Users\\5B3B~1\\AppData\\Local\\Temp\\codex-plugin-convert-rtlm8hlx\\github.com--haomingz--kimi-skills\\skills\\xlsx\\scripts\\Xlsx"
+      }
+    ]
+  },
+  "results": [
+    {
+      "source_dir": "C:\\Users\\5B3B~1\\AppData\\Local\\Temp\\codex-plugin-convert-rtlm8hlx\\github.com--haomingz--kimi-skills",
+      "origin": "skill-only-fallback",
+      "success": false,
+      "notes": [
+        "no plugin manifest; wrapping with the skill-only fallback",
+        "rights scan warning (README body hit, advisory only, not a rejection): all-rights-reserved @ README.md",
+        "name 'github.com--haomingz--kimi-skills' normalized to 'github-com-haomingz-kimi-skills'"
+      ],
+      "kimi_name": "github-com-haomingz-kimi-skills",
+      "output_dir": null,
+      "error": "source directory failed the source guard check: a single file exceeds 50MB; refusing to package: \\\\?\\C:\\Users\\5B3B~1\\AppData\\Local\\Temp\\codex-plugin-convert-rtlm8hlx\\github.com--haomingz--kimi-skills\\skills\\xlsx\\scripts\\Xlsx",
+      "dialect": "skill-only",
+      "rights": {
+        "severity": null,
+        "restricted": [],
+        "vendor": [],
+        "warnings": [
+          {
+            "category": "all-rights-reserved",
+            "file": "README.md",
+            "context": "readme-body",
+            "matched": "all rights reserved"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+[{"toolset":"editor_toolset.toolsets.asset.AssetTools","tool":"get_asset_class","args":{"asset_path":"/Game/Growth/Meshes/1_1"}},
+{"toolset":"editor_toolset.toolsets.asset.AssetTools","tool":"get_asset_class","args":{"asset_path":"/Game/Growth/Meshes/1_2"}},
+{"toolset":"editor_toolset.toolsets.asset.AssetTools","tool":"get_asset_class","args":{"asset_path":"/Game/Growth/Meshes/1_3"}},
+{"toolset":"editor_toolset.toolsets.asset.AssetTools","tool":"get_asset_class","args":{"asset_path":"/Game/Growth/Meshes/leaf_1"}}]

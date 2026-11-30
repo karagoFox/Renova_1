@@ -1,0 +1,1 @@
+[{"toolset": "editor_toolset.toolsets.scene.SceneTools", "tool": "find_actors", "args": {"name": "", "tag": "", "collision_channels": [], "bounds": {"min": {"x": 5059.0, "y": 177.75, "z": 450}, "max": {"x": 6066.5, "y": 2277.25, "z": 700}, "isValid": true}}}]

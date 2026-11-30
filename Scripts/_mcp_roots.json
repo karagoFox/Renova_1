@@ -1,0 +1,1 @@
+[{"toolset": "editor_toolset.toolsets.programmatic.ProgrammaticToolset", "tool": "execute_tool_script", "args": {"script": "\ndef run():\n    import json\n    A = 'editor_toolset.toolsets.asset.AssetTools'\n    r = execute_tool(A + '.list_folders', json.dumps({'root_path': '/Game', 'recursive': False}))\n    return {'roots': r['returnValue']}\n"}}]

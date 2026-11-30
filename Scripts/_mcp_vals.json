@@ -1,0 +1,8 @@
+[
+{"toolset":"editor_toolset.toolsets.object.ObjectTools","tool":"set_properties","args":{"instance":{"refPath":"/Game/Growth/Materials/M_Growth_Biomass_Pulse.M_Growth_Biomass_Pulse:MaterialExpressionConstant_6"},"values":"{\"R\":1.2}"}},
+{"toolset":"editor_toolset.toolsets.object.ObjectTools","tool":"set_properties","args":{"instance":{"refPath":"/Game/Growth/Materials/M_Growth_Biomass_Pulse.M_Growth_Biomass_Pulse:MaterialExpressionConstant_7"},"values":"{\"R\":0.0}"}},
+{"toolset":"editor_toolset.toolsets.object.ObjectTools","tool":"set_properties","args":{"instance":{"refPath":"/Game/Growth/Materials/M_Growth_Biomass_Pulse.M_Growth_Biomass_Pulse:MaterialExpressionConstant_8"},"values":"{\"R\":6.0}"}},
+{"toolset":"editor_toolset.toolsets.object.ObjectTools","tool":"set_properties","args":{"instance":{"refPath":"/Game/Growth/Materials/M_Growth_Biomass_Pulse.M_Growth_Biomass_Pulse:MaterialExpressionConstant_9"},"values":"{\"R\":0.5}"}},
+{"toolset":"editor_toolset.toolsets.object.ObjectTools","tool":"set_properties","args":{"instance":{"refPath":"/Game/Growth/Materials/M_Growth_Biomass_Pulse.M_Growth_Biomass_Pulse:MaterialExpressionConstant_10"},"values":"{\"R\":0.5}"}},
+{"toolset":"editor_toolset.toolsets.object.ObjectTools","tool":"set_properties","args":{"instance":{"refPath":"/Game/Growth/Materials/M_Growth_Biomass_Pulse.M_Growth_Biomass_Pulse:MaterialExpressionScalarParameter_8"},"values":"{\"ParameterName\":\"PulseAmp\",\"DefaultValue\":4.0}"}}
+]

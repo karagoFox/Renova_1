@@ -1,0 +1,28 @@
+{
+  "market": "personal",
+  "share_dir": "E:\\Kimi-projects\\daimon-share",
+  "registry_dir": "E:\\Kimi-projects\\daimon-share\\daimon\\plugin-market\\personal",
+  "generated_at": "2026-11-26T23:34:42+0300",
+  "targets": 1,
+  "registered": [
+    {
+      "name": "github-com-kevinpbuckley-unreal-engine-skills",
+      "link": "kimi-work://plugin?id=github-com-kevinpbuckley-unreal-engine-skills",
+      "verified": true
+    }
+  ],
+  "failed": [],
+  "held": {
+    "hold_rights_review": [],
+    "hold_hooks_or_setup": [],
+    "hold_deps_unavailable": [],
+    "hold_validate_errors": [],
+    "failed": []
+  },
+  "reconciliation": {
+    "registry_entries": 1,
+    "registered_this_run": 1,
+    "pre_existing": 0,
+    "missing_entries": []
+  }
+}

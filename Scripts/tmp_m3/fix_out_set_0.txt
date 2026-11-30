@@ -1,0 +1,80 @@
+== [0] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [1] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [2] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [3] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [4] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [5] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [6] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [7] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [8] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [9] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [10] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [11] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [12] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [13] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [14] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [15] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [16] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [17] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [18] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [19] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [20] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [21] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [22] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [23] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [24] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [25] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [26] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [27] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [28] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [29] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [30] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [31] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [32] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [33] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [34] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [35] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [36] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [37] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [38] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}
+== [39] editor_toolset.toolsets.actor.ActorTools.set_actor_transform ok
+{"returnValue":true}

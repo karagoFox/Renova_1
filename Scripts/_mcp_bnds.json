@@ -1,0 +1,4 @@
+[{"toolset":"editor_toolset.toolsets.static_mesh.StaticMeshTools","tool":"get_bounds","args":{"mesh":{"refPath":"/Game/Growth/Meshes/1_1.1_1"}}},
+{"toolset":"editor_toolset.toolsets.static_mesh.StaticMeshTools","tool":"get_bounds","args":{"mesh":{"refPath":"/Game/Growth/Meshes/1_2.1_2"}}},
+{"toolset":"editor_toolset.toolsets.static_mesh.StaticMeshTools","tool":"get_bounds","args":{"mesh":{"refPath":"/Game/Growth/Meshes/1_3.1_3"}}},
+{"toolset":"editor_toolset.toolsets.static_mesh.StaticMeshTools","tool":"get_bounds","args":{"mesh":{"refPath":"/Game/Growth/Meshes/leaf_1.leaf_1"}}}]

@@ -1,0 +1,1 @@
+[{"toolset": "editor_toolset.toolsets.static_mesh.StaticMeshTools", "tool": "set_material", "args": {"mesh": {"refPath": "/Game/MY_Content/Floor_-3/Models/SM_compressor.SM_compressor"}, "slot_name": "defaultMat", "material": {"refPath": "/Game/MY_Content/Floor_-4/Materials/M_World_MetalDark.M_World_MetalDark"}}}]

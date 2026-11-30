@@ -1,0 +1,22 @@
+# Playwright MCP scratch output (snapshots, console logs)
+.playwright-mcp/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vs/
+.idea/
+.vscode/
+*.swp
+*~
+
+# Node (in case any tooling is added later)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Personal VS Code multi-root workspace (machine-specific paths)
+*.code-workspace

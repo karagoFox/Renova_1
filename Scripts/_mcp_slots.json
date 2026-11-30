@@ -1,0 +1,1 @@
+[{"toolset": "editor_toolset.toolsets.static_mesh.StaticMeshTools", "tool": "get_material_slots", "args": {"mesh": {"refPath": "/Game/Growth/Meshes/Growth_vein_S.Growth_vein_S"}}}]

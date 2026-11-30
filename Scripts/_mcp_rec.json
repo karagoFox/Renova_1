@@ -1,0 +1,2 @@
+[{"toolset":"editor_toolset.toolsets.material.MaterialTools","tool":"recompile","args":{"material_or_function":{"refPath":"/Game/Growth/Materials/M_Growth_Biomass_Pulse.M_Growth_Biomass_Pulse"}}},
+{"toolset":"editor_toolset.toolsets.asset.AssetTools","tool":"save_assets","args":{"asset_paths":["/Game/Growth/Materials/M_Growth_Biomass_Pulse"]}}]

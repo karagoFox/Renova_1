@@ -1,0 +1,17 @@
+{
+  "$schema": "https://catalog.msh.team/misc/kimi.plugin.schema.json",
+  "name": "github-com-kevinpbuckley-unreal-engine-skills",
+  "version": "0.1.0+local.20261126-233605",
+  "description": "Github Com Kevinpbuckley Unreal Engine Skills plugin",
+  "keywords": [],
+  "author": "Local developer",
+  "license": "UNKNOWN",
+  "interface": {
+    "displayName": "Github Com Kevinpbuckley Unreal Engine Skills",
+    "shortDescription": "Github Com Kevinpbuckley Unreal Engine Skills plugin",
+    "longDescription": "Github Com Kevinpbuckley Unreal Engine Skills plugin",
+    "developerName": "Local developer",
+    "category": "PRODUCTIVITY"
+  },
+  "skills": "./skills/"
+}

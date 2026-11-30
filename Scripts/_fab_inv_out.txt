@@ -1,0 +1,2 @@
+== [0] ProgrammaticToolset.execute_tool_script ok
+{"returnValue":"{\"lines\": [\"tanks_with_pipes_industrial_equipment | Material12=Material12.Material12\", \"copper_pipe_section | CAOS1=CAOS1.CAOS1, Material_003=Material_003.Material_003, Material_002=Material_002.Material_002, Material_005=Material_005.Material_005\"]}"}

@@ -1,0 +1,3278 @@
+[
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1347",
+  "folder": "Details_M3/Corr_1015",
+  "label": "\u041d_\u0412\u043e\u0434\u0430_05",
+  "loc": [
+   3447,
+   4711.5,
+   590
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   3.77,
+   7.345,
+   0.08
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1314",
+  "folder": "Details_M3/Room_02",
+  "label": "\u041d_\u0412\u043e\u0434\u0430_02",
+  "loc": [
+   3291,
+   1321.75,
+   590
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   3.9,
+   15.6,
+   0.08
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1313",
+  "folder": "Details_M3/Room_02T",
+  "label": "\u041d_\u0412\u043e\u0434\u0430_01",
+  "loc": [
+   3128.5,
+   151.75,
+   604.1170272827148
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   19.5,
+   2.6,
+   0.08
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1348",
+  "folder": "Details_M3/Room_05",
+  "label": "\u041d_\u0412\u043e\u0434\u0430_06",
+  "loc": [
+   5562.75,
+   1224.25,
+   620
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   6.825,
+   17.55,
+   0.08
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1349",
+  "folder": "Details_M3/Room_05",
+  "label": "\u041d_\u0420\u0435\u0437\u0435\u0440\u0432\u0443\u0430\u0440_\u0431\u043e\u0440\u0442_01",
+  "loc": [
+   5562.75,
+   346.75,
+   565
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   6.825,
+   0.2,
+   1.3
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1350",
+  "folder": "Details_M3/Room_05",
+  "label": "\u041d_\u0420\u0435\u0437\u0435\u0440\u0432\u0443\u0430\u0440_\u0431\u043e\u0440\u0442_02",
+  "loc": [
+   5562.75,
+   2101.75,
+   565
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   6.825,
+   0.2,
+   1.3
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1351",
+  "folder": "Details_M3/Room_05",
+  "label": "\u041d_\u0420\u0435\u0437\u0435\u0440\u0432\u0443\u0430\u0440_\u0431\u043e\u0440\u0442_03",
+  "loc": [
+   5221.5,
+   1224.25,
+   565
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.2,
+   17.55,
+   1.3
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1352",
+  "folder": "Details_M3/Room_05",
+  "label": "\u041d_\u0420\u0435\u0437\u0435\u0440\u0432\u0443\u0430\u0440_\u0431\u043e\u0440\u0442_04",
+  "loc": [
+   5904,
+   1224.25,
+   565
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.2,
+   17.55,
+   1.3
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1353",
+  "folder": "Details_M3/Room_05",
+  "label": "\u041d_\u0420\u0435\u0437\u0435\u0440\u0432\u0443\u0430\u0440_\u043a\u043e\u043b\u043e\u043d\u043d\u0430_01",
+  "loc": [
+   5289.75,
+   1224.25,
+   700
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.8,
+   0.8,
+   2.4
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1354",
+  "folder": "Details_M3/Room_05",
+  "label": "\u041d_\u0420\u0435\u0437\u0435\u0440\u0432\u0443\u0430\u0440_\u043a\u043e\u043b\u043e\u043d\u043d\u0430_02",
+  "loc": [
+   5398.95,
+   1224.25,
+   700
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.8,
+   0.8,
+   2.4
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1355",
+  "folder": "Details_M3/Room_05",
+  "label": "\u041d_\u0420\u0435\u0437\u0435\u0440\u0432\u0443\u0430\u0440_\u043a\u043e\u043b\u043e\u043d\u043d\u0430_03",
+  "loc": [
+   5508.15,
+   1224.25,
+   700
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.8,
+   0.8,
+   2.4
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1356",
+  "folder": "Details_M3/Room_05",
+  "label": "\u041d_\u0420\u0435\u0437\u0435\u0440\u0432\u0443\u0430\u0440_\u043a\u043e\u043b\u043e\u043d\u043d\u0430_04",
+  "loc": [
+   5617.35,
+   1224.25,
+   700
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.8,
+   0.8,
+   2.4
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1357",
+  "folder": "Details_M3/Room_05",
+  "label": "\u041d_\u0420\u0435\u0437\u0435\u0440\u0432\u0443\u0430\u0440_\u043a\u043e\u043b\u043e\u043d\u043d\u0430_05",
+  "loc": [
+   5726.55,
+   1224.25,
+   700
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.8,
+   0.8,
+   2.4
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1358",
+  "folder": "Details_M3/Room_05",
+  "label": "\u041d_\u0420\u0435\u0437\u0435\u0440\u0432\u0443\u0430\u0440_\u043a\u043e\u043b\u043e\u043d\u043d\u0430_06",
+  "loc": [
+   5835.75,
+   1224.25,
+   700
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.8,
+   0.8,
+   2.4
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1450",
+  "folder": "Details_M3/Room_06",
+  "label": "\u041d_\u0426\u0438\u0441\u0442\u0435\u0440\u043d\u0430_\u0440\u0435\u0430\u0433\u0435\u043d\u0442\u043e\u0432_01",
+  "loc": [
+   1939,
+   2661.7999999999997,
+   670
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   2.2,
+   2.2,
+   11.193
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1451",
+  "folder": "Details_M3/Room_06",
+  "label": "\u041d_\u0421\u0435\u0434\u043b\u043e_01",
+  "loc": [
+   1539.25,
+   2686.7999999999997,
+   625
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.6,
+   1.2,
+   0.5
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1452",
+  "folder": "Details_M3/Room_06",
+  "label": "\u041d_\u0421\u0435\u0434\u043b\u043e_02",
+  "loc": [
+   2338.75,
+   2686.7999999999997,
+   625
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.6,
+   1.2,
+   0.5
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1341",
+  "folder": "Details_M3/Room_07",
+  "label": "\u041d_\u0412\u043e\u0434\u0430_03",
+  "loc": [
+   3323.5,
+   2686.75,
+   590
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   4.55,
+   9.1,
+   0.08
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1342",
+  "folder": "Details_M3/Room_10",
+  "label": "\u041d_\u0412\u043e\u0434\u0430_04",
+  "loc": [
+   3330,
+   3752.75,
+   590
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   6.5,
+   6.5,
+   0.08
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1808",
+  "folder": "Details_M3/Room_14",
+  "label": "\u041d_\u0421\u0442\u0435\u043b\u043b\u0430\u0436_01",
+  "loc": [
+   936.4399999999999,
+   5519.125,
+   675
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.6,
+   1.8,
+   1.5
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1809",
+  "folder": "Details_M3/Room_14",
+  "label": "\u041d_\u0421\u0442\u0435\u043b\u043b\u0430\u0436_02",
+  "loc": [
+   1230.3700000000001,
+   5519.125,
+   675
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.6,
+   1.8,
+   1.5
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1810",
+  "folder": "Details_M3/Room_14",
+  "label": "\u041d_\u0421\u0442\u0435\u043b\u043b\u0430\u0436_03",
+  "loc": [
+   1524.3000000000002,
+   5519.125,
+   675
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.6,
+   1.8,
+   1.5
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1811",
+  "folder": "Details_M3/Room_14",
+  "label": "\u041d_\u0421\u0442\u0435\u043b\u043b\u0430\u0436_04",
+  "loc": [
+   1818.23,
+   5519.125,
+   675
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.6,
+   1.8,
+   1.5
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1812",
+  "folder": "Details_M3/Room_14",
+  "label": "\u041d_\u0421\u0442\u0435\u043b\u043b\u0430\u0436_05",
+  "loc": [
+   936.4399999999999,
+   5853.55,
+   675
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.6,
+   1.8,
+   1.5
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1813",
+  "folder": "Details_M3/Room_14",
+  "label": "\u041d_\u0421\u0442\u0435\u043b\u043b\u0430\u0436_06",
+  "loc": [
+   1230.3700000000001,
+   5853.55,
+   675
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.6,
+   1.8,
+   1.5
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1814",
+  "folder": "Details_M3/Room_14",
+  "label": "\u041d_\u0421\u0442\u0435\u043b\u043b\u0430\u0436_07",
+  "loc": [
+   1524.3000000000002,
+   5853.55,
+   675
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.6,
+   1.8,
+   1.5
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1815",
+  "folder": "Details_M3/Room_14",
+  "label": "\u041d_\u0421\u0442\u0435\u043b\u043b\u0430\u0436_08",
+  "loc": [
+   1818.23,
+   5853.55,
+   675
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.6,
+   1.8,
+   1.5
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1816",
+  "folder": "Details_M3/Room_14",
+  "label": "\u041d_\u042f\u0449\u0438\u043a_01",
+  "loc": [
+   2322.1100000000006,
+   5566.900000000001,
+   625
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.6,
+   0.5,
+   0.5
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1817",
+  "folder": "Details_M3/Room_14",
+  "label": "\u041d_\u042f\u0449\u0438\u043a_02",
+  "loc": [
+   2322.1100000000006,
+   5758,
+   625
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.6,
+   0.5,
+   0.5
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1818",
+  "folder": "Details_M3/Room_14",
+  "label": "\u041d_\u042f\u0449\u0438\u043a_03",
+  "loc": [
+   2469.075,
+   5566.900000000001,
+   625
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.6,
+   0.5,
+   0.5
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1819",
+  "folder": "Details_M3/Room_14",
+  "label": "\u041d_\u042f\u0449\u0438\u043a_04",
+  "loc": [
+   2469.075,
+   5758,
+   625
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.6,
+   0.5,
+   0.5
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1820",
+  "folder": "Details_M3/Room_14",
+  "label": "\u041d_\u042f\u0449\u0438\u043a_05",
+  "loc": [
+   2616.0400000000004,
+   5566.900000000001,
+   625
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.6,
+   0.5,
+   0.5
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1821",
+  "folder": "Details_M3/Room_14",
+  "label": "\u041d_\u042f\u0449\u0438\u043a_06",
+  "loc": [
+   2616.0400000000004,
+   5758,
+   625
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.6,
+   0.5,
+   0.5
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1360",
+  "folder": "Details_M3/Room_16",
+  "label": "\u041d_\u0412\u043e\u0434\u0430_08",
+  "loc": [
+   5858.5,
+   5676.75,
+   630
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   13.75,
+   17.5,
+   0.08
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2289",
+  "folder": "System_M3/Room_02",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_79",
+  "loc": [
+   3421,
+   1318.5,
+   770
+  ],
+  "rot": [
+   90,
+   -90,
+   0
+  ],
+  "scale": [
+   1.6,
+   1.6,
+   15.535
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2290",
+  "folder": "System_M3/Room_02",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_80",
+  "loc": [
+   3421,
+   1318.5,
+   870
+  ],
+  "rot": [
+   90,
+   -90,
+   0
+  ],
+  "scale": [
+   0.8,
+   0.8,
+   15.535
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1361",
+  "folder": "System_M3/Room_03",
+  "label": "\u041d_\u041d\u0430\u0441\u043e\u0441_\u0444\u0443\u043d\u0434\u0430\u043c\u0435\u043d\u0442_01",
+  "loc": [
+   1939,
+   1199.55,
+   614
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   1.68,
+   1.2599999999999998,
+   0.2
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1362",
+  "folder": "System_M3/Room_03",
+  "label": "\u041d_\u041d\u0430\u0441\u043e\u0441_\u043a\u043e\u0440\u043f\u0443\u0441_01",
+  "loc": [
+   1939,
+   1199.55,
+   663
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   1.12,
+   0.84,
+   0.98
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1363",
+  "folder": "System_M3/Room_03",
+  "label": "\u041d_\u041d\u0430\u0441\u043e\u0441_\u0446\u0438\u043b\u0438\u043d\u0434\u0440_01",
+  "loc": [
+   1939,
+   1199.55,
+   761
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.77,
+   0.77,
+   1.9599999999999997
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1364",
+  "folder": "System_M3/Room_03",
+  "label": "\u041d_\u041d\u0430\u0441\u043e\u0441_\u043f\u043e\u0434\u0430\u0447\u0430_01",
+  "loc": [
+   1715,
+   1199.55,
+   663
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   0.5599999999999999,
+   0.5599999999999999,
+   4.4799999999999995
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1365",
+  "folder": "System_M3/Room_03",
+  "label": "\u041d_\u041d\u0430\u0441\u043e\u0441_\u043e\u0442\u0432\u043e\u0434_01",
+  "loc": [
+   2163,
+   1199.55,
+   663
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   0.5599999999999999,
+   0.5599999999999999,
+   4.4799999999999995
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1367",
+  "folder": "System_M3/Room_03",
+  "label": "\u041d_\u041d\u0430\u0441\u043e\u0441_\u0444\u0443\u043d\u0434\u0430\u043c\u0435\u043d\u0442_02",
+  "loc": [
+   1487.1200000000001,
+   1725.7899999999997,
+   610
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   1.2,
+   0.9,
+   0.2
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1368",
+  "folder": "System_M3/Room_03",
+  "label": "\u041d_\u041d\u0430\u0441\u043e\u0441_\u043a\u043e\u0440\u043f\u0443\u0441_02",
+  "loc": [
+   1487.1200000000001,
+   1725.7899999999997,
+   645
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.8,
+   0.6,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1369",
+  "folder": "System_M3/Room_03",
+  "label": "\u041d_\u041d\u0430\u0441\u043e\u0441_\u0446\u0438\u043b\u0438\u043d\u0434\u0440_02",
+  "loc": [
+   1487.1200000000001,
+   1725.7899999999997,
+   715
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.55,
+   0.55,
+   1.4
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1370",
+  "folder": "System_M3/Room_03",
+  "label": "\u041d_\u041d\u0430\u0441\u043e\u0441_\u043f\u043e\u0434\u0430\u0447\u0430_02",
+  "loc": [
+   1327.1200000000001,
+   1725.7899999999997,
+   645
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   0.4,
+   0.4,
+   3.2
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1371",
+  "folder": "System_M3/Room_03",
+  "label": "\u041d_\u041d\u0430\u0441\u043e\u0441_\u043e\u0442\u0432\u043e\u0434_02",
+  "loc": [
+   1647.1200000000001,
+   1725.7899999999997,
+   645
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   0.4,
+   0.4,
+   3.2
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1373",
+  "folder": "System_M3/Room_03",
+  "label": "\u041d_\u041d\u0430\u0441\u043e\u0441_\u0444\u0443\u043d\u0434\u0430\u043c\u0435\u043d\u0442_03",
+  "loc": [
+   2270.88,
+   1725.7899999999997,
+   610
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   1.2,
+   0.9,
+   0.2
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1374",
+  "folder": "System_M3/Room_03",
+  "label": "\u041d_\u041d\u0430\u0441\u043e\u0441_\u043a\u043e\u0440\u043f\u0443\u0441_03",
+  "loc": [
+   2270.88,
+   1725.7899999999997,
+   645
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.8,
+   0.6,
+   0.7
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1375",
+  "folder": "System_M3/Room_03",
+  "label": "\u041d_\u041d\u0430\u0441\u043e\u0441_\u0446\u0438\u043b\u0438\u043d\u0434\u0440_03",
+  "loc": [
+   2270.88,
+   1725.7899999999997,
+   715
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.55,
+   0.55,
+   1.4
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1376",
+  "folder": "System_M3/Room_03",
+  "label": "\u041d_\u041d\u0430\u0441\u043e\u0441_\u043f\u043e\u0434\u0430\u0447\u0430_03",
+  "loc": [
+   2110.88,
+   1725.7899999999997,
+   645
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   0.4,
+   0.4,
+   3.2
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1377",
+  "folder": "System_M3/Room_03",
+  "label": "\u041d_\u041d\u0430\u0441\u043e\u0441_\u043e\u0442\u0432\u043e\u0434_03",
+  "loc": [
+   2450.88,
+   1725.7899999999997,
+   645
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   0.4,
+   0.4,
+   3.2
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_937",
+  "folder": "System_M3/Room_03",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_04",
+  "loc": [
+   1003,
+   1364,
+   830
+  ],
+  "rot": [
+   90,
+   -90,
+   0
+  ],
+  "scale": [
+   1.6,
+   1.6,
+   14.625
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_938",
+  "folder": "System_M3/Room_03",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_05",
+  "loc": [
+   1003,
+   1364,
+   930
+  ],
+  "rot": [
+   90,
+   -90,
+   0
+  ],
+  "scale": [
+   0.8,
+   0.8,
+   14.625
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1438",
+  "folder": "System_M3/Room_03",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_06",
+  "loc": [
+   1789,
+   1480.25,
+   650
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.2,
+   1.2,
+   15.5
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1439",
+  "folder": "System_M3/Room_03",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_07",
+  "loc": [
+   1789,
+   1480.25,
+   710
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.2,
+   1.2,
+   15.5
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1440",
+  "folder": "System_M3/Room_03",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_08",
+  "loc": [
+   1789,
+   1480.25,
+   770
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.4,
+   1.4,
+   15.5
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1458",
+  "folder": "System_M3/Room_03",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_09",
+  "loc": [
+   1789,
+   1480.25,
+   830
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.6,
+   1.6,
+   15.5
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1459",
+  "folder": "System_M3/Room_03",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_10",
+  "loc": [
+   1789,
+   1480.25,
+   930
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   0.8,
+   0.8,
+   15.5
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1383",
+  "folder": "System_M3/Room_04",
+  "label": "\u041d_\u041d\u0430\u0441\u043e\u0441_\u0444\u0443\u043d\u0434\u0430\u043c\u0435\u043d\u0442_04",
+  "loc": [
+   4053.45,
+   992.2,
+   614
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   1.68,
+   1.2599999999999998,
+   0.2
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1384",
+  "folder": "System_M3/Room_04",
+  "label": "\u041d_\u041d\u0430\u0441\u043e\u0441_\u043a\u043e\u0440\u043f\u0443\u0441_04",
+  "loc": [
+   4053.45,
+   992.2,
+   663
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   1.12,
+   0.84,
+   0.98
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1385",
+  "folder": "System_M3/Room_04",
+  "label": "\u041d_\u041d\u0430\u0441\u043e\u0441_\u0446\u0438\u043b\u0438\u043d\u0434\u0440_04",
+  "loc": [
+   4053.45,
+   992.2,
+   761
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.77,
+   0.77,
+   1.9599999999999997
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1386",
+  "folder": "System_M3/Room_04",
+  "label": "\u041d_\u041d\u0430\u0441\u043e\u0441_\u043f\u043e\u0434\u0430\u0447\u0430_04",
+  "loc": [
+   3829.45,
+   992.2,
+   663
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   0.5599999999999999,
+   0.5599999999999999,
+   4.4799999999999995
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1387",
+  "folder": "System_M3/Room_04",
+  "label": "\u041d_\u041d\u0430\u0441\u043e\u0441_\u043e\u0442\u0432\u043e\u0434_04",
+  "loc": [
+   4277.45,
+   992.2,
+   663
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   0.5599999999999999,
+   0.5599999999999999,
+   4.4799999999999995
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1389",
+  "folder": "System_M3/Room_04",
+  "label": "\u041d_\u041d\u0430\u0441\u043e\u0441_\u0444\u0443\u043d\u0434\u0430\u043c\u0435\u043d\u0442_05",
+  "loc": [
+   4517.55,
+   992.2,
+   614
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   1.68,
+   1.2599999999999998,
+   0.2
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1390",
+  "folder": "System_M3/Room_04",
+  "label": "\u041d_\u041d\u0430\u0441\u043e\u0441_\u043a\u043e\u0440\u043f\u0443\u0441_05",
+  "loc": [
+   4517.55,
+   992.2,
+   663
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   1.12,
+   0.84,
+   0.98
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1391",
+  "folder": "System_M3/Room_04",
+  "label": "\u041d_\u041d\u0430\u0441\u043e\u0441_\u0446\u0438\u043b\u0438\u043d\u0434\u0440_05",
+  "loc": [
+   4517.55,
+   992.2,
+   761
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.77,
+   0.77,
+   1.9599999999999997
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1392",
+  "folder": "System_M3/Room_04",
+  "label": "\u041d_\u041d\u0430\u0441\u043e\u0441_\u043f\u043e\u0434\u0430\u0447\u0430_05",
+  "loc": [
+   4293.55,
+   992.2,
+   663
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   0.5599999999999999,
+   0.5599999999999999,
+   4.4799999999999995
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1393",
+  "folder": "System_M3/Room_04",
+  "label": "\u041d_\u041d\u0430\u0441\u043e\u0441_\u043e\u0442\u0432\u043e\u0434_05",
+  "loc": [
+   4741.55,
+   992.2,
+   663
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   0.5599999999999999,
+   0.5599999999999999,
+   4.4799999999999995
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1395",
+  "folder": "System_M3/Room_04",
+  "label": "\u041d_\u041c\u0430\u0448\u0438\u043d\u0430_\u043a\u043e\u0440\u043f\u0443\u0441_01",
+  "loc": [
+   4285.5,
+   1564.5900000000001,
+   660
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   1.5,
+   1.2,
+   1.2
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1396",
+  "folder": "System_M3/Room_04",
+  "label": "\u041d_\u041c\u0430\u0448\u0438\u043d\u0430_\u0431\u0430\u0440\u0430\u0431\u0430\u043d_01",
+  "loc": [
+   4285.5,
+   1564.5900000000001,
+   750
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   1.2,
+   1.2,
+   1.6
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1397",
+  "folder": "System_M3/Room_04",
+  "label": "\u041d_\u041c\u0430\u0448\u0438\u043d\u0430_\u043e\u0442\u0432\u043e\u0434_01",
+  "loc": [
+   4425.5,
+   1564.5900000000001,
+   660
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   0.4,
+   0.4,
+   2.4
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1503",
+  "folder": "System_M3/Room_04",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_11",
+  "loc": [
+   4285.5,
+   1906.75,
+   650
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.2,
+   1.2,
+   13.65
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1516",
+  "folder": "System_M3/Room_04",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_12",
+  "loc": [
+   4285.5,
+   1906.75,
+   710
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.2,
+   1.2,
+   13.65
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1517",
+  "folder": "System_M3/Room_04",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_13",
+  "loc": [
+   4285.5,
+   1906.75,
+   770
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.4,
+   1.4,
+   13.65
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1518",
+  "folder": "System_M3/Room_04",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_14",
+  "loc": [
+   4285.5,
+   1906.75,
+   830
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.6,
+   1.6,
+   13.65
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1519",
+  "folder": "System_M3/Room_04",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_15",
+  "loc": [
+   4285.5,
+   1906.75,
+   930
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   0.8,
+   0.8,
+   13.65
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1607",
+  "folder": "System_M3/Room_04",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_19",
+  "loc": [
+   4238,
+   789.25,
+   830
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.6,
+   1.6,
+   13.65
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1620",
+  "folder": "System_M3/Room_04",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_20",
+  "loc": [
+   4238,
+   789.25,
+   930
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   0.8,
+   0.8,
+   13.65
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2320",
+  "folder": "System_M3/Room_06",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_86",
+  "loc": [
+   1939,
+   2926.25,
+   650
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.2,
+   1.2,
+   11.75
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2321",
+  "folder": "System_M3/Room_06",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_87",
+  "loc": [
+   1939,
+   2926.25,
+   710
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.2,
+   1.2,
+   11.75
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2322",
+  "folder": "System_M3/Room_06",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_88",
+  "loc": [
+   1939,
+   2926.25,
+   770
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.4,
+   1.4,
+   11.75
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2323",
+  "folder": "System_M3/Room_06",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_89",
+  "loc": [
+   1939,
+   2926.25,
+   830
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.6,
+   1.6,
+   11.75
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2324",
+  "folder": "System_M3/Room_06",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_90",
+  "loc": [
+   1939,
+   2926.25,
+   930
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   0.8,
+   0.8,
+   11.75
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1462",
+  "folder": "System_M3/Room_08",
+  "label": "\u041d_\u0424\u0438\u043b\u044c\u0442\u0440_01",
+  "loc": [
+   4130.8,
+   2971.75,
+   690
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   1.1,
+   1.1,
+   3.6
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1469",
+  "folder": "System_M3/Room_08",
+  "label": "\u041d_\u0424\u0438\u043b\u044c\u0442\u0440_02",
+  "loc": [
+   4513,
+   2971.75,
+   690
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   1.1,
+   1.1,
+   3.6
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1473",
+  "folder": "System_M3/Room_08",
+  "label": "\u041d_\u0424\u0438\u043b\u044c\u0442\u0440_03",
+  "loc": [
+   4895.2,
+   2971.75,
+   690
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   1.1,
+   1.1,
+   3.6
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2201",
+  "folder": "System_M3/Room_08",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_51",
+  "loc": [
+   4513,
+   2368.25,
+   650
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.2,
+   1.2,
+   9.1
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2202",
+  "folder": "System_M3/Room_08",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_52",
+  "loc": [
+   4513,
+   2368.25,
+   710
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.2,
+   1.2,
+   9.1
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2203",
+  "folder": "System_M3/Room_08",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_53",
+  "loc": [
+   4513,
+   2368.25,
+   770
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.4,
+   1.4,
+   9.1
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2204",
+  "folder": "System_M3/Room_08",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_54",
+  "loc": [
+   4513,
+   2368.25,
+   830
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.6,
+   1.6,
+   9.1
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2205",
+  "folder": "System_M3/Room_08",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_55",
+  "loc": [
+   4513,
+   2368.25,
+   930
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   0.8,
+   0.8,
+   9.1
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1524",
+  "folder": "System_M3/Room_09",
+  "label": "\u041d_\u0424\u0438\u043b\u044c\u0442\u0440_04",
+  "loc": [
+   5351.525,
+   2686.75,
+   770
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   1.1,
+   1.1,
+   3.6
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1538",
+  "folder": "System_M3/Room_09",
+  "label": "\u041d_\u0424\u0438\u043b\u044c\u0442\u0440_05",
+  "loc": [
+   5744.341666666666,
+   2686.75,
+   770
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   1.1,
+   1.1,
+   3.6
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1540",
+  "folder": "System_M3/Room_09",
+  "label": "\u041d_\u0424\u0438\u043b\u044c\u0442\u0440_06",
+  "loc": [
+   6137.158333333334,
+   2686.75,
+   770
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   1.1,
+   1.1,
+   3.6
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1542",
+  "folder": "System_M3/Room_09",
+  "label": "\u041d_\u0424\u0438\u043b\u044c\u0442\u0440_07",
+  "loc": [
+   6529.975,
+   2686.75,
+   770
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   1.1,
+   1.1,
+   3.6
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2219",
+  "folder": "System_M3/Room_09",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_57",
+  "loc": [
+   6185.75,
+   2368.25,
+   630
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.2,
+   1.2,
+   9.25
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2220",
+  "folder": "System_M3/Room_09",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_58",
+  "loc": [
+   6185.75,
+   2368.25,
+   690
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.4,
+   1.4,
+   9.25
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2221",
+  "folder": "System_M3/Room_09",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_59",
+  "loc": [
+   6185.75,
+   2368.25,
+   750
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.6,
+   1.6,
+   9.25
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2222",
+  "folder": "System_M3/Room_09",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_60",
+  "loc": [
+   6185.75,
+   2368.25,
+   850
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   0.8,
+   0.8,
+   9.25
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1552",
+  "folder": "System_M3/Room_10",
+  "label": "\u041d_\u041f\u0435\u0440\u0438\u043b\u0430_\u0441\u0442\u043e\u0439\u043a\u0430_01",
+  "loc": [
+   3720,
+   3756,
+   595
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.08,
+   0.08,
+   1.1
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1553",
+  "folder": "System_M3/Room_10",
+  "label": "\u041d_\u041f\u0435\u0440\u0438\u043b\u0430_\u0441\u0442\u043e\u0439\u043a\u0430_02",
+  "loc": [
+   3667.7529186773286,
+   3950.994784353187,
+   595
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.08,
+   0.08,
+   1.1
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1554",
+  "folder": "System_M3/Room_10",
+  "label": "\u041d_\u041f\u0435\u0440\u0438\u043b\u0430_\u0441\u0442\u043e\u0439\u043a\u0430_03",
+  "loc": [
+   3525.0104311541245,
+   4093.7438848315132,
+   595
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.08,
+   0.08,
+   1.1
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1555",
+  "folder": "System_M3/Room_10",
+  "label": "\u041d_\u041f\u0435\u0440\u0438\u043b\u0430_\u0441\u0442\u043e\u0439\u043a\u0430_04",
+  "loc": [
+   3330.0180674500034,
+   4145.999999581496,
+   595
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.08,
+   0.08,
+   1.1
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1561",
+  "folder": "System_M3/Room_10",
+  "label": "\u041d_\u041f\u0435\u0440\u0438\u043b\u0430_\u0441\u0442\u043e\u0439\u043a\u0430_05",
+  "loc": [
+   3135.020862866243,
+   4093.7619517982685,
+   595
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.08,
+   0.08,
+   1.1
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1562",
+  "folder": "System_M3/Room_10",
+  "label": "\u041d_\u041f\u0435\u0440\u0438\u043b\u0430_\u0441\u0442\u043e\u0439\u043a\u0430_06",
+  "loc": [
+   2992.265149739158,
+   3951.0260775365355,
+   595
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.08,
+   0.08,
+   1.1
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1563",
+  "folder": "System_M3/Room_10",
+  "label": "\u041d_\u041f\u0435\u0440\u0438\u043b\u0430_\u0441\u0442\u043e\u0439\u043a\u0430_07",
+  "loc": [
+   2940.000001674014,
+   3756.0361348999677,
+   595
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.08,
+   0.08,
+   1.1
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1567",
+  "folder": "System_M3/Room_10",
+  "label": "\u041d_\u041f\u0435\u0440\u0438\u043b\u0430_\u0441\u0442\u043e\u0439\u043a\u0430_08",
+  "loc": [
+   2992.2290158056876,
+   3561.036510504132,
+   595
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.08,
+   0.08,
+   1.1
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1577",
+  "folder": "System_M3/Room_10",
+  "label": "\u041d_\u041f\u0435\u0440\u0438\u043b\u0430_\u0441\u0442\u043e\u0439\u043a\u0430_09",
+  "loc": [
+   3134.9582764996126,
+   3418.274185034667,
+   595
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.08,
+   0.08,
+   1.1
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1586",
+  "folder": "System_M3/Room_10",
+  "label": "\u041d_\u041f\u0435\u0440\u0438\u043b\u0430_\u0441\u0442\u043e\u0439\u043a\u0430_10",
+  "loc": [
+   3329.945797650146,
+   3366.0000037665322,
+   595
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.08,
+   0.08,
+   1.1
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1587",
+  "folder": "System_M3/Room_10",
+  "label": "\u041d_\u041f\u0435\u0440\u0438\u043b\u0430_\u0441\u0442\u043e\u0439\u043a\u0430_11",
+  "loc": [
+   3524.947841439555,
+   3418.2199841345578,
+   595
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.08,
+   0.08,
+   1.1
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1588",
+  "folder": "System_M3/Room_10",
+  "label": "\u041d_\u041f\u0435\u0440\u0438\u043b\u0430_\u0441\u0442\u043e\u0439\u043a\u0430_12",
+  "loc": [
+   3667.716778945006,
+   3560.942630954353,
+   595
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   0.08,
+   0.08,
+   1.1
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1589",
+  "folder": "System_M3/Room_10",
+  "label": "\u041d_\u041f\u0435\u0440\u0438\u043b\u0430_\u043f\u043e\u0440\u0443\u0447\u0435\u043d\u044c_01",
+  "loc": [
+   3706.711851608201,
+   3856.9365189508776,
+   645
+  ],
+  "rot": [
+   0,
+   -14.99955749511719,
+   0
+  ],
+  "scale": [
+   2.018793164256061,
+   0.06,
+   0.08
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1590",
+  "folder": "System_M3/Room_10",
+  "label": "\u041d_\u041f\u0435\u0440\u0438\u043b\u0430_\u043f\u043e\u0440\u0443\u0447\u0435\u043d\u044c_02",
+  "loc": [
+   3605.778032396982,
+   4031.7652567805626,
+   645
+  ],
+  "rot": [
+   0,
+   -44.99867248535157,
+   0
+  ],
+  "scale": [
+   2.018793164256061,
+   0.06,
+   0.08
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1592",
+  "folder": "System_M3/Room_10",
+  "label": "\u041d_\u041f\u0435\u0440\u0438\u043b\u0430_\u043f\u043e\u0440\u0443\u0447\u0435\u043d\u044c_03",
+  "loc": [
+   3430.9539706952423,
+   4132.707175138547,
+   645
+  ],
+  "rot": [
+   0,
+   -74.99778747558594,
+   0
+  ],
+  "scale": [
+   2.018793164256061,
+   0.06,
+   0.08
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1593",
+  "folder": "System_M3/Room_10",
+  "label": "\u041d_\u041f\u0435\u0440\u0438\u043b\u0430_\u043f\u043e\u0440\u0443\u0447\u0435\u043d\u044c_04",
+  "loc": [
+   3229.0809330101138,
+   4132.7165272693655,
+   645
+  ],
+  "rot": [
+   0,
+   -104.99690246582033,
+   0
+  ],
+  "scale": [
+   2.018793164256061,
+   0.06,
+   0.08
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1594",
+  "folder": "System_M3/Room_10",
+  "label": "\u041d_\u041f\u0435\u0440\u0438\u043b\u0430_\u043f\u043e\u0440\u0443\u0447\u0435\u043d\u044c_05",
+  "loc": [
+   3054.2475194276967,
+   4031.790807421534,
+   645
+  ],
+  "rot": [
+   0,
+   -134.99601745605466,
+   0
+  ],
+  "scale": [
+   2.018793164256061,
+   0.06,
+   0.08
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1595",
+  "folder": "System_M3/Room_10",
+  "label": "\u041d_\u041f\u0435\u0440\u0438\u043b\u0430_\u043f\u043e\u0440\u0443\u0447\u0435\u043d\u044c_06",
+  "loc": [
+   2953.297502139584,
+   3856.9714222229427,
+   645
+  ],
+  "rot": [
+   0,
+   -164.99513244628906,
+   0
+  ],
+  "scale": [
+   2.018793164256061,
+   0.06,
+   0.08
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1596",
+  "folder": "System_M3/Room_10",
+  "label": "\u041d_\u041f\u0435\u0440\u0438\u043b\u0430_\u043f\u043e\u0440\u0443\u0447\u0435\u043d\u044c_07",
+  "loc": [
+   2953.278797877967,
+   3655.098385187696,
+   645
+  ],
+  "rot": [
+   0,
+   165.00575256347653,
+   0
+  ],
+  "scale": [
+   2.018793164256061,
+   0.06,
+   0.08
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1597",
+  "folder": "System_M3/Room_10",
+  "label": "\u041d_\u041f\u0435\u0440\u0438\u043b\u0430_\u043f\u043e\u0440\u0443\u0447\u0435\u043d\u044c_08",
+  "loc": [
+   3054.196418145808,
+   3480.260296227768,
+   645
+  ],
+  "rot": [
+   0,
+   135.00663757324216,
+   0
+  ],
+  "scale": [
+   2.018793164256061,
+   0.06,
+   0.08
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1598",
+  "folder": "System_M3/Room_10",
+  "label": "\u041d_\u041f\u0435\u0440\u0438\u043b\u0430_\u043f\u043e\u0440\u0443\u0447\u0435\u043d\u044c_09",
+  "loc": [
+   3229.011126466059,
+   3379.302180226185,
+   645
+  ],
+  "rot": [
+   0,
+   105.00752258300784,
+   0
+  ],
+  "scale": [
+   2.018793164256061,
+   0.06,
+   0.08
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1599",
+  "folder": "System_M3/Room_10",
+  "label": "\u041d_\u041f\u0435\u0440\u0438\u043b\u0430_\u043f\u043e\u0440\u0443\u0447\u0435\u043d\u044c_10",
+  "loc": [
+   3430.8841624181705,
+   3379.274123833809,
+   645
+  ],
+  "rot": [
+   0,
+   75.00839233398436,
+   0
+  ],
+  "scale": [
+   2.018793164256061,
+   0.06,
+   0.08
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1600",
+  "folder": "System_M3/Room_10",
+  "label": "\u041d_\u041f\u0435\u0440\u0438\u043b\u0430_\u043f\u043e\u0440\u0443\u0447\u0435\u043d\u044c_11",
+  "loc": [
+   3605.7269263803755,
+   3480.183644305072,
+   645
+  ],
+  "rot": [
+   0,
+   45.00927734375003,
+   0
+  ],
+  "scale": [
+   2.018793164256061,
+   0.06,
+   0.08
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1604",
+  "folder": "System_M3/Room_10",
+  "label": "\u041d_\u041f\u0435\u0440\u0438\u043b\u0430_\u043f\u043e\u0440\u0443\u0447\u0435\u043d\u044c_12",
+  "loc": [
+   3706.693140878757,
+   3654.9936753718002,
+   645
+  ],
+  "rot": [
+   0,
+   15.010162353515634,
+   0
+  ],
+  "scale": [
+   2.018793164256061,
+   0.06,
+   0.08
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1606",
+  "folder": "System_M3/Room_10",
+  "label": "\u041d_\u0426\u0435\u043d\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f_\u043a\u043e\u043b\u043e\u043d\u043d\u0430_01",
+  "loc": [
+   3330,
+   3756,
+   765
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   1.5,
+   1.5,
+   4
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2169",
+  "folder": "System_M3/Room_11",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_43",
+  "loc": [
+   1048.5,
+   3733.25,
+   770
+  ],
+  "rot": [
+   90,
+   -90,
+   0
+  ],
+  "scale": [
+   1.4,
+   1.4,
+   9.1
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2170",
+  "folder": "System_M3/Room_11",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_44",
+  "loc": [
+   1048.5,
+   3733.25,
+   830
+  ],
+  "rot": [
+   90,
+   -90,
+   0
+  ],
+  "scale": [
+   1.6,
+   1.6,
+   9.1
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2171",
+  "folder": "System_M3/Room_11",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_45",
+  "loc": [
+   1048.5,
+   3733.25,
+   930
+  ],
+  "rot": [
+   90,
+   -90,
+   0
+  ],
+  "scale": [
+   0.8,
+   0.8,
+   9.1
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2188",
+  "folder": "System_M3/Room_11",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_50",
+  "loc": [
+   1848,
+   3278.25,
+   930
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   0.8,
+   0.8,
+   15.99
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1788",
+  "folder": "System_M3/Room_12",
+  "label": "\u041d_\u0422\u0435\u043f\u043b\u043e\u043e\u0431\u043c\u0435\u043d\u043d\u0438\u043a_01",
+  "loc": [
+   5220.525,
+   3951.65,
+   760
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   1.6,
+   1.6,
+   3.2
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1790",
+  "folder": "System_M3/Room_12",
+  "label": "\u041d_\u0422\u0435\u043f\u043b\u043e\u043e\u0431\u043c\u0435\u043d\u043d\u0438\u043a_02",
+  "loc": [
+   5562.75,
+   3951.65,
+   760
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   1.6,
+   1.6,
+   3.2
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1792",
+  "folder": "System_M3/Room_12",
+  "label": "\u041d_\u0422\u0435\u043f\u043b\u043e\u043e\u0431\u043c\u0435\u043d\u043d\u0438\u043a_03",
+  "loc": [
+   5904.975,
+   3951.65,
+   760
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   1.6,
+   1.6,
+   3.2
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1657",
+  "folder": "System_M3/Room_12",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_21",
+  "loc": [
+   6132.75,
+   4734.25,
+   650
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.2,
+   1.2,
+   9.75
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1658",
+  "folder": "System_M3/Room_12",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_22",
+  "loc": [
+   6132.75,
+   4734.25,
+   710
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.2,
+   1.2,
+   9.75
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1671",
+  "folder": "System_M3/Room_12",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_23",
+  "loc": [
+   6132.75,
+   4734.25,
+   770
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.4,
+   1.4,
+   9.75
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1672",
+  "folder": "System_M3/Room_12",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_24",
+  "loc": [
+   6132.75,
+   4734.25,
+   830
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.6,
+   1.6,
+   9.75
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1673",
+  "folder": "System_M3/Room_12",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_25",
+  "loc": [
+   6132.75,
+   4734.25,
+   930
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   0.8,
+   0.8,
+   9.75
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1725",
+  "folder": "System_M3/Room_12",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_29",
+  "loc": [
+   6612.5,
+   4097.25,
+   830
+  ],
+  "rot": [
+   90,
+   -90,
+   0
+  ],
+  "scale": [
+   1.6,
+   1.6,
+   12.74
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1726",
+  "folder": "System_M3/Room_12",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_30",
+  "loc": [
+   6612.5,
+   4097.25,
+   930
+  ],
+  "rot": [
+   90,
+   -90,
+   0
+  ],
+  "scale": [
+   0.8,
+   0.8,
+   12.74
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1801",
+  "folder": "System_M3/Room_13",
+  "label": "\u041d_\u041c\u0430\u0448\u0438\u043d\u0430_\u043a\u043e\u0440\u043f\u0443\u0441_02",
+  "loc": [
+   1541.85,
+   5024.7,
+   660
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   1.5,
+   1.2,
+   1.2
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1802",
+  "folder": "System_M3/Room_13",
+  "label": "\u041d_\u041c\u0430\u0448\u0438\u043d\u0430_\u0431\u0430\u0440\u0430\u0431\u0430\u043d_02",
+  "loc": [
+   1541.85,
+   5024.7,
+   750
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   1.2,
+   1.2,
+   1.6
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1803",
+  "folder": "System_M3/Room_13",
+  "label": "\u041d_\u041c\u0430\u0448\u0438\u043d\u0430_\u043e\u0442\u0432\u043e\u0434_02",
+  "loc": [
+   1681.85,
+   5024.7,
+   660
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   0.4,
+   0.4,
+   2.4
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1804",
+  "folder": "System_M3/Room_13",
+  "label": "\u041d_\u041c\u0430\u0448\u0438\u043d\u0430_\u043a\u043e\u0440\u043f\u0443\u0441_03",
+  "loc": [
+   2199.65,
+   5024.7,
+   660
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   1.5,
+   1.2,
+   1.2
+  ],
+  "mesh": "/Engine/BasicShapes/Cube.Cube"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1805",
+  "folder": "System_M3/Room_13",
+  "label": "\u041d_\u041c\u0430\u0448\u0438\u043d\u0430_\u0431\u0430\u0440\u0430\u0431\u0430\u043d_03",
+  "loc": [
+   2199.65,
+   5024.7,
+   750
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "scale": [
+   1.2,
+   1.2,
+   1.6
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1806",
+  "folder": "System_M3/Room_13",
+  "label": "\u041d_\u041c\u0430\u0448\u0438\u043d\u0430_\u043e\u0442\u0432\u043e\u0434_03",
+  "loc": [
+   2339.65,
+   5024.7,
+   660
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   0.4,
+   0.4,
+   2.4
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2303",
+  "folder": "System_M3/Room_13",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_81",
+  "loc": [
+   1870.75,
+   4665.25,
+   650
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.2,
+   1.2,
+   14.625
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2304",
+  "folder": "System_M3/Room_13",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_82",
+  "loc": [
+   1870.75,
+   4665.25,
+   710
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.2,
+   1.2,
+   14.625
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2305",
+  "folder": "System_M3/Room_13",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_83",
+  "loc": [
+   1870.75,
+   4665.25,
+   770
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.4,
+   1.4,
+   14.625
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2306",
+  "folder": "System_M3/Room_13",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_84",
+  "loc": [
+   1870.75,
+   4665.25,
+   830
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.6,
+   1.6,
+   14.625
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2307",
+  "folder": "System_M3/Room_13",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_85",
+  "loc": [
+   1870.75,
+   4665.25,
+   930
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   0.8,
+   0.8,
+   14.625
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2136",
+  "folder": "System_M3/Room_16",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_34",
+  "loc": [
+   6476,
+   5689.75,
+   750
+  ],
+  "rot": [
+   90,
+   -90,
+   0
+  ],
+  "scale": [
+   1.6,
+   1.6,
+   15.47
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2137",
+  "folder": "System_M3/Room_16",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_35",
+  "loc": [
+   6476,
+   5689.75,
+   850
+  ],
+  "rot": [
+   90,
+   -90,
+   0
+  ],
+  "scale": [
+   0.8,
+   0.8,
+   15.47
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2150",
+  "folder": "System_M3/Room_16",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_36",
+  "loc": [
+   5494.5,
+   6451.25,
+   620
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.2,
+   1.2,
+   19.63
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2151",
+  "folder": "System_M3/Room_16",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_37",
+  "loc": [
+   5494.5,
+   6451.25,
+   630
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.2,
+   1.2,
+   19.63
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2152",
+  "folder": "System_M3/Room_16",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_38",
+  "loc": [
+   5494.5,
+   6451.25,
+   690
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.4,
+   1.4,
+   19.63
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2153",
+  "folder": "System_M3/Room_16",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_39",
+  "loc": [
+   5494.5,
+   6451.25,
+   750
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   1.6,
+   1.6,
+   19.63
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ },
+ {
+  "ref": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2154",
+  "folder": "System_M3/Room_16",
+  "label": "\u041d_\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u043b\u044c_40",
+  "loc": [
+   5494.5,
+   6451.25,
+   850
+  ],
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "scale": [
+   0.8,
+   0.8,
+   19.63
+  ],
+  "mesh": "/Engine/BasicShapes/Cylinder.Cylinder"
+ }
+]

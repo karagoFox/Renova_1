@@ -1,0 +1,3694 @@
+{
+  "jobs": [
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2737"
+      },
+      "label": "АМ_Путь_M3_C09_Main_Труба_1",
+      "room": "Corr_09",
+      "family": "02a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe02a_4m",
+      "axis": "x",
+      "length": 2080.05,
+      "diameter": 80.0,
+      "xform": {
+        "location": {
+          "x": 4525.950808837891,
+          "y": 3271.75,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.6668266666666667,
+          "y": 5.200122977905271,
+          "z": 2.6668266666666667
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2739"
+      },
+      "label": "АМ_Путь_M3_C1015_Main_Труба_1",
+      "room": "Corr_1015",
+      "family": "01c",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01c_4m",
+      "axis": "y",
+      "length": 585.45,
+      "diameter": 80.0,
+      "xform": {
+        "location": {
+          "x": 3258.5,
+          "y": 4408.796371093749,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.00012,
+          "y": 1.463634072265627,
+          "z": 2.00012
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2738"
+      },
+      "label": "АМ_Путь_M3_C12_Main_Труба_1",
+      "room": "Corr_12",
+      "family": "01b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01b_4m",
+      "axis": "y",
+      "length": 553.08,
+      "diameter": 80.0,
+      "xform": {
+        "location": {
+          "x": 4168.5,
+          "y": 3433.665201538086,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.6668266666666667,
+          "y": 1.3827119961547851,
+          "z": 2.6668266666666667
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2740"
+      },
+      "label": "АМ_Путь_M3_C16_Main_Труба_1",
+      "room": "Corr_16",
+      "family": "02a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe02a_4m",
+      "axis": "x",
+      "length": 454.57,
+      "diameter": 80.0,
+      "xform": {
+        "location": {
+          "x": 3843.9290333251956,
+          "y": 6131.75,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.6668266666666667,
+          "y": 1.136427416687011,
+          "z": 2.6668266666666667
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2734"
+      },
+      "label": "АМ_Путь_M3_R02_East_Труба_1",
+      "room": "Room_02",
+      "family": "01c",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01c_4m",
+      "axis": "y",
+      "length": 1462.23,
+      "diameter": 80.0,
+      "xform": {
+        "location": {
+          "x": 3421.0,
+          "y": 574.5232681884763,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.00012,
+          "y": 3.655566829528808,
+          "z": 2.00012
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2733"
+      },
+      "label": "АМ_Путь_M3_R02_West_Труба_1",
+      "room": "Room_02",
+      "family": "01c",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01c_4m",
+      "axis": "y",
+      "length": 1462.23,
+      "diameter": 80.0,
+      "xform": {
+        "location": {
+          "x": 3063.5,
+          "y": 574.5232681884763,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.00012,
+          "y": 3.655566829528808,
+          "z": 2.00012
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1159"
+      },
+      "label": "АМ_Путь_M3_R04_Collector_Труба_1",
+      "room": "Room_04",
+      "family": "02a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe02a_4m",
+      "axis": "x",
+      "length": 672.71,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 3909.1095269470215,
+          "y": 1711.75,
+          "z": 680.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.3325866666666668,
+          "y": 1.6817718426513648,
+          "z": 1.3325866666666668
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1160"
+      },
+      "label": "АМ_Путь_M3_R04_Collector_Труба_2",
+      "room": "Room_04",
+      "family": "02a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe02a_4m",
+      "axis": "y",
+      "length": 830.33,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 4623.5,
+          "y": 841.7008016967773,
+          "z": 680.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.3325866666666668,
+          "y": 2.0758271697998043,
+          "z": 1.3325866666666668
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1161"
+      },
+      "label": "АМ_Путь_M3_R04_Collector_Труба_3",
+      "room": "Room_04",
+      "family": "02a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe02a_4m",
+      "axis": "z",
+      "length": 257.54,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 4623.5,
+          "y": 842.4683303833008,
+          "z": 678.456696899414
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 90.0
+        },
+        "scale": {
+          "x": 1.3325866666666668,
+          "y": 0.6438582577514649,
+          "z": 1.3325866666666668
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1162"
+      },
+      "label": "АМ_Путь_M3_R04_Collector_Труба_4",
+      "room": "Room_04",
+      "family": "02a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe02a_4m",
+      "axis": "x",
+      "length": 893.66,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 3690.1204812622072,
+          "y": 801.75,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.3325866666666668,
+          "y": 2.23415297088623,
+          "z": 1.3325866666666668
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1163"
+      },
+      "label": "АМ_Путь_M3_R04_Collector_Труба_5",
+      "room": "Room_04",
+      "family": "02a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe02a_4m",
+      "axis": "y",
+      "length": 935.88,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 3648.5,
+          "y": 840.8685980224607,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.3325866666666668,
+          "y": 2.3397035049438477,
+          "z": 1.3325866666666668
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2699"
+      },
+      "label": "АМ_Путь_M3_R04_Main_Труба_1",
+      "room": "Room_04",
+      "family": "04b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04b_200cm",
+      "axis": "x",
+      "length": 1172.31,
+      "diameter": 90.0,
+      "xform": {
+        "location": {
+          "x": 3648.651495750427,
+          "y": 574.25,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 5.861572991333005,
+          "y": 0.60016,
+          "z": 0.60016
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2700"
+      },
+      "label": "АМ_Путь_M3_R04_Main_Труба_2",
+      "room": "Room_04",
+      "family": "04b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04b_200cm",
+      "axis": "y",
+      "length": 1144.17,
+      "diameter": 90.0,
+      "xform": {
+        "location": {
+          "x": 4916.0,
+          "y": 665.0822108154293,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 5.720838945922851,
+          "y": 0.60016,
+          "z": 0.60016
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1401"
+      },
+      "label": "АМ_Путь_M3_R06_Main_Труба_1",
+      "room": "Room_06",
+      "family": "02b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe02b_4m",
+      "axis": "x",
+      "length": 1128.69,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 1438.1312198181154,
+          "y": 2816.75,
+          "z": 680.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.9988800000000002,
+          "y": 2.8217176104736312,
+          "z": 1.9988800000000002
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1402"
+      },
+      "label": "АМ_Путь_M3_R06_Main_Труба_2",
+      "room": "Room_06",
+      "family": "02b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe02b_4m",
+      "axis": "y",
+      "length": 147.77,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 2608.5,
+          "y": 2629.2609219360347,
+          "z": 680.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.9988800000000002,
+          "y": 0.36942686920166123,
+          "z": 1.9988800000000002
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1403"
+      },
+      "label": "АМ_Путь_M3_R06_Main_Труба_3",
+      "room": "Room_06",
+      "family": "02b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe02b_4m",
+      "axis": "z",
+      "length": 257.54,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 2608.5,
+          "y": 2629.968330383301,
+          "z": 678.456696899414
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 90.0
+        },
+        "scale": {
+          "x": 1.9988800000000002,
+          "y": 0.6438582577514649,
+          "z": 1.9988800000000002
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1404"
+      },
+      "label": "АМ_Путь_M3_R06_Main_Труба_4",
+      "room": "Room_06",
+      "family": "02b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe02b_4m",
+      "axis": "y",
+      "length": 375.76,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 2608.5,
+          "y": 2628.771768371582,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.9988800000000002,
+          "y": 0.9393997531127934,
+          "z": 1.9988800000000002
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1405"
+      },
+      "label": "АМ_Путь_M3_R06_Main_Труба_5",
+      "room": "Room_06",
+      "family": "02b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe02b_4m",
+      "axis": "x",
+      "length": 1217.35,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 1349.468771209717,
+          "y": 3044.25,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.9988800000000002,
+          "y": 3.043373731994627,
+          "z": 1.9988800000000002
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1406"
+      },
+      "label": "АМ_Путь_M3_R06_Main_Труба_6",
+      "room": "Room_06",
+      "family": "02b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe02b_4m",
+      "axis": "y",
+      "length": 707.89,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 1308.5,
+          "y": 2296.639421203613,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.9988800000000002,
+          "y": 1.7697306210327155,
+          "z": 1.9988800000000002
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2736"
+      },
+      "label": "АМ_Путь_M3_R07_East_Труба_1",
+      "room": "Room_07",
+      "family": "01c",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01c_4m",
+      "axis": "y",
+      "length": 779.67,
+      "diameter": 80.0,
+      "xform": {
+        "location": {
+          "x": 3843.5,
+          "y": 2297.083388427734,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.00012,
+          "y": 1.9491665289306639,
+          "z": 2.00012
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2735"
+      },
+      "label": "АМ_Путь_M3_R07_West_Труба_1",
+      "room": "Room_07",
+      "family": "01c",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01c_4m",
+      "axis": "y",
+      "length": 779.67,
+      "diameter": 80.0,
+      "xform": {
+        "location": {
+          "x": 2836.0,
+          "y": 2297.083388427734,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.00012,
+          "y": 1.9491665289306639,
+          "z": 2.00012
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1491"
+      },
+      "label": "АМ_Путь_M3_R08_Main_Труба_1",
+      "room": "Room_08",
+      "family": "01c",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01c_4m",
+      "axis": "x",
+      "length": 837.37,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 4071.414099426269,
+          "y": 2751.75,
+          "z": 680.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 0.9994400000000001,
+          "y": 2.093418925476076,
+          "z": 0.9994400000000001
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1492"
+      },
+      "label": "АМ_Путь_M3_R08_Main_Труба_2",
+      "room": "Room_08",
+      "family": "01c",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01c_4m",
+      "axis": "z",
+      "length": 257.54,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 4907.781669616699,
+          "y": 2751.75,
+          "z": 678.456696899414
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 90.0
+        },
+        "scale": {
+          "x": 0.9994400000000001,
+          "y": 0.6438582577514649,
+          "z": 0.9994400000000001
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1493"
+      },
+      "label": "АМ_Путь_M3_R08_Main_Труба_3",
+      "room": "Room_08",
+      "family": "01c",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01c_4m",
+      "axis": "y",
+      "length": 212.51,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 4948.5,
+          "y": 2792.023261047363,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 0.9994400000000001,
+          "y": 0.5312710214233403,
+          "z": 0.9994400000000001
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1494"
+      },
+      "label": "АМ_Путь_M3_R08_Main_Труба_4",
+      "room": "Room_08",
+      "family": "01c",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01c_4m",
+      "axis": "x",
+      "length": 826.11,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 4080.7094174499507,
+          "y": 3044.25,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 0.9994400000000001,
+          "y": 2.065272116394044,
+          "z": 0.9994400000000001
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1495"
+      },
+      "label": "АМ_Путь_M3_R08_Main_Труба_5",
+      "room": "Room_08",
+      "family": "01c",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01c_4m",
+      "axis": "y",
+      "length": 603.75,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 4038.5,
+          "y": 2400.782614807129,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 0.9994400000000001,
+          "y": 1.5093726370239255,
+          "z": 0.9994400000000001
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1496"
+      },
+      "label": "АМ_Путь_M3_R08_Main_Труба_6",
+      "room": "Room_08",
+      "family": "01c",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01c_4m",
+      "axis": "x",
+      "length": 868.33,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 4080.170939819336,
+          "y": 2361.75,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 0.9994400000000001,
+          "y": 2.17082265045166,
+          "z": 0.9994400000000001
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1581"
+      },
+      "label": "АМ_Путь_M3_R09_Main_Труба_1",
+      "room": "Room_09",
+      "family": "02a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe02a_4m",
+      "axis": "x",
+      "length": 1161.06,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 5175.762389373779,
+          "y": 2881.75,
+          "z": 670.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.3325866666666668,
+          "y": 2.902639686584471,
+          "z": 1.3325866666666668
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1582"
+      },
+      "label": "АМ_Путь_M3_R09_Main_Труба_2",
+      "room": "Room_09",
+      "family": "02a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe02a_4m",
+      "axis": "y",
+      "length": 440.5,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 6378.5,
+          "y": 2401.5341074829103,
+          "z": 670.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.3325866666666668,
+          "y": 1.1012439053344725,
+          "z": 1.3325866666666668
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1583"
+      },
+      "label": "АМ_Путь_M3_R09_Main_Труба_3",
+      "room": "Room_09",
+      "family": "02a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe02a_4m",
+      "axis": "z",
+      "length": 257.54,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 6378.5,
+          "y": 2402.468330383301,
+          "z": 668.456696899414
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 90.0
+        },
+        "scale": {
+          "x": 1.3325866666666668,
+          "y": 0.6438582577514649,
+          "z": 1.3325866666666668
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1584"
+      },
+      "label": "АМ_Путь_M3_R09_Main_Труба_4",
+      "room": "Room_09",
+      "family": "02a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe02a_4m",
+      "axis": "x",
+      "length": 146.36,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 6417.954856781005,
+          "y": 2361.75,
+          "z": 925.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.3325866666666668,
+          "y": 0.36590851806640784,
+          "z": 1.3325866666666668
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1585"
+      },
+      "label": "АМ_Путь_M3_R09_Main_Труба_5",
+      "room": "Room_09",
+      "family": "02a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe02a_4m",
+      "axis": "y",
+      "length": 636.12,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 6606.0,
+          "y": 2400.9137843627927,
+          "z": 925.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.3325866666666668,
+          "y": 1.5902947131347651,
+          "z": 1.3325866666666668
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1586"
+      },
+      "label": "АМ_Путь_M3_R09_Main_Труба_6",
+      "room": "Room_09",
+      "family": "02a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe02a_4m",
+      "axis": "x",
+      "length": 1389.05,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 5175.273235809326,
+          "y": 3076.75,
+          "z": 925.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.3325866666666668,
+          "y": 3.472612570495603,
+          "z": 1.3325866666666668
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2228"
+      },
+      "label": "АМ_Путь_M3_R10_EastFeed_Труба_1",
+      "room": "Room_10",
+      "family": "01b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01b_4m",
+      "axis": "x",
+      "length": 227.99,
+      "diameter": 60.0,
+      "xform": {
+        "location": {
+          "x": 3648.010846435547,
+          "y": 3759.25,
+          "z": 680.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.0005333333333333,
+          "y": 0.5699728839111322,
+          "z": 2.0005333333333333
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2712"
+      },
+      "label": "АМ_Путь_M3_R10_Main_Труба_1",
+      "room": "Room_10",
+      "family": "04a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04a_500cm",
+      "axis": "x",
+      "length": 869.74,
+      "diameter": 100.0,
+      "xform": {
+        "location": {
+          "x": 2835.559259384155,
+          "y": 3304.25,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.7394728012695304,
+          "y": 0.666624,
+          "z": 0.666624
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2713"
+      },
+      "label": "АМ_Путь_M3_R10_Main_Труба_2",
+      "room": "Room_10",
+      "family": "04a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04a_500cm",
+      "axis": "y",
+      "length": 675.52,
+      "diameter": 100.0,
+      "xform": {
+        "location": {
+          "x": 3811.0,
+          "y": 3405.430756072998,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.351046835937499,
+          "y": 0.666624,
+          "z": 0.666624
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2714"
+      },
+      "label": "АМ_Путь_M3_R10_Main_Труба_3",
+      "room": "Room_10",
+      "family": "04a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04a_500cm",
+      "axis": "x",
+      "length": 869.74,
+      "diameter": 100.0,
+      "xform": {
+        "location": {
+          "x": 2835.559259384155,
+          "y": 4181.75,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.7394728012695304,
+          "y": 0.666624,
+          "z": 0.666624
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2224"
+      },
+      "label": "АМ_Путь_M3_R10_WestFeed_Труба_1",
+      "room": "Room_10",
+      "family": "01b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01b_4m",
+      "axis": "x",
+      "length": 195.62,
+      "diameter": 60.0,
+      "xform": {
+        "location": {
+          "x": 2802.879676879883,
+          "y": 3759.25,
+          "z": 680.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.0005333333333333,
+          "y": 0.48905080780029264,
+          "z": 2.0005333333333333
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2683"
+      },
+      "label": "АМ_Путь_M3_R11_Main_Труба_1",
+      "room": "Room_11",
+      "family": "02b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe02b_4m",
+      "axis": "x",
+      "length": 1258.16,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 1113.6558980407713,
+          "y": 4019.25,
+          "z": 680.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.9988800000000002,
+          "y": 3.1454059149169917,
+          "z": 1.9988800000000002
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2684"
+      },
+      "label": "АМ_Путь_M3_R11_Main_Труба_2",
+      "room": "Room_11",
+      "family": "02b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe02b_4m",
+      "axis": "y",
+      "length": 603.75,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 2413.5,
+          "y": 3375.782614807129,
+          "z": 680.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.9988800000000002,
+          "y": 1.5093726370239255,
+          "z": 1.9988800000000002
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2685"
+      },
+      "label": "АМ_Путь_M3_R11_Main_Труба_3",
+      "room": "Room_11",
+      "family": "02b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe02b_4m",
+      "axis": "x",
+      "length": 1218.76,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 1153.0614307556152,
+          "y": 3336.75,
+          "z": 680.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.9988800000000002,
+          "y": 3.046892083129882,
+          "z": 1.9988800000000002
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2686"
+      },
+      "label": "АМ_Путь_M3_R11_Main_Труба_4",
+      "room": "Room_11",
+      "family": "02b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe02b_4m",
+      "axis": "z",
+      "length": 257.54,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 1154.2183303833008,
+          "y": 3336.75,
+          "z": 678.456696899414
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 90.0
+        },
+        "scale": {
+          "x": 1.9988800000000002,
+          "y": 0.6438582577514649,
+          "z": 1.9988800000000002
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2687"
+      },
+      "label": "АМ_Путь_M3_R11_Main_Труба_5",
+      "room": "Room_11",
+      "family": "02b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe02b_4m",
+      "axis": "y",
+      "length": 765.59,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 1113.5,
+          "y": 3376.438462585449,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.9988800000000002,
+          "y": 1.9139830175781254,
+          "z": 1.9988800000000002
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2688"
+      },
+      "label": "АМ_Путь_M3_R11_Main_Труба_6",
+      "room": "Room_11",
+      "family": "02b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe02b_4m",
+      "axis": "x",
+      "length": 1453.78,
+      "diameter": 40.0,
+      "xform": {
+        "location": {
+          "x": 1154.7173109130858,
+          "y": 4181.75,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.9988800000000002,
+          "y": 3.6344567227172844,
+          "z": 1.9988800000000002
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1817"
+      },
+      "label": "АМ_Путь_M3_R12_Collector_Труба_1",
+      "room": "Room_12",
+      "family": "01a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01a_4m",
+      "axis": "y",
+      "length": 622.04,
+      "diameter": 60.0,
+      "xform": {
+        "location": {
+          "x": 5143.5,
+          "y": 3662.128023712158,
+          "z": 695.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.5004,
+          "y": 1.5551112017822266,
+          "z": 1.5004
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1818"
+      },
+      "label": "АМ_Путь_M3_R12_Collector_Труба_2",
+      "room": "Room_12",
+      "family": "01a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01a_4m",
+      "axis": "x",
+      "length": 1044.25,
+      "diameter": 60.0,
+      "xform": {
+        "location": {
+          "x": 5206.230779067993,
+          "y": 4344.25,
+          "z": 695.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.5004,
+          "y": 2.610616542358398,
+          "z": 1.5004
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1819"
+      },
+      "label": "АМ_Путь_M3_R12_Collector_Труба_3",
+      "room": "Room_12",
+      "family": "01a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01a_4m",
+      "axis": "y",
+      "length": 562.94,
+      "diameter": 60.0,
+      "xform": {
+        "location": {
+          "x": 6313.5,
+          "y": 3721.2363227844235,
+          "z": 695.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.5004,
+          "y": 1.4073404541015635,
+          "z": 1.5004
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1820"
+      },
+      "label": "АМ_Путь_M3_R12_Collector_Труба_4",
+      "room": "Room_12",
+      "family": "01a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01a_4m",
+      "axis": "z",
+      "length": 257.54,
+      "diameter": 60.0,
+      "xform": {
+        "location": {
+          "x": 6313.5,
+          "y": 3722.827495574951,
+          "z": 693.456696899414
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 90.0
+        },
+        "scale": {
+          "x": 1.5004,
+          "y": 0.6438582577514649,
+          "z": 1.5004
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2694"
+      },
+      "label": "АМ_Путь_M3_R12_Collector_Труба_5",
+      "room": "Room_12",
+      "family": "01a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01a_4m",
+      "axis": "x",
+      "length": 154.36,
+      "diameter": 60.0,
+      "xform": {
+        "location": {
+          "x": 6373.573058409953,
+          "y": 3661.75,
+          "z": 950.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.5,
+          "y": 0.3859065930956012,
+          "z": 1.5
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2695"
+      },
+      "label": "АМ_Путь_M3_R12_Collector_Труба_6",
+      "room": "Room_12",
+      "family": "01a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01a_4m",
+      "axis": "y",
+      "length": 949.82,
+      "diameter": 60.0,
+      "xform": {
+        "location": {
+          "x": 6573.5,
+          "y": 3691.8501949631172,
+          "z": 950.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.5,
+          "y": 2.3745557736548246,
+          "z": 1.5
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_1822"
+      },
+      "label": "АМ_Путь_M3_R12_Collector_Труба_7",
+      "room": "Room_12",
+      "family": "01a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01a_4m",
+      "axis": "x",
+      "length": 1887.24,
+      "diameter": 60.0,
+      "xform": {
+        "location": {
+          "x": 4623.233847061158,
+          "y": 4701.75,
+          "z": 950.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.5004,
+          "y": 4.718108872375487,
+          "z": 1.5004
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2691"
+      },
+      "label": "АМ_Путь_M3_R12_North_Труба_1",
+      "room": "Room_12",
+      "family": "01a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01a_4m",
+      "axis": "x",
+      "length": 1887.24,
+      "diameter": 60.0,
+      "xform": {
+        "location": {
+          "x": 4623.233847061158,
+          "y": 3466.75,
+          "z": 950.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.5004,
+          "y": 4.718108872375487,
+          "z": 1.5004
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2696"
+      },
+      "label": "АМ_Путь_M3_R12_North_Труба_2",
+      "room": "Room_12",
+      "family": "01a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01a_4m",
+      "axis": "y",
+      "length": 104.8,
+      "diameter": 60.0,
+      "xform": {
+        "location": {
+          "x": 6573.5,
+          "y": 3526.824483148428,
+          "z": 950.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.5,
+          "y": 0.2619950479463432,
+          "z": 1.5
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2190"
+      },
+      "label": "АМ_Путь_M3_R13_Main_Труба_1",
+      "room": "Room_13",
+      "family": "03a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe03a_4m",
+      "axis": "x",
+      "length": 1166.69,
+      "diameter": 35.0,
+      "xform": {
+        "location": {
+          "x": 1242.9682445564272,
+          "y": 5156.75,
+          "z": 680.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 3.183418181818182,
+          "y": 2.916713091125487,
+          "z": 3.183418181818182
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2191"
+      },
+      "label": "АМ_Путь_M3_R13_Main_Труба_2",
+      "room": "Room_13",
+      "family": "03a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe03a_4m",
+      "axis": "y",
+      "length": 678.34,
+      "diameter": 35.0,
+      "xform": {
+        "location": {
+          "x": 2446.0,
+          "y": 4443.783362037659,
+          "z": 680.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 3.183418181818182,
+          "y": 1.6958452471923828,
+          "z": 3.183418181818182
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2192"
+      },
+      "label": "АМ_Путь_M3_R13_Main_Труба_3",
+      "room": "Room_13",
+      "family": "03a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe03a_4m",
+      "axis": "x",
+      "length": 1131.5,
+      "diameter": 35.0,
+      "xform": {
+        "location": {
+          "x": 1278.1517559089662,
+          "y": 4409.25,
+          "z": 680.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 3.183418181818182,
+          "y": 2.8287543127441395,
+          "z": 3.183418181818182
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2193"
+      },
+      "label": "АМ_Путь_M3_R13_Main_Труба_4",
+      "room": "Room_13",
+      "family": "03a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe03a_4m",
+      "axis": "z",
+      "length": 257.54,
+      "diameter": 35.0,
+      "xform": {
+        "location": {
+          "x": 1279.1285390853882,
+          "y": 4409.25,
+          "z": 678.456696899414
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 90.0
+        },
+        "scale": {
+          "x": 3.183418181818182,
+          "y": 0.6438582577514649,
+          "z": 3.183418181818182
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2194"
+      },
+      "label": "АМ_Путь_M3_R13_Main_Труба_5",
+      "room": "Room_13",
+      "family": "03a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe03a_4m",
+      "axis": "y",
+      "length": 710.71,
+      "diameter": 35.0,
+      "xform": {
+        "location": {
+          "x": 1243.5,
+          "y": 4443.914531593322,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 3.183418181818182,
+          "y": 1.7767673233032246,
+          "z": 3.183418181818182
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2195"
+      },
+      "label": "АМ_Путь_M3_R13_Main_Труба_6",
+      "room": "Room_13",
+      "family": "03a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe03a_4m",
+      "axis": "x",
+      "length": 1259.57,
+      "diameter": 35.0,
+      "xform": {
+        "location": {
+          "x": 1280.0837745857239,
+          "y": 5189.25,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 3.183418181818182,
+          "y": 3.148924266052245,
+          "z": 3.183418181818182
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2196"
+      },
+      "label": "АМ_Путь_M3_R13_Main_Труба_7",
+      "room": "Room_13",
+      "family": "03a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe03a_4m",
+      "axis": "y",
+      "length": 745.89,
+      "diameter": 35.0,
+      "xform": {
+        "location": {
+          "x": 2576.0,
+          "y": 4408.731020240783,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 3.183418181818182,
+          "y": 1.8647261016845686,
+          "z": 3.183418181818182
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2980"
+      },
+      "label": "АМ_Путь_M3_R14_Main_Труба_1",
+      "room": "Room_14",
+      "family": "04b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04b_200cm",
+      "axis": "y",
+      "length": 461.61,
+      "diameter": 90.0,
+      "xform": {
+        "location": {
+          "x": 853.5,
+          "y": 5475.142331054687,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.308038344726565,
+          "y": 0.60016,
+          "z": 0.60016
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2981"
+      },
+      "label": "АМ_Путь_M3_R14_Main_Труба_2",
+      "room": "Room_14",
+      "family": "04b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04b_200cm",
+      "axis": "x",
+      "length": 1500.22,
+      "diameter": 90.0,
+      "xform": {
+        "location": {
+          "x": 948.2411699447632,
+          "y": 5384.25,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 7.5011246203613275,
+          "y": 0.60016,
+          "z": 0.60016
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2982"
+      },
+      "label": "АМ_Путь_M3_R14_Main_Труба_3",
+      "room": "Room_14",
+      "family": "04b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04b_200cm",
+      "axis": "y",
+      "length": 461.61,
+      "diameter": 90.0,
+      "xform": {
+        "location": {
+          "x": 2543.5,
+          "y": 5475.142331054687,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.308038344726565,
+          "y": 0.60016,
+          "z": 0.60016
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2722"
+      },
+      "label": "АМ_Путь_M3_R15_East_Труба_1",
+      "room": "Room_15",
+      "family": "01a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01a_4m",
+      "axis": "y",
+      "length": 553.08,
+      "diameter": 80.0,
+      "xform": {
+        "location": {
+          "x": 3648.5,
+          "y": 5188.665201538086,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.00012,
+          "y": 1.3827119961547851,
+          "z": 2.00012
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2970"
+      },
+      "label": "АМ_Путь_M3_T_R03_H_Труба_1",
+      "room": "Room_03",
+      "family": "04a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04a_500cm",
+      "axis": "y",
+      "length": 906.33,
+      "diameter": 100.0,
+      "xform": {
+        "location": {
+          "x": 1276.0,
+          "y": 1000.4227475585935,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.812654504882812,
+          "y": 0.666624,
+          "z": 0.666624
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2971"
+      },
+      "label": "АМ_Путь_M3_T_R03_H_Труба_2",
+      "room": "Room_03",
+      "family": "04a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04a_500cm",
+      "axis": "x",
+      "length": 1096.32,
+      "diameter": 100.0,
+      "xform": {
+        "location": {
+          "x": 1382.1817862548828,
+          "y": 899.25,
+          "z": 935.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.1926364274902337,
+          "y": 0.666624,
+          "z": 0.666624
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2874"
+      },
+      "label": "АМ_Путь_M3_T_R03_L1_Труба_1",
+      "room": "Room_03",
+      "family": "04a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04a_500cm",
+      "axis": "y",
+      "length": 983.73,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 1146.0,
+          "y": 923.0190225830077,
+          "z": 655.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.9674619548339842,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2875"
+      },
+      "label": "АМ_Путь_M3_T_R03_L1_Труба_2",
+      "room": "Room_03",
+      "family": "04a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04a_500cm",
+      "axis": "x",
+      "length": 1075.21,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 1273.2918930664064,
+          "y": 801.75,
+          "z": 655.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.1504162138671865,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2878"
+      },
+      "label": "АМ_Путь_M3_T_R03_L2_Труба_1",
+      "room": "Room_03",
+      "family": "04a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04a_500cm",
+      "axis": "y",
+      "length": 983.73,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 1146.0,
+          "y": 923.0190225830077,
+          "z": 715.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.9674619548339842,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2879"
+      },
+      "label": "АМ_Путь_M3_T_R03_L2_Труба_2",
+      "room": "Room_03",
+      "family": "04a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04a_500cm",
+      "axis": "x",
+      "length": 1075.21,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 1273.2918930664064,
+          "y": 801.75,
+          "z": 715.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.1504162138671865,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2882"
+      },
+      "label": "АМ_Путь_M3_T_R03_L3_Труба_1",
+      "room": "Room_03",
+      "family": "04a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04a_500cm",
+      "axis": "y",
+      "length": 983.73,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 1146.0,
+          "y": 923.0190225830077,
+          "z": 775.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.9674619548339842,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2883"
+      },
+      "label": "АМ_Путь_M3_T_R03_L3_Труба_2",
+      "room": "Room_03",
+      "family": "04a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04a_500cm",
+      "axis": "x",
+      "length": 1075.21,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 1273.2918930664064,
+          "y": 801.75,
+          "z": 775.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.1504162138671865,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2886"
+      },
+      "label": "АМ_Путь_M3_T_R03_L4_Труба_1",
+      "room": "Room_03",
+      "family": "04a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04a_500cm",
+      "axis": "y",
+      "length": 983.73,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 1146.0,
+          "y": 923.0190225830077,
+          "z": 835.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.9674619548339842,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2887"
+      },
+      "label": "АМ_Путь_M3_T_R03_L4_Труба_2",
+      "room": "Room_03",
+      "family": "04a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04a_500cm",
+      "axis": "x",
+      "length": 1075.21,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 1273.2918930664064,
+          "y": 801.75,
+          "z": 835.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.1504162138671865,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2890"
+      },
+      "label": "АМ_Путь_M3_T_R04_L1_Труба_1",
+      "room": "Room_04",
+      "family": "04b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04b_200cm",
+      "axis": "x",
+      "length": 1042.84,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 3616.1155155334473,
+          "y": 1841.75,
+          "z": 655.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 5.214196382446289,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2891"
+      },
+      "label": "АМ_Путь_M3_T_R04_L1_Труба_2",
+      "room": "Room_04",
+      "family": "04b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04b_200cm",
+      "axis": "y",
+      "length": 333.54,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 4786.0,
+          "y": 1387.0553212280274,
+          "z": 655.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.6676984381103512,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2894"
+      },
+      "label": "АМ_Путь_M3_T_R04_L2_Труба_1",
+      "room": "Room_04",
+      "family": "04b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04b_200cm",
+      "axis": "x",
+      "length": 1042.84,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 3616.1155155334473,
+          "y": 1841.75,
+          "z": 715.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 5.214196382446289,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2895"
+      },
+      "label": "АМ_Путь_M3_T_R04_L2_Труба_2",
+      "room": "Room_04",
+      "family": "04b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04b_200cm",
+      "axis": "y",
+      "length": 333.54,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 4786.0,
+          "y": 1387.0553212280274,
+          "z": 715.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.6676984381103512,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2898"
+      },
+      "label": "АМ_Путь_M3_T_R04_L3_Труба_1",
+      "room": "Room_04",
+      "family": "04b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04b_200cm",
+      "axis": "x",
+      "length": 1042.84,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 3616.1155155334473,
+          "y": 1841.75,
+          "z": 775.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 5.214196382446289,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2899"
+      },
+      "label": "АМ_Путь_M3_T_R04_L3_Труба_2",
+      "room": "Room_04",
+      "family": "04b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04b_200cm",
+      "axis": "y",
+      "length": 333.54,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 4786.0,
+          "y": 1387.0553212280274,
+          "z": 775.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.6676984381103512,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2902"
+      },
+      "label": "АМ_Путь_M3_T_R04_L4_Труба_1",
+      "room": "Room_04",
+      "family": "04b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04b_200cm",
+      "axis": "x",
+      "length": 1042.84,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 3616.1155155334473,
+          "y": 1841.75,
+          "z": 835.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 5.214196382446289,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2903"
+      },
+      "label": "АМ_Путь_M3_T_R04_L4_Труба_2",
+      "room": "Room_04",
+      "family": "04b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04b_200cm",
+      "axis": "y",
+      "length": 333.54,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 4786.0,
+          "y": 1387.0553212280274,
+          "z": 835.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.6676984381103512,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2922"
+      },
+      "label": "АМ_Путь_M3_T_R06_L1_Труба_1",
+      "room": "Room_06",
+      "family": "01a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01a_4m",
+      "axis": "y",
+      "length": 365.91,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 1373.5,
+          "y": 2515.841481933594,
+          "z": 655.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.99956,
+          "y": 0.9147712951660151,
+          "z": 2.99956
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2923"
+      },
+      "label": "АМ_Путь_M3_T_R06_L1_Труба_2",
+      "room": "Room_06",
+      "family": "01a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01a_4m",
+      "axis": "x",
+      "length": 132.29,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 1501.2099973144532,
+          "y": 2394.25,
+          "z": 655.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.99956,
+          "y": 0.33072500671386706,
+          "z": 2.99956
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2926"
+      },
+      "label": "АМ_Путь_M3_T_R06_L2_Труба_1",
+      "room": "Room_06",
+      "family": "01a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01a_4m",
+      "axis": "y",
+      "length": 365.91,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 1373.5,
+          "y": 2515.841481933594,
+          "z": 715.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.99956,
+          "y": 0.9147712951660151,
+          "z": 2.99956
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2927"
+      },
+      "label": "АМ_Путь_M3_T_R06_L2_Труба_2",
+      "room": "Room_06",
+      "family": "01a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01a_4m",
+      "axis": "x",
+      "length": 132.29,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 1501.2099973144532,
+          "y": 2394.25,
+          "z": 715.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.99956,
+          "y": 0.33072500671386706,
+          "z": 2.99956
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2930"
+      },
+      "label": "АМ_Путь_M3_T_R06_L3_Труба_1",
+      "room": "Room_06",
+      "family": "01a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01a_4m",
+      "axis": "y",
+      "length": 365.91,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 1373.5,
+          "y": 2515.841481933594,
+          "z": 775.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.99956,
+          "y": 0.9147712951660151,
+          "z": 2.99956
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2931"
+      },
+      "label": "АМ_Путь_M3_T_R06_L3_Труба_2",
+      "room": "Room_06",
+      "family": "01a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01a_4m",
+      "axis": "x",
+      "length": 132.29,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 1501.2099973144532,
+          "y": 2394.25,
+          "z": 775.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.99956,
+          "y": 0.33072500671386706,
+          "z": 2.99956
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2934"
+      },
+      "label": "АМ_Путь_M3_T_R06_L4_Труба_1",
+      "room": "Room_06",
+      "family": "01a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01a_4m",
+      "axis": "y",
+      "length": 365.91,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 1373.5,
+          "y": 2515.841481933594,
+          "z": 835.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.99956,
+          "y": 0.9147712951660151,
+          "z": 2.99956
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2935"
+      },
+      "label": "АМ_Путь_M3_T_R06_L4_Труба_2",
+      "room": "Room_06",
+      "family": "01a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01a_4m",
+      "axis": "x",
+      "length": 132.29,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 1501.2099973144532,
+          "y": 2394.25,
+          "z": 835.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.99956,
+          "y": 0.33072500671386706,
+          "z": 2.99956
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2807"
+      },
+      "label": "АМ_Путь_M3_T_R08_L1_Труба_1",
+      "room": "Room_08",
+      "family": "04a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04a_500cm",
+      "axis": "x",
+      "length": 942.92,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 4038.081895751953,
+          "y": 2348.75,
+          "z": 655.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.8858362084960936,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2808"
+      },
+      "label": "АМ_Путь_M3_T_R08_L2_Труба_1",
+      "room": "Room_08",
+      "family": "04a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04a_500cm",
+      "axis": "x",
+      "length": 942.92,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 4038.081895751953,
+          "y": 2348.75,
+          "z": 715.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.8858362084960936,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2809"
+      },
+      "label": "АМ_Путь_M3_T_R08_L3_Труба_1",
+      "room": "Room_08",
+      "family": "04a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04a_500cm",
+      "axis": "x",
+      "length": 942.92,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 4038.081895751953,
+          "y": 2348.75,
+          "z": 775.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.8858362084960936,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2810"
+      },
+      "label": "АМ_Путь_M3_T_R08_L4_Труба_1",
+      "room": "Room_08",
+      "family": "04a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04a_500cm",
+      "axis": "x",
+      "length": 942.92,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 4038.081895751953,
+          "y": 2348.75,
+          "z": 835.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.8858362084960936,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2974"
+      },
+      "label": "АМ_Путь_M3_T_R09_H_Труба_1",
+      "room": "Room_09",
+      "family": "04b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04b_200cm",
+      "axis": "x",
+      "length": 295.54,
+      "diameter": 90.0,
+      "xform": {
+        "location": {
+          "x": 6052.924598655701,
+          "y": 2459.25,
+          "z": 925.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.4777074768066358,
+          "y": 0.60016,
+          "z": 0.60016
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2975"
+      },
+      "label": "АМ_Путь_M3_T_R09_H_Труба_2",
+      "room": "Room_09",
+      "family": "04b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04b_200cm",
+      "axis": "y",
+      "length": 332.13,
+      "diameter": 90.0,
+      "xform": {
+        "location": {
+          "x": 6443.5,
+          "y": 2549.617652832031,
+          "z": 925.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 1.6606617358398443,
+          "y": 0.60016,
+          "z": 0.60016
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2938"
+      },
+      "label": "АМ_Путь_M3_T_R09_L1_Труба_1",
+      "room": "Room_09",
+      "family": "04b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04b_200cm",
+      "axis": "z",
+      "length": 120.24,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 6461.222925231934,
+          "y": 2426.75,
+          "z": 584.8818741073609
+        },
+        "rotation": {
+          "pitch": 90.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 0.6011812589263912,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2939"
+      },
+      "label": "АМ_Путь_M3_T_R09_L1_Труба_2",
+      "room": "Room_09",
+      "family": "04b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04b_200cm",
+      "axis": "y",
+      "length": 529.16,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 6573.5,
+          "y": 2547.5899892578122,
+          "z": 645.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.6458000537109365,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2942"
+      },
+      "label": "АМ_Путь_M3_T_R09_L2_Труба_1",
+      "room": "Room_09",
+      "family": "04b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04b_200cm",
+      "axis": "z",
+      "length": 120.24,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 6461.222925231934,
+          "y": 2426.75,
+          "z": 644.8818741073609
+        },
+        "rotation": {
+          "pitch": 90.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 0.6011812589263912,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2943"
+      },
+      "label": "АМ_Путь_M3_T_R09_L2_Труба_2",
+      "room": "Room_09",
+      "family": "04b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04b_200cm",
+      "axis": "y",
+      "length": 529.16,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 6573.5,
+          "y": 2547.5899892578122,
+          "z": 705.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.6458000537109365,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2946"
+      },
+      "label": "АМ_Путь_M3_T_R09_L3_Труба_1",
+      "room": "Room_09",
+      "family": "04b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04b_200cm",
+      "axis": "z",
+      "length": 120.24,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 6461.222925231934,
+          "y": 2426.75,
+          "z": 704.8818741073609
+        },
+        "rotation": {
+          "pitch": 90.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 0.6011812589263912,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2947"
+      },
+      "label": "АМ_Путь_M3_T_R09_L3_Труба_2",
+      "room": "Room_09",
+      "family": "04b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04b_200cm",
+      "axis": "y",
+      "length": 529.16,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 6573.5,
+          "y": 2547.5899892578122,
+          "z": 765.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.6458000537109365,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2950"
+      },
+      "label": "АМ_Путь_M3_T_R09_L4_Труба_1",
+      "room": "Room_09",
+      "family": "04b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04b_200cm",
+      "axis": "z",
+      "length": 120.24,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 6461.222925231934,
+          "y": 2426.75,
+          "z": 764.8818741073609
+        },
+        "rotation": {
+          "pitch": 90.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 0.6011812589263912,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2951"
+      },
+      "label": "АМ_Путь_M3_T_R09_L4_Труба_2",
+      "room": "Room_09",
+      "family": "04b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04b_200cm",
+      "axis": "y",
+      "length": 529.16,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 6573.5,
+          "y": 2547.5899892578122,
+          "z": 825.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 90.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.6458000537109365,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2827"
+      },
+      "label": "АМ_Путь_M3_T_R11_L1_Труба_1",
+      "room": "Room_11",
+      "family": "01c",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01c_4m",
+      "axis": "y",
+      "length": 844.4,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 1276.0,
+          "y": 3272.345727539063,
+          "z": 655.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.99956,
+          "y": 2.111010681152343,
+          "z": 2.99956
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2828"
+      },
+      "label": "АМ_Путь_M3_T_R11_L2_Труба_1",
+      "room": "Room_11",
+      "family": "01c",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01c_4m",
+      "axis": "y",
+      "length": 844.4,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 1276.0,
+          "y": 3272.345727539063,
+          "z": 715.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.99956,
+          "y": 2.111010681152343,
+          "z": 2.99956
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2829"
+      },
+      "label": "АМ_Путь_M3_T_R11_L3_Труба_1",
+      "room": "Room_11",
+      "family": "01c",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01c_4m",
+      "axis": "y",
+      "length": 844.4,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 1276.0,
+          "y": 3272.345727539063,
+          "z": 775.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.99956,
+          "y": 2.111010681152343,
+          "z": 2.99956
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2830"
+      },
+      "label": "АМ_Путь_M3_T_R11_L4_Труба_1",
+      "room": "Room_11",
+      "family": "01c",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01c_4m",
+      "axis": "y",
+      "length": 844.4,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 1276.0,
+          "y": 3272.345727539063,
+          "z": 835.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 2.99956,
+          "y": 2.111010681152343,
+          "z": 2.99956
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2871"
+      },
+      "label": "АМ_Путь_M3_T_R12_H_Труба_1",
+      "room": "Room_12",
+      "family": "04a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04a_500cm",
+      "axis": "x",
+      "length": 1950.57,
+      "diameter": 90.0,
+      "xform": {
+        "location": {
+          "x": 4622.926130615234,
+          "y": 4506.75,
+          "z": 950.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 3.9011477387695304,
+          "y": 0.60016,
+          "z": 0.60016
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2832"
+      },
+      "label": "АМ_Путь_M3_T_R12_L2_Труба_1",
+      "room": "Room_12",
+      "family": "04a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04a_500cm",
+      "axis": "x",
+      "length": 1950.57,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 4622.926130615234,
+          "y": 4604.25,
+          "z": 730.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 3.9011477387695304,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2833"
+      },
+      "label": "АМ_Путь_M3_T_R12_L3_Труба_1",
+      "room": "Room_12",
+      "family": "04a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04a_500cm",
+      "axis": "x",
+      "length": 1950.57,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 4622.926130615234,
+          "y": 4604.25,
+          "z": 790.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 3.9011477387695304,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2834"
+      },
+      "label": "АМ_Путь_M3_T_R12_L4_Труба_1",
+      "room": "Room_12",
+      "family": "04a",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04a_500cm",
+      "axis": "x",
+      "length": 1950.57,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 4622.926130615234,
+          "y": 4604.25,
+          "z": 850.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 3.9011477387695304,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2839"
+      },
+      "label": "АМ_Путь_M3_T_R13E_L1_Труба_1",
+      "room": "Room_13",
+      "family": "01b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01b_4m",
+      "axis": "y",
+      "length": 747.3,
+      "diameter": 100.0,
+      "xform": {
+        "location": {
+          "x": 2608.5,
+          "y": 4409.45221887207,
+          "z": 655.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 3.33312,
+          "y": 1.868244452819822,
+          "z": 3.33312
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2840"
+      },
+      "label": "АМ_Путь_M3_T_R13E_L2_Труба_1",
+      "room": "Room_13",
+      "family": "01b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01b_4m",
+      "axis": "y",
+      "length": 747.3,
+      "diameter": 100.0,
+      "xform": {
+        "location": {
+          "x": 2608.5,
+          "y": 4409.45221887207,
+          "z": 715.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 3.33312,
+          "y": 1.868244452819822,
+          "z": 3.33312
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2841"
+      },
+      "label": "АМ_Путь_M3_T_R13E_L3_Труба_1",
+      "room": "Room_13",
+      "family": "01b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01b_4m",
+      "axis": "y",
+      "length": 747.3,
+      "diameter": 100.0,
+      "xform": {
+        "location": {
+          "x": 2608.5,
+          "y": 4409.45221887207,
+          "z": 775.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 3.33312,
+          "y": 1.868244452819822,
+          "z": 3.33312
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2842"
+      },
+      "label": "АМ_Путь_M3_T_R13E_L4_Труба_1",
+      "room": "Room_13",
+      "family": "01b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01b_4m",
+      "axis": "y",
+      "length": 747.3,
+      "diameter": 100.0,
+      "xform": {
+        "location": {
+          "x": 2608.5,
+          "y": 4409.45221887207,
+          "z": 835.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 3.33312,
+          "y": 1.868244452819822,
+          "z": 3.33312
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2835"
+      },
+      "label": "АМ_Путь_M3_T_R13W_L1_Труба_1",
+      "room": "Room_13",
+      "family": "01b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01b_4m",
+      "axis": "y",
+      "length": 747.3,
+      "diameter": 100.0,
+      "xform": {
+        "location": {
+          "x": 1146.0,
+          "y": 4409.45221887207,
+          "z": 655.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 3.33312,
+          "y": 1.868244452819822,
+          "z": 3.33312
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2836"
+      },
+      "label": "АМ_Путь_M3_T_R13W_L2_Труба_1",
+      "room": "Room_13",
+      "family": "01b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01b_4m",
+      "axis": "y",
+      "length": 747.3,
+      "diameter": 100.0,
+      "xform": {
+        "location": {
+          "x": 1146.0,
+          "y": 4409.45221887207,
+          "z": 715.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 3.33312,
+          "y": 1.868244452819822,
+          "z": 3.33312
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2837"
+      },
+      "label": "АМ_Путь_M3_T_R13W_L3_Труба_1",
+      "room": "Room_13",
+      "family": "01b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01b_4m",
+      "axis": "y",
+      "length": 747.3,
+      "diameter": 100.0,
+      "xform": {
+        "location": {
+          "x": 1146.0,
+          "y": 4409.45221887207,
+          "z": 775.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 3.33312,
+          "y": 1.868244452819822,
+          "z": 3.33312
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2838"
+      },
+      "label": "АМ_Путь_M3_T_R13W_L4_Труба_1",
+      "room": "Room_13",
+      "family": "01b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01b_4m",
+      "axis": "y",
+      "length": 747.3,
+      "diameter": 100.0,
+      "xform": {
+        "location": {
+          "x": 1146.0,
+          "y": 4409.45221887207,
+          "z": 835.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 3.33312,
+          "y": 1.868244452819822,
+          "z": 3.33312
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2843"
+      },
+      "label": "АМ_Путь_M3_T_R14_L1_Труба_1",
+      "room": "Room_14",
+      "family": "04b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04b_200cm",
+      "axis": "x",
+      "length": 1918.21,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 755.2949610595705,
+          "y": 6131.75,
+          "z": 655.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 9.591025194702143,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2844"
+      },
+      "label": "АМ_Путь_M3_T_R14_L2_Труба_1",
+      "room": "Room_14",
+      "family": "04b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04b_200cm",
+      "axis": "x",
+      "length": 1918.21,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 755.2949610595705,
+          "y": 6131.75,
+          "z": 715.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 9.591025194702143,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2845"
+      },
+      "label": "АМ_Путь_M3_T_R14_L3_Труба_1",
+      "room": "Room_14",
+      "family": "04b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04b_200cm",
+      "axis": "x",
+      "length": 1918.21,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 755.2949610595705,
+          "y": 6131.75,
+          "z": 775.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 9.591025194702143,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    },
+    {
+      "old": {
+        "refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_2846"
+      },
+      "label": "АМ_Путь_M3_T_R14_L4_Труба_1",
+      "room": "Room_14",
+      "family": "04b",
+      "asset": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04b_200cm",
+      "axis": "x",
+      "length": 1918.21,
+      "diameter": 120.0,
+      "xform": {
+        "location": {
+          "x": 755.2949610595705,
+          "y": 6131.75,
+          "z": 835.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "scale": {
+          "x": 9.591025194702143,
+          "y": 0.7998826666666666,
+          "z": 0.7998826666666666
+        }
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "label": "АМ_Путь_M3_R05_Rim_Труба_1",
+      "family": "PK02"
+    },
+    {
+      "label": "АМ_Путь_M3_R05_Rim_Труба_2",
+      "family": "PK02"
+    },
+    {
+      "label": "АМ_Путь_M3_R05_Rim_Труба_3",
+      "family": "PK02"
+    },
+    {
+      "label": "АМ_Путь_M3_R16_Main_Труба_1",
+      "family": "PK02"
+    },
+    {
+      "label": "АМ_Путь_M3_R16_Main_Труба_2",
+      "family": "PK02"
+    },
+    {
+      "label": "АМ_Путь_M3_R16_Main_Труба_3",
+      "family": "PK02"
+    },
+    {
+      "label": "АМ_Путь_M3_R16_Main_Труба_4",
+      "family": "PK02"
+    },
+    {
+      "label": "АМ_Путь_M3_T_R05_L1_Труба_1",
+      "family": "PK02"
+    },
+    {
+      "label": "АМ_Путь_M3_T_R05_L1_Труба_2",
+      "family": "PK02"
+    },
+    {
+      "label": "АМ_Путь_M3_T_R05_L2_Труба_1",
+      "family": "PK02"
+    },
+    {
+      "label": "АМ_Путь_M3_T_R05_L2_Труба_2",
+      "family": "PK02"
+    },
+    {
+      "label": "АМ_Путь_M3_T_R05_L3_Труба_1",
+      "family": "PK02"
+    },
+    {
+      "label": "АМ_Путь_M3_T_R05_L3_Труба_2",
+      "family": "PK02"
+    },
+    {
+      "label": "АМ_Путь_M3_T_R05_L4_Труба_1",
+      "family": "PK02"
+    },
+    {
+      "label": "АМ_Путь_M3_T_R05_L4_Труба_2",
+      "family": "PK02"
+    },
+    {
+      "label": "АМ_Путь_M3_T_R16_L1_Труба_1",
+      "family": "PK02"
+    },
+    {
+      "label": "АМ_Путь_M3_T_R16_L1_Труба_2",
+      "family": "PK02"
+    },
+    {
+      "label": "АМ_Путь_M3_T_R16_L2_Труба_1",
+      "family": "PK02"
+    },
+    {
+      "label": "АМ_Путь_M3_T_R16_L2_Труба_2",
+      "family": "PK02"
+    },
+    {
+      "label": "АМ_Путь_M3_T_R16_L3_Труба_1",
+      "family": "PK02"
+    },
+    {
+      "label": "АМ_Путь_M3_T_R16_L3_Труба_2",
+      "family": "PK02"
+    },
+    {
+      "label": "АМ_Путь_M3_T_R16_L4_Труба_1",
+      "family": "PK02"
+    },
+    {
+      "label": "АМ_Путь_M3_T_R16_L4_Труба_2",
+      "family": "PK02"
+    }
+  ]
+}

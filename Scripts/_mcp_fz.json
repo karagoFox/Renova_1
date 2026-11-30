@@ -1,0 +1,2 @@
+[{"toolset":"editor_toolset.toolsets.asset.AssetTools","tool":"find_assets","args":{"folder_path":"/Game","name":"ZombieSkin","recursive":true}},
+{"toolset":"editor_toolset.toolsets.object.ObjectTools","tool":"set_properties","args":{"instance":{"refPath":"/Game/Growth/Materials/M_Growth_Biomass_Pulse.M_Growth_Biomass_Pulse:MaterialExpressionConstant_6"},"values":"{\"R\":0.96}"}}]

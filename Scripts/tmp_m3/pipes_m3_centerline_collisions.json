@@ -1,0 +1,12 @@
+[
+  {
+    "a": "M3_R12_Collector",
+    "b": "M3_R12_North",
+    "distance_cm": 0.0,
+    "required_cm": 60.0,
+    "legs": [
+      5,
+      2
+    ]
+  }
+]

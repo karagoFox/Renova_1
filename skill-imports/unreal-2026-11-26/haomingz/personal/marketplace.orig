@@ -1,0 +1,8 @@
+{
+  "name": "personal",
+  "plugins": [
+    {
+      "name": "github.com--haomingz--kimi-skills"
+    }
+  ]
+}

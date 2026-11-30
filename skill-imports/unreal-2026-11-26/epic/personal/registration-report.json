@@ -1,0 +1,29 @@
+{
+  "market": "personal",
+  "share_dir": "E:\\Kimi-projects\\daimon-share",
+  "registry_dir": "E:\\Kimi-projects\\daimon-share\\daimon\\plugin-market\\personal",
+  "generated_at": "2026-11-26T23:52:22+0300",
+  "targets": 1,
+  "registered": [
+    {
+      "name": "unreal-engine-skills-for-claude-code",
+      "link": "kimi-work://plugin?id=unreal-engine-skills-for-claude-code",
+      "from_hold": true,
+      "verified": true
+    }
+  ],
+  "failed": [],
+  "held": {
+    "hold_rights_review": [],
+    "hold_hooks_or_setup": [],
+    "hold_deps_unavailable": [],
+    "hold_validate_errors": [],
+    "failed": []
+  },
+  "reconciliation": {
+    "registry_entries": 2,
+    "registered_this_run": 1,
+    "pre_existing": 1,
+    "missing_entries": []
+  }
+}

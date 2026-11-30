@@ -1,0 +1,162 @@
+== [0] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":1276,"y":931.75,"z":605},"rotation":{"pitch":0,"yaw":89.999999999999986,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [1] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":1276,"y":1354.25,"z":605},"rotation":{"pitch":0,"yaw":89.999999999999986,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [2] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":1276,"y":1776.75,"z":607.52197265625},"rotation":{"pitch":0,"yaw":89.999999999999986,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [3] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":2641,"y":866.75,"z":605},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [4] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":2641,"y":1711.75,"z":605},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [5] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":2023.5,"y":671.75,"z":605},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [6] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":2803.5,"y":1971.75,"z":605},"rotation":{"pitch":0,"yaw":14.999999999999998,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [7] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":2771,"y":1841.75,"z":605},"rotation":{"pitch":0,"yaw":40.000000000000028,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [8] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":3811,"y":834.25,"z":600},"rotation":{"pitch":0,"yaw":89.999999999999986,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [9] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":3811,"y":1451.75,"z":605},"rotation":{"pitch":0,"yaw":89.999999999999986,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [10] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":4753.5,"y":1776.75,"z":605},"rotation":{"pitch":0,"yaw":180,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [11] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":4623.5,"y":671.75,"z":605},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [12] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":5533.5,"y":606.75,"z":500},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [13] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":5826,"y":1581.75,"z":500},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [14] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":5273.5,"y":1841.75,"z":500},"rotation":{"pitch":0,"yaw":89.999999999999986,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [15] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":5208.5,"y":2101.75,"z":500},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [16] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":5325.5,"y":2134.25,"z":500},"rotation":{"pitch":0,"yaw":30.000000000000025,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [17] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":1503.5,"y":2426.75,"z":605},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [18] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":1828.5,"y":2426.75,"z":605},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [19] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":2413.5,"y":2491.75,"z":605},"rotation":{"pitch":0,"yaw":89.999999999999986,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [20] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":1373.5,"y":3011.75,"z":605},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [21] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":1490.5,"y":3024.75,"z":605},"rotation":{"pitch":0,"yaw":69.999999999999957,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [22] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":1432,"y":2914.25,"z":600},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [23] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":2608.5,"y":3011.75,"z":605},"rotation":{"pitch":0,"yaw":10.000000000000002,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [24] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":1178.5,"y":2881.75,"z":605},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [25] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":4155.5,"y":2459.25,"z":605},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [26] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":4383,"y":2459.25,"z":605},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [27] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":4610.5,"y":2459.25,"z":605},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [28] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":4838,"y":2459.25,"z":605},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [29] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":4168.5,"y":2946.75,"z":600},"rotation":{"pitch":0,"yaw":180,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [30] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":4493.5,"y":2329.25,"z":600},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [31] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":5273.5,"y":2459.25,"z":595},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [32] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":5501,"y":2459.25,"z":595},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [33] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":5728.5,"y":2459.25,"z":595},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [34] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":5956,"y":2459.25,"z":595},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [35] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":6183.5,"y":2459.25,"z":595},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [36] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":5273.5,"y":2979.25,"z":595},"rotation":{"pitch":0,"yaw":180,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [37] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":6053.5,"y":2979.25,"z":595},"rotation":{"pitch":0,"yaw":180,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [38] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":5728.5,"y":2329.25,"z":520},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [39] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":3063.5,"y":3596.75,"z":605},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [40] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":3583.5,"y":3596.75,"z":605},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [41] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":3323.5,"y":3401.75,"z":605},"rotation":{"pitch":0,"yaw":89.999999999999986,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [42] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":3323.5,"y":4051.75,"z":605},"rotation":{"pitch":0,"yaw":89.999999999999986,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [43] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":1243.5,"y":3466.75,"z":605},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [44] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":1568.5,"y":3466.75,"z":605},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [45] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":1893.5,"y":3466.75,"z":605},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [46] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":2218.5,"y":3466.75,"z":605},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [47] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":2543.5,"y":3466.75,"z":605},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [48] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":1503.5,"y":3921.75,"z":605},"rotation":{"pitch":0,"yaw":180,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [49] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":2153.5,"y":3921.75,"z":605},"rotation":{"pitch":0,"yaw":180,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [50] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":1828.5,"y":3239.25,"z":600},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [51] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":1113.5,"y":3726.75,"z":600},"rotation":{"pitch":0,"yaw":89.999999999999986,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [52] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":5013.5,"y":3791.75,"z":620},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [53] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":5013.5,"y":4181.75,"z":620},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [54] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":5013.5,"y":4571.75,"z":620.663330078125},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [55] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":4558.5,"y":4636.75,"z":620},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [56] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":4591,"y":4539.25,"z":620},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [57] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":1503.5,"y":4636.75,"z":600},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [58] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":1503.5,"y":5026.75,"z":600},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [59] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":2153.5,"y":5156.75,"z":609.51425170898438},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [60] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":2381,"y":5124.25,"z":605},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [61] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":1178.5,"y":4441.75,"z":600},"rotation":{"pitch":0,"yaw":20.000000000000011,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [62] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":853.5,"y":6131.75,"z":605},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [63] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":1178.5,"y":6131.75,"z":609.36221313476562},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [64] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":1503.5,"y":6131.75,"z":605},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [65] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":1828.5,"y":6131.75,"z":605},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [66] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":853.5,"y":5384.25,"z":605},"rotation":{"pitch":0,"yaw":180,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [67] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":1178.5,"y":5384.25,"z":605},"rotation":{"pitch":0,"yaw":180,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [68] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":1503.5,"y":5384.25,"z":605},"rotation":{"pitch":0,"yaw":180,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [69] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":2023.5,"y":6066.75,"z":605},"rotation":{"pitch":0,"yaw":10.000000000000002,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [70] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":2166.5,"y":6066.75,"z":605},"rotation":{"pitch":0,"yaw":-14.999999999999996,"roll":0},"scale":{"x":1,"y":1,"z":1}}}
+== [71] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":2095,"y":5969.25,"z":605},"rotation":{"pitch":0,"yaw":45.000000000000028,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [72] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":2316,"y":6034.25,"z":605},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [73] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":723.5,"y":5806.75,"z":605},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [74] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":1893.5,"y":5514.25,"z":605},"rotation":{"pitch":0,"yaw":30.000000000000025,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [75] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":1048.5,"y":5741.75,"z":605},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [76] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":3258.5,"y":6326.75,"z":600},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [77] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":4948.5,"y":5351.75,"z":520},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [78] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":5923.5,"y":6131.75,"z":520},"rotation":{"pitch":0,"yaw":119.99999999999999,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [79] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":4623.5,"y":4961.75,"z":520},"rotation":{"pitch":0,"yaw":0,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}
+== [80] editor_toolset.toolsets.actor.ActorTools.get_actor_transform ok
+{"returnValue":{"location":{"x":5598.5,"y":5481.75,"z":520},"rotation":{"pitch":0,"yaw":69.999999999999957,"roll":-0},"scale":{"x":1,"y":1,"z":1}}}

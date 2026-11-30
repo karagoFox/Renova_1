@@ -1,0 +1,162 @@
+== [0] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":31}
+== [1] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":31}
+== [2] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":28.47802734375}
+== [3] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":87}
+== [4] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":87}
+== [5] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":95}
+== [6] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":89.4815673828125}
+== [7] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":59.701026916503906}
+== [8] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":36.000003814697266}
+== [9] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":31}
+== [10] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":87}
+== [11] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":58.952480316162109}
+== [12] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":76}
+== [13] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":76}
+== [14] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":76}
+== [15] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":95}
+== [16] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":105}
+== [17] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":95}
+== [18] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":95}
+== [19] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":95}
+== [20] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":1.178009033203125}
+== [21] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":1.178009033203125}
+== [22] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":16.78436279296875}
+== [23] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":11.784361839294434}
+== [24] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":95}
+== [25] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":95}
+== [26] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":95}
+== [27] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":95}
+== [28] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":95}
+== [29] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":92}
+== [30] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":4.7616114616394043}
+== [31] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":105}
+== [32] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":105}
+== [33] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":105}
+== [34] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":105}
+== [35] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":105}
+== [36] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":97}
+== [37] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":97}
+== [38] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":24.761600494384766}
+== [39] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":87}
+== [40] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":87}
+== [41] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":87}
+== [42] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":95}
+== [43] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":87}
+== [44] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":87}
+== [45] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":87}
+== [46] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":87}
+== [47] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":87}
+== [48] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":87}
+== [49] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":87}
+== [50] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":95}
+== [51] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":95}
+== [52] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":80}
+== [53] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":80}
+== [54] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":79.336692810058594}
+== [55] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":74.4815673828125}
+== [56] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":56.43621826171875}
+== [57] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":95}
+== [58] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":95}
+== [59] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":55.186775207519531}
+== [60] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":1.178009033203125}
+== [61] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":6.1564016342163086}
+== [62] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":34.657459259033203}
+== [63] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":80.386489868164062}
+== [64] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":34.657459259033203}
+== [65] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":84.748703002929688}
+== [66] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":84.748703002929688}
+== [67] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":34.657459259033203}
+== [68] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":84.748703002929688}
+== [69] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":95}
+== [70] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":95}
+== [71] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":95}
+== [72] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":89.4815673828125}
+== [73] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":11.784361839294434}
+== [74] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":85.057647705078125}
+== [75] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":64.044349670410156}
+== [76] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":6.1780095100402832}
+== [77] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":85}
+== [78] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":66}
+== [79] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":85}
+== [80] editor_toolset.toolsets.scene.SceneTools.trace_world ok
+{"returnValue":66}

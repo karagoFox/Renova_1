@@ -1,0 +1,162 @@
+{
+  "actors": 214,
+  "kinds": {
+    "pipe": 145,
+    "fitting": 69
+  },
+  "meshes": {
+    "4m": 95,
+    "pipe04": 52,
+    "200cm": 18,
+    "pipe02": 15,
+    "500cm": 17,
+    "pipe06": 1,
+    "90elbow": 16
+  },
+  "diameters_cm": {
+    "80": 9,
+    "40": 62,
+    "90": 17,
+    "60": 18,
+    "100": 23,
+    "35": 13,
+    "120": 72
+  },
+  "trunk_actors": 87,
+  "routes_expected": 76,
+  "routes_with_geometry": 76,
+  "missing_routes": [],
+  "outside_room": [],
+  "door_intersections": [],
+  "door_clearance_warnings": [
+    {
+      "label": "АМ_Путь_M3_C09_Main_Труба_1",
+      "door": "Room_08/Corr_09"
+    },
+    {
+      "label": "АМ_Путь_M3_C09_Main_Труба_1",
+      "door": "Room_09/Corr_09"
+    },
+    {
+      "label": "АМ_Путь_M3_C09_Main_Труба_1",
+      "door": "Corr_09/Room_12"
+    },
+    {
+      "label": "АМ_Путь_M3_C1015_Main_Труба_1",
+      "door": "Room_10/Corr_1015"
+    },
+    {
+      "label": "АМ_Путь_M3_R02_East_Труба_1",
+      "door": "Room_02/Room_04"
+    },
+    {
+      "label": "АМ_Путь_M3_R02_West_Труба_1",
+      "door": "Room_03/Room_02"
+    },
+    {
+      "label": "АМ_Путь_M3_R04_Main_Труба_1",
+      "door": "Room_02T/Room_04"
+    },
+    {
+      "label": "АМ_Путь_M3_R04_Main_Труба_2",
+      "door": "Room_04/Room_05"
+    },
+    {
+      "label": "АМ_Путь_M3_R06_Main_Фитинг_1",
+      "door": "Room_06/Room_07"
+    },
+    {
+      "label": "АМ_Путь_M3_R07_East_Труба_1",
+      "door": "Room_07/Room_08"
+    },
+    {
+      "label": "АМ_Путь_M3_R07_West_Труба_1",
+      "door": "Room_06/Room_07"
+    },
+    {
+      "label": "АМ_Путь_M3_R08_Main_Труба_3",
+      "door": "Room_08/Room_09"
+    },
+    {
+      "label": "АМ_Путь_M3_R08_Main_Труба_5",
+      "door": "Room_07/Room_08"
+    },
+    {
+      "label": "АМ_Путь_M3_R08_Main_Фитинг_1",
+      "door": "Room_08/Room_09"
+    },
+    {
+      "label": "АМ_Путь_M3_R08_Main_Фитинг_2",
+      "door": "Room_08/Room_09"
+    },
+    {
+      "label": "АМ_Путь_M3_R09_Main_Труба_6",
+      "door": "Room_09/Corr_09"
+    },
+    {
+      "label": "АМ_Путь_M3_R10_EastFeed_Труба_1",
+      "door": "Room_10/Corr_12"
+    },
+    {
+      "label": "АМ_Путь_M3_R10_Main_Труба_1",
+      "door": "Room_07/Room_10"
+    },
+    {
+      "label": "АМ_Путь_M3_R10_Main_Труба_2",
+      "door": "Room_10/Corr_12"
+    },
+    {
+      "label": "АМ_Путь_M3_R10_Main_Труба_3",
+      "door": "Room_10/Corr_1015"
+    },
+    {
+      "label": "АМ_Путь_M3_R10_WestFeed_Труба_1",
+      "door": "Room_11/Room_10"
+    },
+    {
+      "label": "АМ_Путь_M3_R11_Main_Труба_6",
+      "door": "Room_11/Room_13"
+    },
+    {
+      "label": "АМ_Путь_M3_R12_Collector_Труба_7",
+      "door": "Room_12/Room_16"
+    },
+    {
+      "label": "АМ_Путь_M3_R12_North_Труба_1",
+      "door": "Corr_09/Room_12"
+    },
+    {
+      "label": "АМ_Путь_M3_R13_Main_Труба_6",
+      "door": "Room_13/Room_14"
+    },
+    {
+      "label": "АМ_Путь_M3_R14_Main_Труба_2",
+      "door": "Room_13/Room_14"
+    },
+    {
+      "label": "АМ_Путь_M3_R15_East_Труба_1",
+      "door": "Corr_1015/Room_15"
+    },
+    {
+      "label": "АМ_Путь_M3_R16_Main_Труба_1",
+      "door": "Corr_16/Room_16"
+    },
+    {
+      "label": "АМ_Путь_M3_R16_Main_Труба_2",
+      "door": "Room_12/Room_16"
+    },
+    {
+      "label": "АМ_Путь_M3_T_R06_L1_Труба_1",
+      "door": "Room_06/Room_11"
+    },
+    {
+      "label": "АМ_Путь_M3_T_R09_L1_Труба_1",
+      "door": "Room_05/Room_09"
+    },
+    {
+      "label": "АМ_Путь_M3_T_R11_L1_Труба_1",
+      "door": "Room_11/Room_10"
+    }
+  ],
+  "scheme": "E:\\Games-with-AI\\Renova 5.8\\Scripts/tmp_m3\\pipes_m3_actual.png"
+}

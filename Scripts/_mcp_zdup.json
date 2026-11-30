@@ -1,0 +1,2 @@
+[{"toolset":"editor_toolset.toolsets.asset.AssetTools","tool":"duplicate","args":{"path":"/Game/ZombiSkinMaterial/Material/MM/M_ZombieSkin","new_path":"/Game/Growth/Materials/M_Egg_ZombieSkin_Pulse"}},
+{"toolset":"editor_toolset.toolsets.material.MaterialTools","tool":"recompile","args":{"material_or_function":{"refPath":"/Game/Growth/Materials/M_Growth_Biomass_Pulse.M_Growth_Biomass_Pulse"}}}]

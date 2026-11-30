@@ -1,0 +1,6 @@
+== [0] editor_toolset.toolsets.scene.SceneTools.remove_from_scene ok
+{"returnValue":true}
+== [1] editor_toolset.toolsets.scene.SceneTools.remove_from_scene ok
+{"returnValue":true}
+== [2] editor_toolset.toolsets.scene.SceneTools.remove_from_scene ok
+{"returnValue":true}

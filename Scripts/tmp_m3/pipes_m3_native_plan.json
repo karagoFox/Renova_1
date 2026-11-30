@@ -1,0 +1,130 @@
+[
+  {
+    "name": "M3_T_R09_L1",
+    "short": "M3_T_R09_L1",
+    "room": "Room_09",
+    "diameter": 120,
+    "points": [
+      {
+        "px": 1000,
+        "py": 421,
+        "x": 5273.5,
+        "y": 2368.25,
+        "z": 645,
+        "level": "L"
+      },
+      {
+        "px": 1155,
+        "py": 421,
+        "x": 6281.0,
+        "y": 2368.25,
+        "z": 645,
+        "level": "L"
+      }
+    ],
+    "family": "04b",
+    "family_data": {
+      "straight": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04b_200cm",
+      "elbow": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04a_joint_90elbow",
+      "axis": "x",
+      "length": 200.0,
+      "diameter": 150.0
+    }
+  },
+  {
+    "name": "M3_T_R09_L2",
+    "short": "M3_T_R09_L2",
+    "room": "Room_09",
+    "diameter": 120,
+    "points": [
+      {
+        "px": 1000.0,
+        "py": 439.0,
+        "x": 5273.5,
+        "y": 2485.25,
+        "z": 705,
+        "level": "L"
+      },
+      {
+        "px": 1155.0,
+        "py": 439.0,
+        "x": 6281.0,
+        "y": 2485.25,
+        "z": 705,
+        "level": "L"
+      }
+    ],
+    "family": "01b",
+    "family_data": {
+      "straight": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01b_4m",
+      "elbow": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe02a_joint_90elbow",
+      "axis": "y",
+      "length": 400.0,
+      "diameter": 30.0
+    }
+  },
+  {
+    "name": "M3_T_R09_L3",
+    "short": "M3_T_R09_L3",
+    "room": "Room_09",
+    "diameter": 120,
+    "points": [
+      {
+        "px": 1000.0,
+        "py": 457.0,
+        "x": 5273.5,
+        "y": 2602.25,
+        "z": 765,
+        "level": "L"
+      },
+      {
+        "px": 1155.0,
+        "py": 457.0,
+        "x": 6281.0,
+        "y": 2602.25,
+        "z": 765,
+        "level": "L"
+      }
+    ],
+    "family": "04a",
+    "family_data": {
+      "straight": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04a_500cm",
+      "elbow": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe04a_joint_90elbow",
+      "axis": "x",
+      "length": 500.0,
+      "diameter": 150.0
+    }
+  },
+  {
+    "name": "M3_T_R09_L4",
+    "short": "M3_T_R09_L4",
+    "room": "Room_09",
+    "diameter": 120,
+    "points": [
+      {
+        "px": 1000.0,
+        "py": 475.0,
+        "x": 5273.5,
+        "y": 2719.25,
+        "z": 825,
+        "level": "L"
+      },
+      {
+        "px": 1155.0,
+        "py": 475.0,
+        "x": 6281.0,
+        "y": 2719.25,
+        "z": 825,
+        "level": "L"
+      }
+    ],
+    "family": "01c",
+    "family_data": {
+      "straight": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01c_4m",
+      "elbow": "/Game/UndergroundTunnel/Meshes/Props/SM_Pipe01a_joint_90elbow",
+      "axis": "y",
+      "length": 400.0,
+      "diameter": 40.0
+    }
+  }
+]

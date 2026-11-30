@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "routes": [
+    {
+      "route": "M3_T_R09_L1",
+      "family": "04b",
+      "removed": 1,
+      "pipes": 1,
+      "fittings": 0,
+      "ok": true
+    },
+    {
+      "route": "M3_T_R09_L2",
+      "family": "01b",
+      "removed": 1,
+      "pipes": 1,
+      "fittings": 0,
+      "ok": true
+    },
+    {
+      "route": "M3_T_R09_L3",
+      "family": "04a",
+      "removed": 1,
+      "pipes": 1,
+      "fittings": 0,
+      "ok": true
+    },
+    {
+      "route": "M3_T_R09_L4",
+      "family": "01c",
+      "removed": 1,
+      "pipes": 1,
+      "fittings": 0,
+      "ok": true
+    }
+  ],
+  "rebuilt": 4
+}

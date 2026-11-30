@@ -1,0 +1,59 @@
+{
+  "source": "https://github.com/kevinpbuckley/unreal-engine-skills",
+  "market": "personal",
+  "total": 1,
+  "converted_and_usable": 1,
+  "converted_but_unusable": 0,
+  "converted_with_validate_errors": 0,
+  "failed": 0,
+  "notes": [
+    "the repo has no recognizable plugin manifest, but the root has SKILL.md/skills/; wrapping the whole repo as a skill-only plugin"
+  ],
+  "lang": "en-US",
+  "registration_plan": {
+    "registerable": [
+      "github-com-kevinpbuckley-unreal-engine-skills"
+    ],
+    "hold_rights_review": [],
+    "hold_hooks_or_setup": [],
+    "hold_deps_unavailable": [],
+    "hold_validate_errors": [],
+    "failed": []
+  },
+  "results": [
+    {
+      "source_dir": "C:\\Users\\5B3B~1\\AppData\\Local\\Temp\\codex-plugin-convert-bcm12ui_\\github.com--kevinpbuckley--unreal-engine-skills",
+      "origin": "skill-only-fallback",
+      "success": true,
+      "notes": [
+        "no plugin manifest; wrapping with the skill-only fallback",
+        "name 'github.com--kevinpbuckley--unreal-engine-skills' normalized to 'github-com-kevinpbuckley-unreal-engine-skills'",
+        "manifest does not declare a license; labeled per LICENSE file detection: UNKNOWN (marked UNKNOWN when nothing is extractable; never defaults to MIT)",
+        "added skills field ./skills/"
+      ],
+      "kimi_name": "github-com-kevinpbuckley-unreal-engine-skills",
+      "output_dir": "E:\\Games-with-AI\\Renova 5.8\\skill-imports\\unreal-2026-11-26\\kevinpbuckley\\personal\\github-com-kevinpbuckley-unreal-engine-skills",
+      "error": null,
+      "dialect": "skill-only",
+      "rights": {
+        "severity": null,
+        "restricted": [],
+        "vendor": [],
+        "warnings": []
+      },
+      "components": [
+        "skills"
+      ],
+      "license": "UNKNOWN",
+      "validate_errors": [],
+      "usability": {
+        "name": "github-com-kevinpbuckley-unreal-engine-skills",
+        "usable": true,
+        "blockers": [],
+        "warnings": [
+          "skills\\core\\ue-ai-and-navigation\\references\\behavior-tree-deep-dive.md mentions the tool Task (the Kimi equivalent is Agent; the name difference does not affect usage)"
+        ]
+      }
+    }
+  ]
+}

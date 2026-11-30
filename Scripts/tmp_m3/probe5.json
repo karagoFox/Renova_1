@@ -1,0 +1,1 @@
+[{"toolset": "editor_toolset.toolsets.object.ObjectTools", "tool": "get_properties", "args": {"object": {"refPath": "/Game/TFPMovement/Demo/Levels/L_Default_DevMap.L_Default_DevMap:PersistentLevel.StaticMeshActor_18.StaticMeshComponent0"}, "properties": ["static_mesh"]}}]

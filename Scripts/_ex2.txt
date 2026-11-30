@@ -1,0 +1,8 @@
+== [0] PCGToolset.PCGToolset.RemoveNode ok
+{"returnValue":true}
+== [1] PCGToolset.PCGToolset.UpdateNode ERROR
+Function "UpdateNode", input param "nodeTitle" is required by the function input schema Json, but is missing from the incoming function input params Json.
+Function schema Json -
+{"type":"object","properties":{"node":{"type":"object","title":"/Script/PCG.PCGNode","description":"The node to modify.","properties":{"refPath":{"type":"string","description":"The reference stored as a soft path string."}},"required":["refPath"]},"jsonParams":{"type":"string","description":"The Json string representing a dictionary of the params to override. Optional. Default is empty. Only non-default params need be included"},"nodeTitle":{"type":"string","description":"The Display Title of the node. Optional. Default is empty. Empty will keep the old title"}},"required":["node","jsonParams","nodeTitle"]}
+Function input params Json -
+{"graph":{"refPath":"/Game/Growth/PCG/PCG_Growth_Surface.PCG_Growth_Surface"},"node":{"refPath":"/Game/Growth/PCG/PCG_Growth_Surface.PCG_Growth_Surface:Prune"},"jsonParams":"{\"parameters\": {\"pruningType\": \"LargeToSmall\", \"comparisonSource\": \"$Density\", \"radiusSimilarityFactor\": 0.25, \"bRandomizedPruning\": true, \"bUseCollisionAttribute\": false, \"collisionAttribute\": \"None\", \"collisionQueryFlag\": \"Simple\"}}"}

@@ -27,7 +27,7 @@ MESH = {
     'arc':   KIT + 'modular_industrial_pipes_01_modular_industrial_pipes_01_pipe03',
 }
 PIPE_L0, PIPE_D0 = 1407.3, 49.6
-MIN_LEN = 141.0
+MIN_LEN = 20.0
 FOLDER = 'ArtPipes/CeilingNet'
 
 CAND_ROTS = [[0, y, r] for y in (0, 90, -90, 180) for r in (0, 90, -90, 180)]
@@ -185,6 +185,10 @@ def place_fitting(label, kind, reqs, J, s, mesh='elbow', cands=None, check2=Fals
             if best is not None:
                 remove(best[2])
             best = (score, rot, ref, picked)
+            # Нулевая угловая ошибка — точное совпадение патрубков.
+            # Не спавним остальные повороты: это замедляло каждый узел в разы.
+            if score < 0.5:
+                break
         else:
             remove(ref)
     if best is None:
