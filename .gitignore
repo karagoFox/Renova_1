@@ -72,3 +72,10 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+# Kimi Work runtime junk
+mcp-out/
+Saved/
+toolsets.txt
+vis01.json
+skill-imports/
