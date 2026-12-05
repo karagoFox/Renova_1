@@ -1,0 +1,422 @@
+[
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_Addons_wall_03_600cm_02"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_Addons_wall_03_750"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_Addons_wall_05_700cm"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_Bath01"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_beam_01_45cm_300cm"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_beam_01_45cm_corner_outer_050cm"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_beam_01_45cm_joint_a"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_beam_02_050cm_a_cap"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_beam_02_30cm_300cm"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_beds_bed_sub_01b"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_Beds_hospitalbed01"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_canister_02"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_canister_03"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_canister_04"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_cargo_floor_01_200cm"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_ceiling_300x400"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_ceiling_300x400_broken"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_ceiling_300x400_broken_b"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_ceiling_grating_01_200x400cm"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_chairs_workshop_chair_01b"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_ChineseFoodBox_01_A"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_cloth_wiping_01"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_door_floorpanel_01"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_drainpipe_3_5m"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_ElectricBox_b7_addon_7"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_fence_gate_400"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_fence_gate_door"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_fence_gate_top_400"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_fusebox_05"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_hydralicleverbox"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_laundrylinecloth_01_b"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_metalcabinet_02"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_metalcabinet_02b"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_metalcabinet_02c"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_militarybackpack01"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_newspaper_bundle_01"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_newspaper_bundle_02"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_s_floorlamp_01"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_s_handheld_lantern_holder01"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_s_handheld_lantern_holder02"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_s_handheld_lantern_light_covered"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_s_handheld_lantern_light_glass"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_s_searchlight_01b"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_s_searchlight_01c"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_shelf_industrial_01b"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_stairs_400x45_top"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_stairs_400x90"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_subway_cables_doorway_cieling_connect"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_subway_platform_trash_01"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_subway_platform_trash_04"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_trash_bin_01"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_trashbag_01a"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_trashbag_02a"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/sM_trashbag_02b"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_trashbag_02c"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_w_exteriorlamp_02_b"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_wall2_200x600_02"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_wall2_pillar_100x100x600"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_wall3_300x600_alcove_02"
+    }
+  },
+  {
+    "toolset": "EditorToolset.EditorAppToolset",
+    "tool": "CaptureAssetImage",
+    "args": {
+      "assetPath": "/Game/SafeZone/Meshes/SM_wall_addon_pillar_lower_01"
+    }
+  }
+]
